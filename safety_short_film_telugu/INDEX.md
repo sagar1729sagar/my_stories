@@ -2,7 +2,7 @@
 
 **Project Title:** SAFETY — ఒక ఒరిజినల్ షార్ట్ ఫిల్మ్  
 **Language:** Telugu (తెలుగు)  
-**Total Scenes:** 37 | **Total Shots:** 266 | **Locations:** 16 | **Cast Members:** 16 | **Estimated Screenplay Length:** 15 1/8 pages  
+**Total Scenes:** 37 | **Total Shots:** 270 | **Locations:** 16 | **Cast Members:** 16 | **Estimated Screenplay Length:** 15 1/8 pages  
 
 ---
 
@@ -10,18 +10,18 @@
 
 | # | File Name | Category | Size | Lines | Purpose & Contents (వివరణ) |
 |---|---|---|---|---|---|
-| 1 | `story.docx` | Source Story | 25.5 KB | Binary | మూల కథ (Word డాక్యుమెంట్ ఫార్మాట్). |
-| 2 | `story.md` | Source Story | 65.1 KB | 71 | మూల కథ (Markdown ఫార్మాట్) — ఫ్లాష్‌బ్యాక్‌లతో కూడిన పూర్తి వచన కథనం. |
-| 3 | `00_beat_sheet.md` | Pre-Production / Outline | 20.0 KB | 81 | లాగ్‌లైన్ మరియు 24 కథా బీట్స్ (Opening Image నుండి Closing Message Card వరకు) స్టెప్ అవుట్‌లైన్. |
+| 1 | `story.docx` | Source Story | 25.6 KB | Binary | మూల కథ (Word డాక్యుమెంట్ ఫార్మాట్). |
+| 2 | `story.md` | Source Story | 65.5 KB | 71 | మూల కథ (Markdown ఫార్మాట్) — ఫ్లాష్‌బ్యాక్‌లతో కూడిన పూర్తి వచన కథనం. |
+| 3 | `00_beat_sheet.md` | Pre-Production / Outline | 20.4 KB | 81 | లాగ్‌లైన్ మరియు 24 కథా బీట్స్ (Opening Image నుండి Closing Message Card వరకు) స్టెప్ అవుట్‌లైన్. |
 | 4 | `01_spec_script.md` | Screenplay | 61.5 KB | 819 | స్పెక్ స్క్రిప్ట్ (37 సీన్లు) — కెమెరా సూచనలు లేకుండా యాక్షన్ మరియు డైలాగ్స్ మాత్రమే ఉన్న స్క్రీన్‌ప్లే. |
-| 5 | `02_shooting_script.md` | Screenplay | 73.9 KB | 1,272 | షూటింగ్ స్క్రిప్ట్ (సీన్లు 1–37) — షాట్ సైజులు, కెమెరా యాంగిల్స్, కట్స్ మరియు ట్రాన్సిషన్లతో కూడిన స్క్రిప్ట్. |
-| 6 | `03_shot_list.md` | Cinematography | 111.6 KB | 272 | మాస్టర్ షాట్ లిస్ట్ — 37 సీన్లలోని 266 షాట్ల పూర్తి టేబుల్ (Shot #, Size, Angle, Movement, Action, Gear Notes). |
-| 7 | `04_production_breakdown.md` | Production Planning | 27.4 KB | 97 | ప్రొడక్షన్ బ్రేక్‌డౌన్ — 16 పాత్రల Cast Key, లొకేషన్ వారీగా సీన్లు, ప్రాప్స్, వెహికల్స్, పేజీ కౌంట్ (15 1/8 పేజీలు), మరియు షెడ్యూలింగ్ నోట్స్. |
-| 8 | `06_shooting_script_with_shot_list.md` | On-Set Master Reference | 200.7 KB | 2,092 | షూటింగ్ స్క్రిప్ట్ + షాట్ లిస్ట్ కలిపిన ఫైల్ — ప్రతి సీన్‌కు ముందు స్క్రిప్ట్, ఆ వెంటనే చెక్‌బాక్స్ (`☐`) ఉన్న షాట్ టేబుల్. |
-| 9 | `07_location_script.md` | On-Set Scheduling | 134.4 KB | 778 | లొకేషన్ వారీగా షాట్ లిస్ట్ — 16 లొకేషన్లలో లైటింగ్/సమయం ప్రకారం గ్రూప్ చేసిన 266 షాట్ల షూటింగ్ షెడ్యూల్ టేబుల్స్. |
-| 10 | `05_actor_sides_aadhya.md` | Actor Sides (Lead) | 39.4 KB | 681 | **ఆధ్య (8)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు ఆధ్య ఉండే 30 సీన్ల స్క్రిప్ట్/క్యూస్. |
-| 11 | `05_actor_sides_karthik.md` | Actor Sides (Lead) | 27.8 KB | 490 | **కార్తీక్ (38)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు కార్తీక్ ఉండే 28 సీన్ల స్క్రిప్ట్/క్యూస్. |
-| 12 | `05_actor_sides_sneha.md` | Actor Sides (Lead) | 31.2 KB | 552 | **స్నేహ (30)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు స్నేహ ఉండే 25 సీన్ల స్క్రిప్ట్/క్యూస్. |
+| 5 | `02_shooting_script.md` | Screenplay | 77.5 KB | 1,297 | షూటింగ్ స్క్రిప్ట్ (సీన్లు 1–37) — షాట్ సైజులు, కెమెరా యాంగిల్స్, కట్స్ మరియు ట్రాన్సిషన్లతో కూడిన స్క్రిప్ట్. |
+| 6 | `03_shot_list.md` | Cinematography | 115.7 KB | 276 | మాస్టర్ షాట్ లిస్ట్ — 37 సీన్లలోని 270 షాట్ల పూర్తి టేబుల్ (Shot #, Size, Angle, Movement, Action, Gear Notes). |
+| 7 | `04_production_breakdown.md` | Production Planning | 28.3 KB | 97 | ప్రొడక్షన్ బ్రేక్‌డౌన్ — 16 పాత్రల Cast Key, లొకేషన్ వారీగా సీన్లు, ప్రాప్స్, వెహికల్స్, పేజీ కౌంట్ (15 1/8 పేజీలు), మరియు షెడ్యూలింగ్ నోట్స్. |
+| 8 | `06_shooting_script_with_shot_list.md` | On-Set Master Reference | 207.2 KB | 2,121 | షూటింగ్ స్క్రిప్ట్ + షాట్ లిస్ట్ కలిపిన ఫైల్ — ప్రతి సీన్‌కు ముందు స్క్రిప్ట్, ఆ వెంటనే చెక్‌బాక్స్ (`☐`) ఉన్న షాట్ టేబుల్. |
+| 9 | `07_location_script.md` | On-Set Scheduling | 138.5 KB | 782 | లొకేషన్ వారీగా షాట్ లిస్ట్ — 16 లొకేషన్లలో లైటింగ్/సమయం ప్రకారం గ్రూప్ చేసిన 270 షాట్ల షూటింగ్ షెడ్యూల్ టేబుల్స్. |
+| 10 | `05_actor_sides_aadhya.md` | Actor Sides (Lead) | 40.6 KB | 686 | **ఆధ్య (8)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు ఆధ్య ఉండే 30 సీన్ల స్క్రిప్ట్/క్యూస్. |
+| 11 | `05_actor_sides_karthik.md` | Actor Sides (Lead) | 28.7 KB | 492 | **కార్తీక్ (38)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు కార్తీక్ ఉండే 28 సీన్ల స్క్రిప్ట్/క్యూస్. |
+| 12 | `05_actor_sides_sneha.md` | Actor Sides (Lead) | 32.2 KB | 555 | **స్నేహ (30)** పాత్ర సైడ్స్ — భావోద్వేగ ప్రయాణం మరియు స్నేహ ఉండే 25 సీన్ల స్క్రిప్ట్/క్యూస్. |
 | 13 | `05_actor_sides_raju.md` | Actor Sides (Supporting) | 14.1 KB | 128 | **రాజు (36)** పాత్ర సైడ్స్ — 2 లుక్స్ (గాయపడిన & ఆరోగ్యంగా ఉన్న), 4 సీన్లు + 1 V.O. సీన్. |
 | 14 | `05_actor_sides_girl.md` | Actor Sides (Supporting) | 8.3 KB | 92 | **పాప / Girl (6)** (రాజు కూతురు) పాత్ర సైడ్స్ — 4 ఫ్లాష్‌బ్యాక్ సీన్లు (Sc. 25, 26, 29, 30). |
 | 15 | `05_actor_sides_rajus_wife.md` | Actor Sides (Supporting) | 5.9 KB | 51 | **రాజు భార్య (33)** పాత్ర సైడ్స్ — మాటలు లేని పాత్ర, 2 సీన్లు (Sc. 25, 29). |
@@ -67,8 +67,8 @@ Cross-referenced from `04_production_breakdown.md` and `07_location_script.md`:
 
 | Loc # | INT/EXT | Location Name (లొకేషన్) | Scenes (Recommended Shoot Order) | Total Shots | Page Count |
 |---|---|---|---|---|---|
-| 1 | INT | కార్తీక్ ఇల్లు - బెడ్‌రూమ్ (Karthik's House - Bedroom) | 1, 7, 17, 10, 12, 6, 16 | 41 | 2 |
-| 2 | INT | కార్తీక్ ఇల్లు - హాల్ (Karthik's House - Hall) | 2, 8, 18, 34, 20, 21, 3, 9, 32, 4, 11 | 85 | 4 4/8 |
+| 1 | INT | కార్తీక్ ఇల్లు - బెడ్‌రూమ్ (Karthik's House - Bedroom) | 1, 7, 17, 10, 12, 6, 16 | 42 | 2 |
+| 2 | INT | కార్తీక్ ఇల్లు - హాల్ (Karthik's House - Hall) | 2, 8, 18, 34, 20, 21, 3, 9, 32, 4, 11 | 88 | 4 4/8 |
 | 3 | INT | కార్తీక్ ఇల్లు - డైనింగ్ ఏరియా (Karthik's House - Dining Area) | 5, 15 | 7 | 2/8 |
 | 4 | EXT | కార్తీక్ ఇల్లు (Karthik's House - Exterior) | 13 | 2 | 1/8 |
 | 5 | INT | హాస్పిటల్ - డాక్టర్ రూమ్ (Hospital - Doctor's Room) | 22, 14 | 15 | 1 1/8 |
@@ -83,7 +83,7 @@ Cross-referenced from `04_production_breakdown.md` and `07_location_script.md`:
 | 14 | EXT | నివాస వీధి - రాజు ఇల్లు (Residential Street - Raju's House) | 25 | 18 | 6/8 |
 | 15 | INT | స్కూల్ వ్యాన్ - కదులుతూ (School Van - Moving) | 26, 30 | 9 | 6/8 |
 | 16 | INT | స్కూల్ - క్లాస్‌రూమ్ (School - Classroom) | 31 | 7 | 3/8 |
-| **Total** | | **16 Locations** | **37 Scenes** | **266 Shots** | **15 1/8 Pages** |
+| **Total** | | **16 Locations** | **37 Scenes** | **270 Shots** | **15 1/8 Pages** |
 
 ---
 
@@ -93,14 +93,14 @@ Cross-referenced from `00_beat_sheet.md`, `02_shooting_script.md`, `03_shot_list
 
 | Scene # | Slugline | Timeline / Grade | Shots | Story Beat (`00_beat_sheet.md`) |
 |---|---|---|---|---|
-| Scene 1 | INT. KARTHIK'S HOUSE - BEDROOM - PRE-DAWN | Present | 10 (1A–1J) | 1. Opening Image / Status Quo |
+| Scene 1 | INT. KARTHIK'S HOUSE - BEDROOM - PRE-DAWN | Present | 11 (1A–1K) | 1. Opening Image / Status Quo |
 | Scene 2 | INT. KARTHIK'S HOUSE - HALL - CONTINUOUS | Present | 7 (2A–2G) | 1. Opening Image / Status Quo |
 | Scene 3 | INT. KARTHIK'S HOUSE - HALL - DAY | Present | 17 (3A–3Q) | 2. Setup: The Daily Ritual |
-| Scene 4 | INT. KARTHIK'S HOUSE - HALL - EVENING | Present | 5 (4A–4E) | 3. Setup: The Happy Home |
+| Scene 4 | INT. KARTHIK'S HOUSE - HALL - EVENING | Present | 7 (4A–4G) | 3. Setup: The Happy Home |
 | Scene 5 | INT. KARTHIK'S HOUSE - DINING AREA - NIGHT | Present | 4 (5A–5D) | 3. Setup: The Happy Home |
 | Scene 6 | INT. KARTHIK'S HOUSE - BEDROOM - NIGHT | Present | 1 (6A) | 3. Setup: The Happy Home |
 | Scene 7 | INT. KARTHIK'S HOUSE - BEDROOM - PRE-DAWN | Present | 3 (7A–7C) | 4. Repetition / Pattern Confirmed |
-| Scene 8 | INT. KARTHIK'S HOUSE - HALL - CONTINUOUS | Present | 3 (8A–8C) | 4. Repetition / Pattern Confirmed |
+| Scene 8 | INT. KARTHIK'S HOUSE - HALL - CONTINUOUS | Present | 4 (8A–8D) | 4. Repetition / Pattern Confirmed |
 | Scene 9 | INT. KARTHIK'S HOUSE - HALL - DAY | Present | 15 (9A–9O) | 5. Inciting Incident |
 | Scene 10 | INT. KARTHIK'S HOUSE - BEDROOM - DAY | Present | 18 (10A–10R) | 6. Rising Action: The Mystery Fever |
 | Scene 11 | INT. KARTHIK'S HOUSE - HALL - CONTINUOUS | Present | 5 (11A–11E) | 7. Rising Action: Father Returns |

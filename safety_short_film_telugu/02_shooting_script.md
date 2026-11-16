@@ -14,40 +14,41 @@ FADE IN:
 
 1   INT. KARTHIK'S HOUSE - BEDROOM - PRE-DAWN
 
-WIDE SHOT - ఇంకా చీకటిగా ఉంది. ఆధ్య నిద్రలో ఉంది. గోడ గడియారం
-TICK శబ్దం మాత్రమే వినిపిస్తోంది.
-// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
+AADHYA'S POV - BLACK SCREEN. ఆధ్య కళ్ళు మూసుకుని నిద్రలో ఉంది.
+స్క్రీన్ మొత్తం చీకటి. గోడ గడియారం TICK శబ్దం మాత్రమే
+వినిపిస్తోంది.
 
 EXTREME CLOSE UP - ఒక బీరువా తలుపు. అది కిర్రుమని (CREAK)
 తెరుచుకుంటుంది.
 
-MEDIUM SHOT - కార్తీక్ (38) వీలైనంత నిశ్శబ్దంగా తన బట్టలు బయటకు
-తీస్తాడు. ఈ రోజు అతనికి morning shift. ఉదయమే ఆరు గంటల లోపే
-బయల్దేరాలి.
-// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
+AADHYA'S POV - BLACK SCREEN. శబ్దం మాత్రమే: కార్తీక్ (38)
+వీలైనంత నిశ్శబ్దంగా తన బట్టలు బయటకు తీస్తున్న చప్పుడు (బట్టల
+సరసర, hanger శబ్దం). ఈ రోజు అతనికి morning shift. ఉదయమే ఆరు
+గంటల లోపే బయల్దేరాలి.
 
-LOW ANGLE, BED HEIGHT - బీరువా చేసిన కిర్రు శబ్దానికి మంచం మీద
-పడుకుని ఉన్న ఆధ్య (8) కదులుతుంది. కానీ ఆమె కంగారు పడదు. ఈ శబ్దం
+LOW ANGLE, BED HEIGHT - LOW LIGHT. OUT OF FOCUS. బీరువా చేసిన
+కిర్రు శబ్దానికి మంచం మీద పడుకుని ఉన్న ఆధ్య (8) కదులుతుంది.
+ఫ్రేమ్ మొత్తం మసకగా: మంచం మీద ఒక చిన్న పాప ఉందని మాత్రమే
+తెలియాలి, ఆమె ముఖం కనిపించకూడదు. కానీ ఆమె కంగారు పడదు. ఈ శబ్దం
 ఆమెకు బాగా తెలుసు.
-//Here the subject should be blur. It should reflect that there is a little girl on bed but her face shuld not be visible. Low light can be used
 
-CLOSE UP - ఆధ్య. ఆమె కళ్ళు సగం తెరుచుకుంటాయి. SHALLOW FOCUS: ఆమె
-కనురెప్పలు షార్ప్‌గా, వెనకాల కదులుతున్న కార్తీక్ ఒక మసక నీడలా.
-// In this shot, the camera is supposed to be aadhya's eyes
+AADHYA'S POV - ఆమె కళ్ళు సగం తెరుచుకుంటాయి. BLACK నుంచి మెల్లగా
+మసక వెలుతురు. ఫ్రేమ్ అంచుల్లో కనురెప్పల నీడ; OUT OF FOCUS లో
+కదులుతున్న కార్తీక్ ఒక మసక నీడలా.
 
-AADHYA'S POV - ఆమెకు ఎదురుగా గోడ గడియారం. అది FOCUS లోకి
-వస్తుంది: 5:20.
-// In this shot, the camera is supposed to be aadhya's eyes
+AADHYA'S POV - ఆమెకు ఎదురుగా గోడ గడియారం. మసకగా ఉన్నది మెల్లగా
+FOCUS లోకి వస్తుంది: 5:20.
 
-CLOSE UP - ఆధ్య మళ్ళీ కళ్ళు మూసుకుని నిద్రలోకి జారుకుంటుంది.
-// In this shot, the camera is supposed to be aadhya's eyes
+AADHYA'S POV - ఆధ్య మళ్ళీ కళ్ళు మూసుకుంటుంది. గడియారం మసకబారి,
+కనురెప్పలు మూసుకుంటూ ఫ్రేమ్ BLACK లోకి వెళ్తుంది. నిద్రలోకి
+జారుకుంటుంది.
 
-LATER - SAME ANGLE. ఆఫ్ స్క్రీన్, ముందు తలుపు కిర్రుమని
-తెరుచుకుంటుంది. ఆధ్య కళ్ళు మళ్ళీ బద్ధకంగా తెరుచుకుంటాయి.
-// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
+LATER - AADHYA'S POV - BLACK SCREEN. శబ్దం మాత్రమే: ముందు తలుపు
+కిర్రుమని తెరుచుకుంటుంది. ఆ శబ్దానికి ఆధ్య కళ్ళు మళ్ళీ బద్ధకంగా
+తెరుచుకుంటాయి.
 
-INSERT - THE CLOCK: 5:45.
-// In this shot, the camera is supposed to be aadhya's eyes
+AADHYA'S POV - THE CLOCK: 5:45. BLACK నుంచి మసకగా తెరుచుకుని,
+గడియారం FOCUS లోకి వస్తుంది.
 
                          KARTHIK (O.S.)
           Bye, స్నేహా.
@@ -55,9 +56,10 @@ INSERT - THE CLOCK: 5:45.
 CLOSE UP - ఆధ్య ఒక్కసారిగా లేచి కూర్చుంటుంది. FOCUS SNAPS ఆమె
 ముఖం మీదకి.
 
-WIDE SHOT - గబగబా మంచం దిగి, ఆందోళనగా గదిలోంచి బయటకు
-పరిగెడుతుంది. CAMERA WHIP PANS ఆమెతో పాటు గుమ్మం వరకు.
-//Wide shot till aadhya get down of bed.  Later normal shot where camera pans behind aadhya
+WIDE SHOT - గబగబా మంచం దిగుతుంది.
+
+FOLLOW SHOT, FROM BEHIND - ఆందోళనగా గదిలోంచి బయటకు పరిగెడుతుంది.
+CAMERA ఆధ్య వెనకాలే PAN అవుతూ ఆమెతో పాటు గుమ్మం వరకు వెళ్తుంది.
 
                                                        CUT TO:
 
@@ -70,8 +72,7 @@ OVER THE SHOULDER (AADHYA) - తెరిచి ఉన్న main door లోం
 DEEP FOCUS: ముందు భాగంలో ఆధ్య భుజం మసకగా, గుమ్మంలో హెల్మెట్
 స్పష్టంగా.
 
-EXTREME CLOSE UP - కార్తీక్ హెల్మెట్ బెల్ట్ బిగించుకుంటాడు.
-//EXTREME CLOSE UP not required. We donot want tohint that it is about helmet. Just normal shot showing Karthik is enough
+MEDIUM SHOT - గుమ్మంలో కార్తీక్. బయల్దేరడానికి సిద్ధమవుతున్నాడు.
 
 CLOSE UP - ఆధ్య. ఆందోళన నిండిన ఆమె ముఖం చిన్న నవ్వుగా మారుతుంది.
 FOCUS HOLDS ఆమె కళ్ళ మీద.
@@ -181,9 +182,17 @@ MEDIUM SHOT - కార్తీక్ లోపలికి వస్తాడ�
 CLOSE UP - HANDS. ఆధ్య చిన్ని చేతులు కార్తీక్ చేతుల్లోంచి హెల్మెట్
 అందుకుంటాయి.
 
+MEDIUM SHOT - ఆధ్య ఆ హెల్మెట్‌ని తన పక్కనే ఉన్న table మీద
+పెడుతుంది.
+
+MEDIUM TWO SHOT - ఆధ్య వెనక్కి తిరిగి కార్తీక్‌ని గట్టిగా
+హత్తుకుంటుంది. కార్తీక్ నవ్వుతూ ఆమెను దగ్గరికి తీసుకుంటాడు.
+
 WIDE SHOT - స్నేహ కార్తీక్ కోసం గ్లాసుతో నీళ్ళు తీసుకుని కిచెన్
-నుంచి వస్తుంది.
-//lETS ADD FEW MOR SHOTS HERE. AADHYA TAKES HELMET FROM AKRTHIK HAND, PUT IT ON TABLE WHICH IS JSUT BESIDE HER AND HUGS HER DAD, MOM SNEHA SMILES AS THE SCENE DISSOLVES SMOOTHLY
+నుంచి వస్తుంది. ఆ తండ్రీ కూతుళ్ళని చూసి ఆగుతుంది.
+
+CLOSE UP - స్నేహ. ఆ ఇద్దరినీ చూస్తూ ప్రేమగా నవ్వుతుంది. CAMERA
+HOLDS ఆమె నవ్వు మీద, సీన్ మెల్లగా DISSOLVE అవుతుంది.
 
                                                   DISSOLVE TO:
 
@@ -230,8 +239,9 @@ WIDE SHOT - క్షణంలో మంచం దిగేస్తుంది
 
 OVER THE SHOULDER (AADHYA) - Scene 2 నుంచి REPEAT SETUP.
 నిన్నటిలాగే: కార్తీక్ తలుపు దగ్గర, బయటికి వెళ్తూ, హెల్మెట్
-పెట్టుకుని కనిపిస్తాడు. FOCUS హెల్మెట్ మీద.
-//IN THIS SCENE WE SHALL USE FOCUS ON HELMET WITH A CLOSE UP
+పెట్టుకుని కనిపిస్తాడు.
+
+CLOSE UP - కార్తీక్ తల మీద హెల్మెట్. FOCUS హెల్మెట్ మీద.
 
 CLOSE UP - ఆధ్య ఊపిరి పీల్చుకుంటుంది. ప్రశాంతంగా మారి, ఒక
 చిన్న నవ్వు నవ్వుతుంది.
@@ -247,8 +257,8 @@ INSERT - THE CLOCK: 3:30.
 WIDE SHOT - Scene 3 నుంచి REPEAT SETUP. ఆధ్య ఎప్పటిలా school
 నుంచి ఆడుతూ పాడుతూ లోపలికి వస్తుంది.
 
-QUICK CUTS - బ్యాగ్, లంచ్ బాక్స్, shoes అన్నీ నేల మీద పడతాయి.
-//USE A WIDE SHOT FOR THIS
+WIDE SHOT - ఒకే ఫ్రేమ్‌లో: బ్యాగ్, లంచ్ బాక్స్, shoes అన్నీ నేల
+మీద పడతాయి.
 
 MEDIUM SHOT - ఆధ్య సోఫా మీద కూర్చుంటుంది.
 
@@ -437,7 +447,7 @@ MEDIUM SHOT - కార్తీక్ ఆధ్యని ఎత్తుకు�
 WIDE SHOT - ముగ్గురూ కారు ఎక్కుతారు.
 
 HIGH ANGLE - కారు హాస్పిటల్ వైపు బయల్దేరుతుంది. టెయిల్‌లైట్లు
-దూరమయ్యేవరకు CAMERA HOLDS.*****
+దూరమయ్యేవరకు CAMERA HOLDS.
 
                                                        CUT TO:
 
@@ -504,7 +514,8 @@ HIGH ANGLE, OVERHEAD - Scene 6 నుంచి REPEAT SETUP. ముగ్గు�
 
 17  INT. KARTHIK'S HOUSE - BEDROOM - MORNING
 
-CLOSE UP - ఆధ్య నిద్రపోతోంది. కిటికీలో అప్పటికే పగటి వెలుతురు.
+AADHYA'S POV - BLACK SCREEN. ఆధ్య కళ్ళు ఇంకా మూసుకునే ఉన్నాయి.
+గాఢ నిద్రలో ఉంది. (అప్పటికే పగలు అయింది.)
 
                          KARTHIK (O.S.)
           బై, స్నేహా!
@@ -575,9 +586,10 @@ TRACKING SHOT, ALONGSIDE - ఒక చేత్తో bike handle పట్టు
 బయటకు తీసి, ఎవరు call చేశారో చూడటానికి, కిందకు screen వైపు
 చూస్తాడు.
 
-LOW ANGLE, WIDE SHOT - ఒక కారు పెద్ద శబ్దంతో (ROAR), చాలా
-స్పీడ్‌గా, ప్రమాదకరంగా దగ్గరగా అతన్ని ఓవర్‌టేక్ చేసుకుంటూ
-దూసుకుపోతుంది.
+KARTHIK'S POV - CLOSE. phone screen నుంచి తల ఎత్తగానే, ఒక కారు
+పెద్ద శబ్దంతో (ROAR), చాలా స్పీడ్‌గా, ప్రమాదకరంగా దగ్గరగా అతన్ని
+ఓవర్‌టేక్ చేసుకుంటూ దూసుకుపోతుంది. కారు ఫ్రేమ్ మొత్తం నిండిపోతుంది.
+ఒక్కసారిగా వచ్చే ఈ shot ప్రేక్షకులకి ఒక JOLT ఇవ్వాలి.
 
 CLOSE UP - కార్తీక్ ఉలిక్కిపడతాడు.
 
