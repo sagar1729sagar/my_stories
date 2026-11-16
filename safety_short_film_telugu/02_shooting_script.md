@@ -16,6 +16,7 @@ FADE IN:
 
 WIDE SHOT - ఇంకా చీకటిగా ఉంది. ఆధ్య నిద్రలో ఉంది. గోడ గడియారం
 TICK శబ్దం మాత్రమే వినిపిస్తోంది.
+// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
 
 EXTREME CLOSE UP - ఒక బీరువా తలుపు. అది కిర్రుమని (CREAK)
 తెరుచుకుంటుంది.
@@ -23,23 +24,30 @@ EXTREME CLOSE UP - ఒక బీరువా తలుపు. అది కి�
 MEDIUM SHOT - కార్తీక్ (38) వీలైనంత నిశ్శబ్దంగా తన బట్టలు బయటకు
 తీస్తాడు. ఈ రోజు అతనికి morning shift. ఉదయమే ఆరు గంటల లోపే
 బయల్దేరాలి.
+// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
 
 LOW ANGLE, BED HEIGHT - బీరువా చేసిన కిర్రు శబ్దానికి మంచం మీద
 పడుకుని ఉన్న ఆధ్య (8) కదులుతుంది. కానీ ఆమె కంగారు పడదు. ఈ శబ్దం
 ఆమెకు బాగా తెలుసు.
+//Here the subject should be blur. It should reflect that there is a little girl on bed but her face shuld not be visible. Low light can be used
 
 CLOSE UP - ఆధ్య. ఆమె కళ్ళు సగం తెరుచుకుంటాయి. SHALLOW FOCUS: ఆమె
 కనురెప్పలు షార్ప్‌గా, వెనకాల కదులుతున్న కార్తీక్ ఒక మసక నీడలా.
+// In this shot, the camera is supposed to be aadhya's eyes
 
 AADHYA'S POV - ఆమెకు ఎదురుగా గోడ గడియారం. అది FOCUS లోకి
 వస్తుంది: 5:20.
+// In this shot, the camera is supposed to be aadhya's eyes
 
 CLOSE UP - ఆధ్య మళ్ళీ కళ్ళు మూసుకుని నిద్రలోకి జారుకుంటుంది.
+// In this shot, the camera is supposed to be aadhya's eyes
 
 LATER - SAME ANGLE. ఆఫ్ స్క్రీన్, ముందు తలుపు కిర్రుమని
 తెరుచుకుంటుంది. ఆధ్య కళ్ళు మళ్ళీ బద్ధకంగా తెరుచుకుంటాయి.
+// In this shot, the camera is supposed to be aadhya's eyes. So its a black screen with only sound
 
 INSERT - THE CLOCK: 5:45.
+// In this shot, the camera is supposed to be aadhya's eyes
 
                          KARTHIK (O.S.)
           Bye, స్నేహా.
@@ -49,6 +57,7 @@ CLOSE UP - ఆధ్య ఒక్కసారిగా లేచి కూర్
 
 WIDE SHOT - గబగబా మంచం దిగి, ఆందోళనగా గదిలోంచి బయటకు
 పరిగెడుతుంది. CAMERA WHIP PANS ఆమెతో పాటు గుమ్మం వరకు.
+//Wide shot till aadhya get down of bed.  Later normal shot where camera pans behind aadhya
 
                                                        CUT TO:
 
@@ -62,6 +71,7 @@ DEEP FOCUS: ముందు భాగంలో ఆధ్య భుజం మస�
 స్పష్టంగా.
 
 EXTREME CLOSE UP - కార్తీక్ హెల్మెట్ బెల్ట్ బిగించుకుంటాడు.
+//EXTREME CLOSE UP not required. We donot want tohint that it is about helmet. Just normal shot showing Karthik is enough
 
 CLOSE UP - ఆధ్య. ఆందోళన నిండిన ఆమె ముఖం చిన్న నవ్వుగా మారుతుంది.
 FOCUS HOLDS ఆమె కళ్ళ మీద.
@@ -78,7 +88,7 @@ MEDIUM TWO SHOT - అక్కడ నవ్వుతూ నిలబడి ఉ�
           స్కూల్‌కి నేను లేపుతాలే.
 
 MEDIUM SHOT - ఆధ్య తల ఊపి, ఇంకా నవ్వుతూనే, మెల్లగా బెడ్‌రూమ్
-వైపు నడుస్తుంది. CAMERA HOLDS ఆమె వెళ్తుంటే చూస్తున్న స్నేహ
+వైపు నడుస్తుంది. CAMERA HOLDS ఆధ్య వెళ్తుంటే చూస్తున్న స్నేహ
 మీద.
 
                                                        CUT TO:
@@ -173,6 +183,7 @@ CLOSE UP - HANDS. ఆధ్య చిన్ని చేతులు కార�
 
 WIDE SHOT - స్నేహ కార్తీక్ కోసం గ్లాసుతో నీళ్ళు తీసుకుని కిచెన్
 నుంచి వస్తుంది.
+//lETS ADD FEW MOR SHOTS HERE. AADHYA TAKES HELMET FROM AKRTHIK HAND, PUT IT ON TABLE WHICH IS JSUT BESIDE HER AND HUGS HER DAD, MOM SNEHA SMILES AS THE SCENE DISSOLVES SMOOTHLY
 
                                                   DISSOLVE TO:
 
@@ -220,6 +231,7 @@ WIDE SHOT - క్షణంలో మంచం దిగేస్తుంది
 OVER THE SHOULDER (AADHYA) - Scene 2 నుంచి REPEAT SETUP.
 నిన్నటిలాగే: కార్తీక్ తలుపు దగ్గర, బయటికి వెళ్తూ, హెల్మెట్
 పెట్టుకుని కనిపిస్తాడు. FOCUS హెల్మెట్ మీద.
+//IN THIS SCENE WE SHALL USE FOCUS ON HELMET WITH A CLOSE UP
 
 CLOSE UP - ఆధ్య ఊపిరి పీల్చుకుంటుంది. ప్రశాంతంగా మారి, ఒక
 చిన్న నవ్వు నవ్వుతుంది.
@@ -236,6 +248,7 @@ WIDE SHOT - Scene 3 నుంచి REPEAT SETUP. ఆధ్య ఎప్పట�
 నుంచి ఆడుతూ పాడుతూ లోపలికి వస్తుంది.
 
 QUICK CUTS - బ్యాగ్, లంచ్ బాక్స్, shoes అన్నీ నేల మీద పడతాయి.
+//USE A WIDE SHOT FOR THIS
 
 MEDIUM SHOT - ఆధ్య సోఫా మీద కూర్చుంటుంది.
 
@@ -424,7 +437,7 @@ MEDIUM SHOT - కార్తీక్ ఆధ్యని ఎత్తుకు�
 WIDE SHOT - ముగ్గురూ కారు ఎక్కుతారు.
 
 HIGH ANGLE - కారు హాస్పిటల్ వైపు బయల్దేరుతుంది. టెయిల్‌లైట్లు
-దూరమయ్యేవరకు CAMERA HOLDS.
+దూరమయ్యేవరకు CAMERA HOLDS.*****
 
                                                        CUT TO:
 
