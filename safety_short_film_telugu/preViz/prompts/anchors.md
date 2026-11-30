@@ -20,12 +20,12 @@
 |---|---|---|---|---|---|
 | 1 | `LOC_01` | Location | `assets/locations/LOC_01_yard_gantry_wide.png` | `SH01`, `SH02` | ☑ Approved |
 | 2 | `LOC_02` | Location | `assets/locations/LOC_02_yard_profile_axis.png` | `SH11`, `SH14`, `SH17`, `SH19`, `SH23` | ☑ Approved |
-| 3 | `LOC_03` | Location | `assets/locations/LOC_03_yard_center_aisle.png` | `SH05`, `SH09`, `SH16`, `SH21` | ☐ Pending |
-| 4 | `CHAR_01` | Character | `assets/characters/CHAR_01_raju_no_ppe.png` | `SH05`–`SH09`, `SH11`, `SH14`–`SH16`, `SH20`, `SH22`–`SH26` | ☐ Pending |
-| 5 | `CHAR_02` | Character | `assets/characters/CHAR_02_rigger_full_ppe.png` | `SH03`, `SH13`, `SH14` | ☐ Pending |
-| 6 | `CGI_01` | CGI Element | `assets/cgi/CGI_01_steel_bloom_dual_slings.png` | `SH02`, `SH04`, `SH09`, `SH11`, `SH12`, `SH15`, `SH17`, `SH19` | ☐ Pending |
-| 7 | `CGI_02` | CGI Element | `assets/cgi/CGI_02_snapped_wire_sling.png` | `SH10`, `SH18` | ☐ Pending |
-| 8 | `CGI_03` | CGI Element | `assets/cgi/CGI_03_steel_pipe_stack.png` | `SH11`, `SH17`, `SH21`–`SH26` | ☐ Pending |
+| 3 | `LOC_03` | Location | `assets/locations/LOC_03_yard_center_aisle.png` | `SH05`, `SH09`, `SH16`, `SH21` | ☑ Approved |
+| 4 | `CHAR_01` | Character | `assets/characters/CHAR_01_raju_no_ppe.png` | `SH05`–`SH09`, `SH11`, `SH14`–`SH16`, `SH20`, `SH22`–`SH26` | ☑ Approved |
+| 5 | `CHAR_02` | Character | `assets/characters/CHAR_02_rigger_full_ppe.png` | `SH03`, `SH13`, `SH14` | ☑ Approved |
+| 6 | `CGI_01` | CGI Element | `assets/cgi/CGI_01_steel_bloom_dual_slings.png` | `SH02`, `SH04`, `SH09`, `SH11`, `SH12`, `SH15`, `SH17`, `SH19` | ☑ Approved |
+| 7 | `CGI_02` | CGI Element | `assets/cgi/CGI_02_snapped_wire_sling.png` | `SH10`, `SH18` | ☑ Approved |
+| 8 | `CGI_03` | CGI Element | `assets/cgi/CGI_03_steel_pipe_stack.png` | `SH11`, `SH17`, `SH21`–`SH26` | ☑ Approved |
 
 ---
 
@@ -61,7 +61,7 @@
 - **Target File:** `assets/characters/CHAR_01_raju_no_ppe.png`
 - **Purpose:** Locks Raju's face, build, hairstyle, clothing, and regular footwear across all 15+ shots he appears in — critically establishing **NO helmet, NO goggles, NO safety shoes**.
 - **Prompt:**
-  > Cinematic live-action character reference sheet, 16:9 widescreen, split cleanly into three matching photographic views on one neutral dusty steel-warehouse backdrop under warm amber sodium-vapor industrial lighting: Left panel — full-body front view; Center panel — full-body side profile view; Right panel — tight head-and-shoulders close-up portrait. Subject: Raju, a 36-year-old South Indian (Telugu) steel plant supervisor, natural realistic everyday appearance, medium-athletic dad build, warm brown skin, short neat black hair, neatly trimmed black mustache with light stubble, calm confident expression. Exact wardrobe (strictly NO safety PPE): slightly dusty light slate-blue cotton collared button-up work shirt with sleeves neatly rolled to mid-forearm, dark charcoal formal work trousers with a worn black leather belt, simple steel wristwatch on left wrist, and regular dark brown everyday leather office shoes (explicitly NOT industrial safety boots). Completely bare-headed (NO hard hat/helmet) and unprotected eyes (NO goggles/glasses). Photorealistic 35mm Indian cinema lighting, harsh amber sodium-vapor overhead rim light and realistic shadows, authentic fabric wrinkles and dust, no text labels, no watermarks.
+  > Cinematic live-action character reference sheet, 16:9 widescreen, split cleanly into three matching photographic views on one neutral dusty steel-warehouse backdrop under warm amber sodium-vapor industrial lighting: Left panel — full-body front view; Center panel — full-body side profile view; Right panel — tight head-and-shoulders close-up portrait. Subject: Raju, a 36-year-old South Indian (Telugu) steel plant supervisor, natural realistic everyday appearance, medium-athletic dad build, warm brown skin, short neat black hair, neatly trimmed black mustache with light stubble, calm confident expression. Exact wardrobe (strictly NO safety PPE): slightly dusty light slate-blue cotton collared button-up work shirt with sleeves neatly rolled to mid-forearm, dark charcoal formal work trousers with a worn black leather belt, simple steel wristwatch on left wrist, and worn dark-brown everyday Indian leather chappals / open slip-on slippers on bare feet (no socks, explicitly NOT closed shoes or industrial safety boots). Completely bare-headed (NO hard hat/helmet) and unprotected eyes (NO goggles/glasses). Photorealistic 35mm Indian cinema lighting, harsh amber sodium-vapor overhead rim light and realistic shadows, authentic fabric wrinkles and dust, no text labels, no watermarks.
 
 ---
 
@@ -95,4 +95,4 @@
 - **Target File:** `assets/cgi/CGI_03_steel_pipe_stack.png`
 - **Purpose:** Locks pipe diameter, wall thickness, dusty dark-steel finish, and stack structure for the collision and avalanche sequence (`SH17`, `SH22`–`SH26`).
 - **Prompt:**
-  > Grounded cinematic VFX prop reference still, 16:9 widescreen, 35mm eye-level cinema lens shot inside a dusty Indian steel plant warehouse under harsh amber sodium-vapor overhead lighting. A tall, imposing 2.5-meter pyramid stack of heavy cylindrical industrial steel pipes (each pipe 25cm diameter, 4.5 meters long, thick hollow circular steel walls, dark weathered charcoal-grey mill scale with realistic surface rust streaks and fine grey industrial dust). The stack sits on worn timber skids on a dusty cracked concrete floor, with two loose steel pipes lying near the concrete base in the foreground showing their heavy scale and cylindrical profile. Warm amber sodium-vapor light glinting sharply along the curved metallic tops of the pipes, thick hazy dust in the air. Clean prop reference with no people, photorealistic 35mm film grain, no text, no watermark.
+  > Grounded cinematic VFX prop reference still, 16:9 widescreen, 35mm eye-level cinema lens shot inside a dusty Indian steel plant warehouse under harsh amber sodium-vapor overhead lighting. A towering, imposing 3-meter+ pyramid stack (10–12 stacked tiers) of heavy cylindrical industrial steel pipes (each pipe 25cm diameter, 4.5 meters long, thick hollow circular steel walls, dark weathered charcoal-grey mill scale with realistic surface rust streaks and fine grey industrial dust). The stack sits on worn timber skids on a dusty cracked concrete floor, with two loose steel pipes lying near the concrete base in the foreground showing their heavy scale and cylindrical profile. Warm amber sodium-vapor light glinting sharply along the curved metallic tops of the pipes, thick hazy dust in the air. Clean prop reference with no people, photorealistic 35mm film grain, no text, no watermark.

@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
 **Last Updated:** 2026-11-30  
-**Current Status:** Stage 2 in progress — **Anchors 1–2 of 8 (`LOC_01`, `LOC_02`) APPROVED & LOCKED**.  
-**Immediate Next Action on Resume:** Generate **Anchor #3 (`LOC_03_yard_center_aisle.png`)**, save it as PNG, and **STOP for user visual review & approval** before generating Anchor #4.
+**Current Status:** **Stage 2 COMPLETE** — **All 8 of 8 Visual Anchors (`LOC_01`–`LOC_03`, `CHAR_01`–`CHAR_02`, `CGI_01`–`CGI_03`) APPROVED & LOCKED**.  
+**Immediate Next Action on Resume:** Begin **Stage 3** — write `preViz/prompts/keyframes.md` (covering all 26 shots `SH01`–`SH26` = 36 keyframes) and **STOP for user review & approval** before generating keyframe images.
 
 ---
 
@@ -33,7 +33,7 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
   - An open dusty grey concrete walkway runs down the **center**.
   - On the **left side**, an Indian flatbed truck (loaded with blooms) sits beneath weathered yellow-and-rust overhead EOT gantry cranes with hanging chains/hooks.
 - **Critical Character PPE Contrast:**
-  - **Raju (36, Healthy):** Strictly **ZERO PPE** — bare-headed (no helmet), no goggles, regular everyday dark leather shoes (no safety boots), dusty light slate-blue rolled-sleeve collared work shirt, dark charcoal trousers.
+  - **Raju (36, Healthy):** Strictly **ZERO PPE** — bare-headed (no helmet), no goggles, worn dark-brown everyday Indian leather chappals / slippers on bare feet (no socks, no safety boots), dusty light slate-blue rolled-sleeve collared work shirt, dark charcoal trousers.
   - **Hero Rigger (32) & Yard Riggers:** **FULL PPE** — yellow hard hat with chin strap, clear safety goggles, dusty fluorescent orange high-vis reflective vest over dark navy work shirt, heavy leather gloves, rugged black steel-toe safety boots.
 
 ---
@@ -49,27 +49,32 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 2** | Master Visual Anchor Prompts (8 anchors, updated for both-sides unordered stacks) | `preViz/prompts/anchors.md` | ☑ Approved |
 | **Stage 2** | **Anchor #1 (`LOC_01`)** — High-angle gantry wide establishing plate (`1376×768` PNG) | `preViz/assets/locations/LOC_01_yard_gantry_wide.png` | ☑ **Approved & Locked** |
 | **Stage 2** | **Anchor #2 (`LOC_02`)** — Eye-level 35mm perpendicular side-profile master axis (`1376×768` PNG) | `preViz/assets/locations/LOC_02_yard_profile_axis.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #3 (`LOC_03`)** — Eye-level 35mm center walkway corridor (`1376×768` PNG) | `preViz/assets/locations/LOC_03_yard_center_aisle.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #4 (`CHAR_01`)** — Raju (36, Healthy, ZERO PPE, Indian chappals) 3-view sheet (`1376×768` PNG) | `preViz/assets/characters/CHAR_01_raju_no_ppe.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #5 (`CHAR_02`)** — Hero Rigger (32, FULL PPE) 3-view sheet (`1376×768` PNG) | `preViz/assets/characters/CHAR_02_rigger_full_ppe.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #6 (`CGI_01`)** — 6m rectangular steel bloom suspended by dual wire-rope slings (`1376×768` PNG) | `preViz/assets/cgi/CGI_01_steel_bloom_dual_slings.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #7 (`CGI_02`)** — 100mm macro snapped wire-rope sling at crane hook (`1376×768` PNG) | `preViz/assets/cgi/CGI_02_snapped_wire_sling.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #8 (`CGI_03`)** — Towering 3m+ heavy 25cm steel pipe pyramid stack + two loose pipes (`1376×768` PNG) | `preViz/assets/cgi/CGI_03_steel_pipe_stack.png` | ☑ **Approved & Locked** |
 
 ---
 
 ## 4. What To Do Next (Step-by-Step Future Plan)
 
-### A. Finish Stage 2 — Generate & Approve Remaining 6 Visual Anchors (ONE AT A TIME!)
-*Always align every new anchor visually with our previously approved anchors (`LOC_01`, `LOC_02`, and later `CHAR_01`, `CHAR_02`, `CGI_01`–`CGI_03`). Use `ImagePaths` reference conditioning when keeping the same view/subject/identity (e.g., `LOC_03` down-the-aisle from `LOC_01`, and all Stage 3 keyframes referencing locked location + character + CGI anchors); when rotating the camera 90° for a brand-new location angle, inspect the approved anchors and match their exact architecture/lighting DNA without over-locking the old perspective. Convert every output `.jpg` to `.png` at the exact target path, update the checklist in `prompts/anchors.md` and `PROGRESS_AND_RESUME_GUIDE.md`, and wait for user approval before moving to the next anchor.*
+### A. Stage 2 — Visual Anchors (`8 / 8` COMPLETE & LOCKED)
+*All 8 visual anchors are approved and locked as `1376×768` PNGs under `preViz/assets/`. Reference these locked anchors (up to 3 `ImagePaths` per generation) across all Stage 3 keyframes.*
 
-1. ☑ **Anchor #2 (`LOC_02`)** — `assets/locations/LOC_02_yard_profile_axis.png` *(Approved & Locked)*
-2. ☐ **Anchor #3 (`LOC_03`)** — `assets/locations/LOC_03_yard_center_aisle.png` *(Eye-level 35mm center walkway corridor looking down the aisle with unordered bloom/pipe stacks on BOTH sides, gantry cranes & truck left; match `LOC_01` & `LOC_02`)* ← **START HERE ON RESUME**
-3. ☐ **Anchor #4 (`CHAR_01`)** — `assets/characters/CHAR_01_raju_no_ppe.png` *(3-view sheet: Front Full-Body, Side Profile, Tight Portrait — Raju, 36, South Indian supervisor, ZERO PPE, in `LOC_01` amber lighting)*
-4. ☐ **Anchor #5 (`CHAR_02`)** — `assets/characters/CHAR_02_rigger_full_ppe.png` *(3-view sheet: Front Full-Body, Side Profile, Tight Portrait — Hero Rigger, 32, South Indian worker, FULL PPE, in `LOC_01` amber lighting)*
-5. ☐ **Anchor #6 (`CGI_01`)** — `assets/cgi/CGI_01_steel_bloom_dual_slings.png` *(6m heavy rectangular steel bloom suspended horizontally by TWO wire-rope slings, one at each end, from overhead crane hook)*
-6. ☐ **Anchor #7 (`CGI_02`)** — `assets/cgi/CGI_02_snapped_wire_sling.png` *(100mm macro shot of frayed wire-rope sling violently snapping at crane shackle with sparks & dust)*
-7. ☐ **Anchor #8 (`CGI_03`)** — `assets/cgi/CGI_03_steel_pipe_stack.png` *(2.5m heavy 25cm industrial steel pipe pyramid stack + two loose pipes at concrete base)*
-
-*⏸ Once all 8 anchors are approved, confirm Stage 2 complete before entering Stage 3.*
+1. ☑ **Anchor #1 (`LOC_01`)** — `assets/locations/LOC_01_yard_gantry_wide.png` *(Approved & Locked)*
+2. ☑ **Anchor #2 (`LOC_02`)** — `assets/locations/LOC_02_yard_profile_axis.png` *(Approved & Locked)*
+3. ☑ **Anchor #3 (`LOC_03`)** — `assets/locations/LOC_03_yard_center_aisle.png` *(Approved & Locked)*
+4. ☑ **Anchor #4 (`CHAR_01`)** — `assets/characters/CHAR_01_raju_no_ppe.png` *(Approved & Locked — Indian leather chappals/slippers)*
+5. ☑ **Anchor #5 (`CHAR_02`)** — `assets/characters/CHAR_02_rigger_full_ppe.png` *(Approved & Locked)*
+6. ☑ **Anchor #6 (`CGI_01`)** — `assets/cgi/CGI_01_steel_bloom_dual_slings.png` *(Approved & Locked)*
+7. ☑ **Anchor #7 (`CGI_02`)** — `assets/cgi/CGI_02_snapped_wire_sling.png` *(Approved & Locked)*
+8. ☑ **Anchor #8 (`CGI_03`)** — `assets/cgi/CGI_03_steel_pipe_stack.png` *(Approved & Locked — raised to towering 3m+ stack)*
 
 ---
 
-### B. Stage 3 — Keyframes / Storyboard Frames (`prompts/keyframes.md` → `assets/keyframes/`)
+### B. Stage 3 — Keyframes / Storyboard Frames (`prompts/keyframes.md` → `assets/keyframes/`) ← **START HERE ON RESUME**
 1. Write `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images**:
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
@@ -106,4 +111,4 @@ agy -r e65cad5c-7f4e-4282-a2e4-9b2080b876a6
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/anchors.md`. Inspect our approved anchors at `preViz/assets/locations/LOC_01_yard_gantry_wide.png` and `preViz/assets/locations/LOC_02_yard_profile_axis.png`, then resume Stage 2 by generating **Anchor #3 (`LOC_03_yard_center_aisle.png`)** and pause for my review before generating Anchor #4.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/shot_list.md`, and `preViz/prompts/anchors.md`. All 8 Stage 2 visual anchors are approved and locked under `preViz/assets/`. Begin **Stage 3** by drafting `preViz/prompts/keyframes.md` (all 26 shots / 36 keyframes referencing our locked anchors) and pause for my review before generating any keyframe images.
