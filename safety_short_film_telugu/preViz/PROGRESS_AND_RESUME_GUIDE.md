@@ -1,13 +1,13 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-11-28  
-**Current Status:** Stage 2 in progress — **Anchor 1 of 8 (`LOC_01`) APPROVED & LOCKED**.  
-**Immediate Next Action on Resume:** Generate **Anchor #2 (`LOC_02_yard_profile_axis.png`)**, save it as PNG, and **STOP for user visual review & approval** before generating Anchor #3.
+**Last Updated:** 2026-11-30  
+**Current Status:** Stage 2 in progress — **Anchors 1–2 of 8 (`LOC_01`, `LOC_02`) APPROVED & LOCKED**.  
+**Immediate Next Action on Resume:** Generate **Anchor #3 (`LOC_03_yard_center_aisle.png`)**, save it as PNG, and **STOP for user visual review & approval** before generating Anchor #4.
 
 ---
 
 ## 1. What We Are Trying to Do (Project Goal)
-We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene 28 (`INT. STEEL PLANT - BLOOM UNLOADING YARD - CONTINUOUS`)** of the original Telugu short film **SAFETY** (`E:\my_stories\safety_short_film_telugu\`).
+We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene 28 (`INT. STEEL PLANT - BLOOM UNLOADING YARD - CONTINUOUS`)** of the original Telugu short film **SAFETY** (`D:\my_stories\safety_short_film_telugu\`).
 
 - **Story Context of Scene 28:** This is a **Flashback-within-a-Flashback** (told by a 6-year-old girl in the school van to 8-year-old protagonist Aadhya). Raju (36), a healthy steel-plant supervisor, skips his safety helmet, goggles, and safety shoes for a quick "5-minute pre-lunch inspection" in the bloom unloading yard. An overhead crane sling snaps; a full-PPE rigger pulls Raju clear of the swinging steel bloom, which smashes into a pipe stack, snaps the second sling, crashes to the floor in a blinding dust cloud, and causes Raju to slip on a rolling pipe and get buried/knocked unconscious by falling steel pipes.
 - **End Goal:** Following `pre_viz_director_agent_instructions.md`, take Scene 28 step-by-step from script breakdown → locked visual anchors → storyboard keyframes → Image-to-Video (I2V) motion prompts → FFmpeg-assembled animatic (`output/animatic_v1.mp4`) that serves as a practical live-action + CGI blueprint for the real film shoot.
@@ -48,16 +48,17 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 1** | Master 26-shot Pre-Viz Shot List (`SH01`–`SH26`) | `preViz/shot_list.md` | ☑ Approved |
 | **Stage 2** | Master Visual Anchor Prompts (8 anchors, updated for both-sides unordered stacks) | `preViz/prompts/anchors.md` | ☑ Approved |
 | **Stage 2** | **Anchor #1 (`LOC_01`)** — High-angle gantry wide establishing plate (`1376×768` PNG) | `preViz/assets/locations/LOC_01_yard_gantry_wide.png` | ☑ **Approved & Locked** |
+| **Stage 2** | **Anchor #2 (`LOC_02`)** — Eye-level 35mm perpendicular side-profile master axis (`1376×768` PNG) | `preViz/assets/locations/LOC_02_yard_profile_axis.png` | ☑ **Approved & Locked** |
 
 ---
 
 ## 4. What To Do Next (Step-by-Step Future Plan)
 
-### A. Finish Stage 2 — Generate & Approve Remaining 7 Visual Anchors (ONE AT A TIME!)
-*Always pass previously approved anchors (especially `assets/locations/LOC_01_yard_gantry_wide.png`) as style/architecture/lighting references to `image-generator`, convert the output `.jpg` to `.png` at the exact target path, update the checklist in `prompts/anchors.md`, and wait for user approval before moving to the next anchor.*
+### A. Finish Stage 2 — Generate & Approve Remaining 6 Visual Anchors (ONE AT A TIME!)
+*Always align every new anchor visually with our previously approved anchors (`LOC_01`, `LOC_02`, and later `CHAR_01`, `CHAR_02`, `CGI_01`–`CGI_03`). Use `ImagePaths` reference conditioning when keeping the same view/subject/identity (e.g., `LOC_03` down-the-aisle from `LOC_01`, and all Stage 3 keyframes referencing locked location + character + CGI anchors); when rotating the camera 90° for a brand-new location angle, inspect the approved anchors and match their exact architecture/lighting DNA without over-locking the old perspective. Convert every output `.jpg` to `.png` at the exact target path, update the checklist in `prompts/anchors.md` and `PROGRESS_AND_RESUME_GUIDE.md`, and wait for user approval before moving to the next anchor.*
 
-1. ☐ **Anchor #2 (`LOC_02`)** — `assets/locations/LOC_02_yard_profile_axis.png` *(Eye-level 35mm side-profile master axis: uneven scattered bloom/pipe stacks on left, open concrete center, tall unstable 2.5m steel pipe pyramid on right; match `LOC_01` amber lighting & architecture)* ← **START HERE ON RESUME**
-2. ☐ **Anchor #3 (`LOC_03`)** — `assets/locations/LOC_03_yard_center_aisle.png` *(Eye-level 35mm center walkway corridor looking down the aisle with unordered bloom/pipe stacks on BOTH sides, gantry cranes & truck left; match `LOC_01`)*
+1. ☑ **Anchor #2 (`LOC_02`)** — `assets/locations/LOC_02_yard_profile_axis.png` *(Approved & Locked)*
+2. ☐ **Anchor #3 (`LOC_03`)** — `assets/locations/LOC_03_yard_center_aisle.png` *(Eye-level 35mm center walkway corridor looking down the aisle with unordered bloom/pipe stacks on BOTH sides, gantry cranes & truck left; match `LOC_01` & `LOC_02`)* ← **START HERE ON RESUME**
 3. ☐ **Anchor #4 (`CHAR_01`)** — `assets/characters/CHAR_01_raju_no_ppe.png` *(3-view sheet: Front Full-Body, Side Profile, Tight Portrait — Raju, 36, South Indian supervisor, ZERO PPE, in `LOC_01` amber lighting)*
 4. ☐ **Anchor #5 (`CHAR_02`)** — `assets/characters/CHAR_02_rigger_full_ppe.png` *(3-view sheet: Front Full-Body, Side Profile, Tight Portrait — Hero Rigger, 32, South Indian worker, FULL PPE, in `LOC_01` amber lighting)*
 5. ☐ **Anchor #6 (`CGI_01`)** — `assets/cgi/CGI_01_steel_bloom_dual_slings.png` *(6m heavy rectangular steel bloom suspended horizontally by TWO wire-rope slings, one at each end, from overhead crane hook)*
@@ -95,14 +96,14 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 ## 5. How to Resume (CLI Command & Copy-Paste Prompt)
 
 ### Option A — Resume This Exact `agy` Conversation
-Open `cmd` in `E:\my_stories` and run:
+Open `cmd` in `D:\my_stories\safety_short_film_telugu` and run:
 ```cmd
-cd /d E:\my_stories
-agy -r c5852965-de01-4dc7-a814-f1e12bf1775b
+cd /d D:\my_stories\safety_short_film_telugu
+agy -r e65cad5c-7f4e-4282-a2e4-9b2080b876a6
 ```
 *(Or simply `agy -c` if this was your most recent conversation.)*
 
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
-Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside its parent folder (or inside `safety_short_film_telugu`), and paste this:
+Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `safety_short_film_telugu/preViz/PROGRESS_AND_RESUME_GUIDE.md`, `safety_short_film_telugu/preViz/pre_viz_director_agent_instructions.md`, and `safety_short_film_telugu/preViz/prompts/anchors.md`. Inspect our approved Anchor #1 at `safety_short_film_telugu/preViz/assets/locations/LOC_01_yard_gantry_wide.png`, then resume Stage 2 by generating **Anchor #2 (`LOC_02_yard_profile_axis.png`)** and pause for my review before generating Anchor #3.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/anchors.md`. Inspect our approved anchors at `preViz/assets/locations/LOC_01_yard_gantry_wide.png` and `preViz/assets/locations/LOC_02_yard_profile_axis.png`, then resume Stage 2 by generating **Anchor #3 (`LOC_03_yard_center_aisle.png`)** and pause for my review before generating Anchor #4.

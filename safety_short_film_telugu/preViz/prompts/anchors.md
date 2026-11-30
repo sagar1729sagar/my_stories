@@ -19,7 +19,7 @@
 | Order | Anchor ID | Category | Target File Path | Used In Shots | Status |
 |---|---|---|---|---|---|
 | 1 | `LOC_01` | Location | `assets/locations/LOC_01_yard_gantry_wide.png` | `SH01`, `SH02` | ☑ Approved |
-| 2 | `LOC_02` | Location | `assets/locations/LOC_02_yard_profile_axis.png` | `SH11`, `SH14`, `SH17`, `SH19`, `SH23` | ☐ Pending |
+| 2 | `LOC_02` | Location | `assets/locations/LOC_02_yard_profile_axis.png` | `SH11`, `SH14`, `SH17`, `SH19`, `SH23` | ☑ Approved |
 | 3 | `LOC_03` | Location | `assets/locations/LOC_03_yard_center_aisle.png` | `SH05`, `SH09`, `SH16`, `SH21` | ☐ Pending |
 | 4 | `CHAR_01` | Character | `assets/characters/CHAR_01_raju_no_ppe.png` | `SH05`–`SH09`, `SH11`, `SH14`–`SH16`, `SH20`, `SH22`–`SH26` | ☐ Pending |
 | 5 | `CHAR_02` | Character | `assets/characters/CHAR_02_rigger_full_ppe.png` | `SH03`, `SH13`, `SH14` | ☐ Pending |
