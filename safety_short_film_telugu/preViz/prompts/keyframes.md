@@ -1,0 +1,342 @@
+# SAFETY — Stage 3: Master Keyframe Prompts (Scene 28)
+
+**Project:** SAFETY (తెలుగు షార్ట్ ఫిల్మ్) — Scene 28 (`INT. STEEL PLANT - BLOOM UNLOADING YARD - CONTINUOUS`)  
+**Stage:** Stage 3 — Storyboard Keyframes *(For Review & Approval before Image Generation)*  
+**Aspect Ratio:** `16:9` Standard HD (`1376×768` PNG generation target → normalized to `1920×1080` in Stage 5)  
+**Total Shots:** 26 (`SH01`–`SH26`) | **Total Keyframes:** 36 (`16` Start-only + `10` Start/End pairs)  
+
+---
+
+## Global Continuity Rules & Locked Anchor Mapping
+
+### Locked Stage 2 Visual Anchors (`assets/`)
+| Anchor ID | Locked File Path | Role in Stage 3 |
+|---|---|---|
+| `LOC_01` | `assets/locations/LOC_01_yard_gantry_wide.png` | High-angle gantry wide yard geography |
+| `LOC_02` | `assets/locations/LOC_02_yard_profile_axis.png` | Eye-level 35mm side-profile master axis (`SH11`, `SH14`, `SH17`, `SH19`, `SH23`) |
+| `LOC_03` | `assets/locations/LOC_03_yard_center_aisle.png` | Eye-level 35mm center walkway corridor (`SH05`, `SH09`, `SH16`, `SH21`) |
+| `CHAR_01` | `assets/characters/CHAR_01_raju_no_ppe.png` | **Raju (36, Healthy, ZERO PPE)** — bare head, no goggles, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, steel watch on left wrist, **worn brown Indian leather chappals/slippers** on bare feet |
+| `CHAR_02` | `assets/characters/CHAR_02_rigger_full_ppe.png` | **Hero Rigger (32, FULL PPE)** — yellow hard hat with fastened chin strap, clear wraparound goggles, dusty fluorescent orange high-vis vest over dark navy shirt, grey leather rigging gloves, black steel-toe boots |
+| `CGI_01` | `assets/cgi/CGI_01_steel_bloom_dual_slings.png` | 6m solid rectangular raw steel bloom suspended horizontally by TWO braided wire-rope slings from yellow-and-black crane hook block |
+| `CGI_02` | `assets/cgi/CGI_02_snapped_wire_sling.png` | 100mm macro frayed/snapping wire-rope sling at crane hook with metallic sparks & rust dust |
+| `CGI_03` | `assets/cgi/CGI_03_steel_pipe_stack.png` | Towering 3m+ pyramid stack of heavy 25cm hollow steel pipes + two loose rolling pipes at concrete base |
+
+### Strict Continuity Guardrails
+1. **Max 3 Reference Images (`ImagePaths` ≤ 3):** Every keyframe below lists the exact 1–3 reference images passed to the generator.
+2. **Start → End Lock:** Every `SH##_end.png` passes its own approved `SH##_start.png` as Reference #1 so camera lock, floor grit, wardrobe, and lighting remain identical across the beat.
+3. **180° Axis & Pendulum Physics:**
+   - **Screen Left:** 18-wheeler flatbed truck, overhead EOT cranes, mixed bloom/pipe stacks.
+   - **Screen Center:** Soot-streaked concrete central walkway (Raju's path).
+   - **Screen Right:** Towering 3m+ steel pipe pyramid stack (`CGI_03`) & Hero Rigger (`CHAR_02`).
+   - **1st Snap (`SH10`):** **LEFT sling snaps** at the crane hook → left end of bloom plunges and swings **Left → Right** across Raju (`SH11`, `SH12`, `SH15`) into the pipe stack on **Screen Right** (`SH17`).
+   - **2nd Snap (`SH18`):** Remaining **RIGHT sling snaps** on collision recoil → freed bloom slams flat onto concrete (`SH19`).
+4. **Visual DNA:** Grounded Indian cinema 35mm realism, harsh overhead **amber sodium-vapor** high-bay lamps + subtle cool roof skylight strips through thick industrial dust/haze, no text, no borders, no watermarks.
+
+---
+
+## Master Keyframe Checklist (`36 Frames` Across `26 Shots`)
+
+| # | Keyframe File (`assets/keyframes/`) | Shot / Script | Layering | Reference Images (`ImagePaths` ≤ 3) | Status |
+|---|---|---|---|---|---|
+| 1 | `SH01_start.png` | `SH01` (`28A`) | Live-Action | `LOC_01`, `CGI_01` | ⏳ Generated (Awaiting Review) |
+| 2 | `SH02_start.png` | `SH02` (`28B`) | Live-Action | `LOC_01`, `LOC_02`, `CGI_01` | ☐ Pending |
+| 3 | `SH03_start.png` | `SH03` (`28C`) | Live-Action | `LOC_03`, `CHAR_02` | ☐ Pending |
+| 4 | `SH04_start.png` | `SH04` (`28D`) | Live-Action | `CGI_01`, `LOC_02` | ☐ Pending |
+| 5 | `SH05_start.png` | `SH05` (`28E`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |
+| 6 | `SH06_start.png` | `SH06` (`28F-1`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
+| 7 | `SH07_start.png` | `SH07` (`28F-2`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
+| 8 | `SH08_start.png` | `SH08` (`28F-3`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
+| 9 | `SH09_start.png` | `SH09` (`28G`) | Composite | `LOC_03`, `CHAR_01`, `CGI_01` | ☐ Pending |
+| 10 | `SH10_start.png` | `SH10` (`28H`) | Pure CGI | `CGI_01`, `CGI_02` | ☐ Pending |
+| 11 | `SH10_end.png` | `SH10` (`28H`) | Pure CGI | `SH10_start`, `CGI_02` | ☐ Pending |
+| 12 | `SH11_start.png` | `SH11` (`28I`) | Composite | `LOC_02`, `CHAR_01`, `CGI_01` | ☐ Pending |
+| 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☐ Pending |
+| 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `CGI_01`, `LOC_02` | ☐ Pending |
+| 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_start`, `CGI_01` | ☐ Pending |
+| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending |
+| 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending |
+| 18 | `SH14_end.png` | `SH14` (`28L`) | Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending |
+| 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☐ Pending |
+| 20 | `SH16_start.png` | `SH16` (`28N`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |
+| 21 | `SH17_start.png` | `SH17` (`28O`) | Composite | `LOC_02`, `CGI_03`, `CGI_01` | ☐ Pending |
+| 22 | `SH17_end.png` | `SH17` (`28O`) | Composite | `SH17_start`, `CGI_03`, `CGI_01` | ☐ Pending |
+| 23 | `SH18_start.png` | `SH18` (`28P`) | Pure CGI | `SH10_end`, `CGI_02` | ☐ Pending |
+| 24 | `SH18_end.png` | `SH18` (`28P`) | Pure CGI | `SH18_start`, `CGI_02` | ☐ Pending |
+| 25 | `SH19_start.png` | `SH19` (`28Q`) | Composite | `SH17_end`, `LOC_02`, `CGI_01` | ☐ Pending |
+| 26 | `SH19_end.png` | `SH19` (`28Q`) | Composite | `SH19_start`, `CGI_01` | ☐ Pending |
+| 27 | `SH20_start.png` | `SH20` (`28R`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
+| 28 | `SH21_start.png` | `SH21` (`28S`) | Live-Action | `LOC_02`, `CGI_03` | ☐ Pending |
+| 29 | `SH22_start.png` | `SH22` (`28T`) | Live-Action | `CHAR_01`, `CGI_03` | ☐ Pending |
+| 30 | `SH23_start.png` | `SH23` (`28U`) | Composite | `LOC_02`, `CHAR_01`, `CGI_03` | ☐ Pending |
+| 31 | `SH24_start.png` | `SH24` (`28V`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
+| 32 | `SH24_end.png` | `SH24` (`28V`) | Composite | `SH24_start`, `CHAR_01`, `CGI_03` | ☐ Pending |
+| 33 | `SH25_start.png` | `SH25` (`28W`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
+| 34 | `SH25_end.png` | `SH25` (`28W`) | Composite | `SH25_start`, `CHAR_01`, `CGI_03` | ☐ Pending |
+| 35 | `SH26_start.png` | `SH26` (`28X`) | Live-Action | `SH24_end`, `CHAR_01`, `CGI_03` | ☐ Pending |
+| 36 | `SH26_end.png` | `SH26` (`28X`) | Live-Action | `SH26_start`, `CHAR_01` | ☐ Pending |
+
+---
+
+## Beat 1 — Establishing Yard, Full-PPE Riggers & Raju's Zero-PPE Entrance (`SH01`–`SH09` | 9 Keyframes)
+
+### SH01 (`28A`) — EWS High-Angle Gantry Establishing (`Live-Action`, Static, 4s)
+- **Target:** `assets/keyframes/SH01_start.png`
+- **Refs:** `LOC_01`, `CGI_01`
+- **Prompt (`SH01_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 24mm high-angle establishing shot from the overhead gantry walkway matching the exact warehouse geography, lighting, truck, yellow-and-rust EOT gantry cranes, unordered bloom/pipe stacks on BOTH sides, amber sodium-vapor high-bay lamps, and cool roof skylights of `LOC_01`. Bring the yard subtly to life for active operations: the left-side yellow overhead gantry crane holds one long dark rectangular steel bloom suspended horizontally by two wire-rope slings (matching `CGI_01`) a few meters above the parked dark-green Indian flatbed truck on screen-left, while two tiny distant yard riggers in yellow hard hats and orange high-vis vests stand safely clear near the truck guiding the lift. Thick suspended industrial dust catches shafts of warm amber sodium-vapor light across the empty central concrete walkway. Photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH02 (`28B`) — WS Compressed Profile on Cranes Unloading Flatbed (`Live-Action`, Slow Pan L→R, 4s)
+- **Target:** `assets/keyframes/SH02_start.png`
+- **Refs:** `LOC_01`, `LOC_02`, `CGI_01`
+- **Prompt (`SH02_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 100mm telephoto compressed lens profile view inside the exact same dusty steel plant warehouse (`LOC_01`/`LOC_02`). On screen-left, the weathered dark-green Indian flatbed truck stacked with raw dark rectangular steel blooms sits beneath two massive weathered yellow-and-rust overhead EOT gantry cranes; the foreground crane is mid-lift, hoisting one long 6-meter solid rectangular steel bloom horizontally on two taut braided wire-rope slings (matching `CGI_01`) off the flatbed bed toward screen-right. Compressed telephoto depth layers rusted vertical lattice columns, unordered steel stacks, and heavy hanging chains through dense golden-amber sodium-vapor haze and subtle roof skylight shafts. Tiny full-PPE riggers in orange vests and yellow helmets stand back safely on the left floor. Photorealistic 35mm cinema grain, realistic industrial grit, no text, no watermark.
+
+---
+
+### SH03 (`28C`) — MS Full-PPE Riggers Hand-Signaling Crane Operator (`Live-Action`, Static, 3s)
+- **Target:** `assets/keyframes/SH03_start.png`
+- **Refs:** `LOC_03`, `CHAR_02`
+- **Prompt (`SH03_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 50mm front 3/4 medium shot inside the dusty steel plant bloom unloading yard (`LOC_03`). Two South Indian steel-plant riggers (the lead foreground rigger matching `CHAR_02` exactly, plus a second distinct South Indian co-worker beside him) stand on the concrete bay floor wearing COMPLETE matching industrial PPE — weathered yellow hard hats with fastened chin straps, clear wraparound safety goggles over their eyes, dusty fluorescent orange high-vis reflective vests over dark navy long-sleeve shirts, heavy grey leather rigging gloves, and scuffed black steel-toe boots. Both riggers look sharply **up-left** toward an overhead gantry crane operator cab softly visible in the hazy upper-left background; the foreground rigger (`CHAR_02`) holds his gloved right hand raised high making a steady crane-lift hand signal. Warm amber sodium-vapor overhead rim light on their helmets and vests, cool roof skylights in blurred background haze, natural 35mm film grain, no text, no watermark.
+
+---
+
+### SH04 (`28D`) — WS Low Angle Beneath Dual-Slung Steel Bloom (`Live-Action`, Slow Tilt Up, 3s)
+- **Target:** `assets/keyframes/SH04_start.png`
+- **Refs:** `CGI_01`, `LOC_02`
+- **Prompt (`SH04_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, dramatic 24mm low-angle shot looking sharply upward from near the dusty warehouse floor directly beneath the massive 6-meter rectangular raw steel bloom suspended horizontally mid-air, matching `CGI_01` and the warehouse rafters/gantry girders of `LOC_02` exactly. Both thick braided steel wire-rope slings — one looped tightly around the left end and one looped tightly around the right end, rising tautly in a clear inverted V to the weathered yellow-and-black hazard-striped crane hook block above — read unmistakably against the dark corrugated roof trusses, glowing amber sodium-vapor high-bay lamps, and bright skylight strips. Subtle sense of immense suspended steel tonnage backlit in dusty amber haze. Zero people, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH05 (`28E`) — MS Raju Walking Casually Down Center Aisle (`Live-Action`, Smooth Steadicam Backward Track, 4s)
+- **Target:** `assets/keyframes/SH05_start.png`
+- **Refs:** `LOC_03`, `CHAR_01`
+- **Prompt (`SH05_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm front 3/4 leading medium shot (mid-thigh up) of Raju (`CHAR_01` — exact same 36-year-old South Indian man, neat short black hair, trimmed mustache, calm unhurried expression) walking casually straight toward camera down the wide soot-streaked central concrete walkway of the steel plant yard (`LOC_03`). Strictly ZERO PPE: bare head (no helmet), unprotected eyes (no goggles), slightly dusty light slate-blue rolled-sleeve collared shirt tucked into dark charcoal trousers with worn black leather belt and steel wristwatch on left wrist, hands relaxed at his sides in mid-stride. Behind him in shallow background depth matching `LOC_03`: weathered yellow overhead gantry cranes and the dark-green flatbed truck on screen-left, and towering irregular stacks of dark steel blooms and cylindrical steel pipes stretching deep on screen-right under glowing amber sodium-vapor high-bay lamps and cool roof skylights through dusty haze. Natural 35mm cinematography and film grain, no text, no watermark.
+
+---
+
+### SH06 (`28F-1`) — ECU Insert 1: Raju's Bare Head — No Helmet (`Live-Action`, Static, 2s)
+- **Target:** `assets/keyframes/SH06_start.png`
+- **Refs:** `CHAR_01`, `LOC_03`
+- **Prompt (`SH06_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, tight 85mm eye-level frontal extreme close-up insert isolating Raju's (`CHAR_01`) bare unprotected head from his brow/eyes up to the top of his neat short black hair as he walks calmly forward — explicitly showing **NO safety helmet / hard hat**. Harsh overhead amber sodium-vapor light casts a crisp golden rim highlight across his bare black hair and forehead against the deeply out-of-focus dusty steel warehouse girders and glowing amber lamps of `LOC_03` behind him. Photorealistic 35mm film grain, natural skin texture and light sweat/dust, no text, no watermark.
+
+---
+
+### SH07 (`28F-2`) — ECU Insert 2: Raju's Unprotected Eyes — No Goggles (`Live-Action`, Static, 2s)
+- **Target:** `assets/keyframes/SH07_start.png`
+- **Refs:** `CHAR_01`, `LOC_03`
+- **Prompt (`SH07_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, razor-tight 85mm eye-level frontal extreme close-up insert strictly framing Raju's (`CHAR_01`) bare, unprotected dark brown eyes and bridge of his nose looking relaxed straight ahead — explicitly showing **NO safety goggles or glasses**. Warm amber sodium-vapor industrial lamp reflections catch softly in his irises while fine backlit dust motes float visibly in the hazy warehouse air (`LOC_03`) right in front of his unprotected eyes. Shallow depth of field, photorealistic 35mm skin detail and film grain, no text, no watermark.
+
+---
+
+### SH08 (`28F-3`) — ECU Insert 3: Raju's Chappals — No Safety Boots (`Live-Action`, Static, 2s)
+- **Target:** `assets/keyframes/SH08_start.png`
+- **Refs:** `CHAR_01`, `LOC_03`
+- **Prompt (`SH08_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 50mm floor-level side-profile extreme close-up insert tightly framing Raju's (`CHAR_01`) feet and lower dark charcoal trouser cuffs stepping casually across the gritty, soot-streaked concrete walkway of `LOC_03`. Explicitly shows his bare dusty feet wearing **worn dark-brown everyday Indian leather chappals / open slip-on slippers** (no socks, bare toes and heels completely exposed, zero industrial safety boots) mid-stride beside stray metal shavings and fine industrial dust on the floor. Warm amber sodium-vapor sheen reflected across the dusty concrete, shallow depth of field, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH09 (`28G`) — WS Low Angle Behind Raju: Bloom Gliding Directly Overhead (`Composite`, Static, 3s)
+- **Target:** `assets/keyframes/SH09_start.png`
+- **Refs:** `LOC_03`, `CHAR_01`, `CGI_01`
+- **Prompt (`SH09_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 28mm low-angle wide shot from behind Raju inside the central walkway corridor (`LOC_03`). In the lower-center foreground (waist-up from behind), Raju (`CHAR_01`, dusty light slate-blue rolled-sleeve shirt, bare unprotected head clearly visible from behind, zero PPE) walks calmly forward away from camera, completely oblivious. Filling the open upper 60% of the frame directly above Raju's bare head, the massive 6-meter dark rectangular steel bloom suspended horizontally by TWO taut braided wire-rope slings from the weathered yellow-and-black crane hook block (`CGI_01`) glides slowly Left → Right directly over him against the hazy roof trusses, glowing amber sodium-vapor lamps, and skylight strips. Unordered dark steel stacks flank both sides of the corridor below. Clean cinematic composite look, photorealistic 35mm film grain, ominous tension, no text, no watermark.
+
+---
+
+## Beat 2 — First Sling Snap, 120fps Pendulum Dread & Hero Rigger Rescue (`SH10`–`SH16` | 11 Keyframes)
+
+### SH10 (`28H`) — ECU Macro: First Wire-Rope Sling Snaps (`Pure CGI`, Static, 2s — Start + End)
+- **Target Start:** `assets/keyframes/SH10_start.png`
+- **Refs Start:** `CGI_01`, `CGI_02`
+- **Prompt (`SH10_start`):**
+  > Grounded cinematic live-action VFX macro film still, 16:9 widescreen, 100mm macro lens extreme close-up looking slightly upward at the exact weathered yellow-and-black hazard-striped crane hook block, forged dark-steel hook, crimped ferrules, and two taut braided steel wire-rope slings from `CGI_01` under intense warm amber sodium-vapor backlight and warehouse haze. Moment RIGHT BEFORE the snap: both braided wire-rope slings are pulled violently taut under massive load tension, and on the **LEFT sling** just below its crimped ferrule, the first 3–4 individual outer steel cable strands have just begun splitting, straining, and flaking tiny specks of rust dust while the rest of the cable is still barely holding. Shallow depth of field, blurred dark corrugated rafters and glowing amber lamps behind, photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH10_end.png`
+- **Refs End:** `SH10_start`, `CGI_02`
+- **Prompt (`SH10_end`):**
+  > Exact locked-camera continuation of `SH10_start` (identical 100mm macro framing on the exact same weathered yellow-and-black crane hook block, forged hook, background rafters, and warm amber backlight): the **LEFT braided steel wire-rope sling** has just violently SNAPPED COMPLETELY APART right below its crimped ferrule (matching the jagged frayed steel rupture, recoiling wire strands, bright white-gold friction sparks, and sharp golden-amber puff of rust dust from `CGI_02`), whipping apart with kinetic violence while the **RIGHT wire-rope sling** stays pulled fiercely taut under the sudden full load of the bloom. Photorealistic 35mm live-action VFX grain, no text, no watermark.
+
+---
+
+### SH11 (`28I`) — WS Side-Profile Master Axis: 120fps Slow-Mo Pendulum Swing Toward Raju (`Composite`, Static, 4s — Start + End)
+- **Target Start:** `assets/keyframes/SH11_start.png`
+- **Refs Start:** `LOC_02`, `CHAR_01`, `CGI_01`
+- **Prompt (`SH11_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm wide side-profile shot locked on the exact master axis of `LOC_02` (weathered yellow-and-rust gantry girders overhead, dark bloom/pipe stacks on left, wide dusty concrete walkway in center, tall steel pipe pyramid stack on screen-right, amber sodium-vapor lamps and subtle skylights through thick dust haze). High in the upper-left quadrant, the massive 6-meter rectangular raw steel bloom (`CGI_01`) has just lost its left sling — its left end pitches sharply downward at a steep 35-degree diagonal while still dangling from its single remaining right wire-rope sling on the crane hook, snapped frayed cable whipping upward with fine dust motes frozen in crisp 120fps slow-motion clarity. Standing below on the concrete walkway at center-left (facing slightly right, zero PPE, bare head, dusty slate-blue rolled-sleeve shirt, dark charcoal trousers, brown Indian chappals), Raju (`CHAR_01`) hears the metallic snap and just begins freezing mid-step, starting to turn his head up-left. Photorealistic 35mm cinema grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH11_end.png`
+- **Refs End:** `SH11_start`, `CHAR_01`, `CGI_01`
+- **Prompt (`SH11_end`):**
+  > Exact locked-camera continuation of `SH11_start` on the identical `LOC_02` wide side-profile axis (same warehouse columns, gantry girders, floor marks, right-side pipe stack, and amber lighting): two seconds later in crisp 120fps slow-motion, the massive 6-meter rectangular steel bloom (`CGI_01`) — hanging steeply from its single remaining taut right wire-rope sling — has swung far down and forward **Left → Right** like a lethal giant steel pendulum, its blunt heavy leading end hurtling chest/head-high just meters away from Raju at center-left. Raju (`CHAR_01`, exact same zero-PPE outfit and Indian chappals) is frozen dead in his tracks on the concrete floor, head snapped sharply **up-left** with eyes wide in sheer terror staring straight at the oncoming steel mass. Photorealistic 35mm film grain, suspended amber dust motes, no text, no watermark.
+
+---
+
+### SH12 (`28J`) — MS Low-Angle Raju POV: 120fps Slow-Mo Bloom Plunging Straight at Lens (`Pure CGI`, Static, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH12_start.png`
+- **Refs Start:** `CGI_01`, `LOC_02`
+- **Prompt (`SH12_start`):**
+  > Grounded cinematic live-action VFX film still, 16:9 widescreen, dramatic 24mm low-angle POV shot from Raju's standing eye height (~1.6m) looking sharply **up-left** under the crane inside the exact warehouse of `LOC_02` (weathered yellow gantry girders, corrugated dark roof trusses, blinding warm amber sodium-vapor high-bay lamp glow and dusty haze). High above on upper-left, the massive dark oxidized rectangular steel bloom (`CGI_01`) has tipped violently nose-down after its left sling snapped — hanging wildly by only one remaining taut braided wire-rope sling at its far upper end as its massive square-cut raw steel nose pitches downward and begins swinging directly toward camera in crisp 120fps slow motion. Zero people, intense dread, photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH12_end.png`
+- **Refs End:** `SH12_start`, `CGI_01`
+- **Prompt (`SH12_end`):**
+  > Exact locked-camera continuation of `SH12_start` (identical 24mm low-angle Raju POV looking up-left under the same hazy amber-lit warehouse rafters): moments later in terrifying 120fps slow motion, the massive dark raw rectangular steel bloom (`CGI_01`) has plunged and swung right into the foreground, its huge scarred, rusted rectangular steel end-face looming huge and dominating 60% of the frame mere feet from the lens, rim-lit fiercely by overhead amber sodium-vapor lamps with fine rust particles and dust drifting around its edges. Visceral life-or-death scale, photorealistic 35mm cinema grain, no text, no watermark.
+
+---
+
+### SH13 (`28K`) — CU Hero Rigger Spots Danger & Braces to Sprint (`Live-Action`, Static, 2s)
+- **Target:** `assets/keyframes/SH13_start.png`
+- **Refs:** `CHAR_02`, `LOC_02`
+- **Prompt (`SH13_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, tight 85mm eye-level front 3/4 close-up on the Hero Rigger (`CHAR_02` — exact same 32-year-old South Indian worker wearing weathered yellow hard hat with fastened black chin strap, clear wraparound protective safety goggles over his eyes, dusty fluorescent orange high-vis reflective vest over dark navy work shirt) stationed on the right side of the yard (`LOC_02` steel pipe stack and hazy amber-lit girders softly blurred behind him). Instant raw panic locks across his face: mouth parted mid-shout, eyes wide behind the clear safety goggles looking sharply **screen-left** toward Raju, shoulders already lunging forward screen-left to sprint to the rescue. Harsh warm amber overhead sodium-vapor rim light on his yellow helmet and goggles, shallow depth of field, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH14 (`28L`) — MS Two-Shot Side Profile: Real-Time Handheld Rescue Tackle (`Live-Action`, Handheld Jolt, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH14_start.png`
+- **Refs Start:** `LOC_02`, `CHAR_01`, `CHAR_02`
+- **Prompt (`SH14_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm handheld medium two-shot matching the exact `LOC_02` side-profile axis (dusty concrete walkway center, tall pipe stack blurred right, gantry girders and amber sodium-vapor haze overhead). Snapping from slow-motion back into frantic real-time handheld chaos: Hero Rigger (`CHAR_02` — full PPE: yellow hard hat, clear goggles, dusty orange reflective vest, dark navy shirt, grey leather gloves, black boots) bursts explosively in from **screen-right** in full athletic lunge, gloved arms outstretched grabbing frozen Raju (`CHAR_01` — zero PPE: bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, brown chappals) around the torso/shoulders at center-left as Raju looks up-left in shock. Slight raw handheld motion blur, authentic physical stunt urgency, 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH14_end.png`
+- **Refs End:** `SH14_start`, `CHAR_01`, `CHAR_02`
+- **Prompt (`SH14_end`):**
+  > Immediate raw handheld real-time continuation of `SH14_start` on the same `LOC_02` side-profile axis: with urgent kinetic force, Hero Rigger (`CHAR_02`, full PPE) has yanked and tackled Raju (`CHAR_01`, zero PPE, bare head, dusty slate-blue shirt, charcoal trousers, brown Indian chappals) violently clear toward **screen-left and downward** toward the dusty concrete floor, both men off-balance mid-fall in a swirl of kicked-up floor dust while the center-right zone where Raju stood a split second earlier is now completely cleared. Slight chaotic handheld camera jolt, amber sodium-vapor light cutting through dust, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH15 (`28M`) — CU Tight Profile Beside Raju's Head: Hair's-Breadth Near Miss (`Composite`, Static, 2s)
+- **Target:** `assets/keyframes/SH15_start.png`
+- **Refs:** `CHAR_01`, `CGI_01`, `LOC_02`
+- **Prompt (`SH15_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, tight 50mm side-profile close-up beside Raju's head inside the dusty amber-lit warehouse (`LOC_02`). In midground-right, Raju (`CHAR_01` — exact same 36-year-old South Indian man, bare unprotected head with NO helmet, NO goggles, dusty light slate-blue shirt collar) is being yanked violently downward toward lower-left, eyes squeezed tightly shut and face wincing in terror as he ducks. Whipping horizontally Left → Right across the immediate foreground lane mere **inches** past his bare skull is the massive, heavily motion-blurred dark oxidized rectangular steel bloom (`CGI_01`), kicking up a sharp shock-trail of golden amber dust right past his hair. Visceral hair's-breadth near-miss composition, stark visual contrast of fragile bare skull vs. multi-ton steel, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH16 (`28N`) — MS Floor-Level Frontal: Raju Hits the Concrete Floor Hard (`Live-Action`, Static Ground Plate, 2s)
+- **Target:** `assets/keyframes/SH16_start.png`
+- **Refs:** `LOC_03`, `CHAR_01`
+- **Prompt (`SH16_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 35mm floor-level frontal medium shot (camera resting directly on the soot-streaked concrete floor looking down the central aisle of `LOC_03`). Raju (`CHAR_01` — zero PPE: bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, worn brown Indian leather chappals) slams hard onto the dusty concrete floor skidding forward toward camera on his side/elbows, hands scraping concrete to brace himself, hair disheveled and shirt smeared with grey floor dust, kicking up an immediate low puff of dust in the foreground. Warm amber sodium-vapor glow and hazy warehouse aisle stretching behind him, gritty realistic stunt fall, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+## Beat 3 — Pipe Stack Collision, Second Snap & Blinding Dust Cloud (`SH17`–`SH20` | 7 Keyframes)
+
+### SH17 (`28O`) — WS Side-Profile Master Axis: Swinging Bloom Smashes Into Towering Pipe Stack (`Composite`, Static, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH17_start.png`
+- **Refs Start:** `LOC_02`, `CGI_03`, `CGI_01`
+- **Prompt (`SH17_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm wide side-profile shot locked on the exact `LOC_02` master axis, incorporating the **towering 3m+ unstable steel pipe pyramid stack** (`CGI_03`) looming high on **screen-right** (with two loose pipes at its base). Swinging violently Left → Right at high velocity on its single remaining taut right wire-rope sling from the overhead gantry hook, the massive 6-meter dark rectangular steel bloom (`CGI_01`) rockets straight across the center aisle, its heavy leading steel nose just a split-second away from colliding squarely into the mid-upper tiers of the towering 3m+ steel pipe stack on screen-right. Warm amber sodium-vapor light cutting through hazy dust, zero foreground people (Raju out of frame left), photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH17_end.png`
+- **Refs End:** `SH17_start`, `CGI_03`, `CGI_01`
+- **Prompt (`SH17_end`):**
+  > Exact locked-camera continuation of `SH17_start` on the identical `LOC_02` wide side-profile axis: violent moment of catastrophic steel-on-steel impact! The swinging 6-meter rectangular steel bloom (`CGI_01`) has smashed brutally into the towering 3m+ steel pipe pyramid stack (`CGI_03`) on **screen-right**, erupting with sharp metallic friction sparks, splintered timber dunnage blocks flying, and a heavy burst of rust dust. The entire towering pipe stack jolts and buckles violently — multiple heavy 25cm hollow steel pipes on the upper and middle tiers are knocked loose, tipping and beginning to slide and roll off the stack toward the left concrete walkway. Single remaining overhead wire-rope sling whips violently under the recoil shock. Photorealistic 35mm cinema grain, no text, no watermark.
+
+---
+
+### SH18 (`28P`) — ECU Macro: Second Remaining Wire-Rope Sling Snaps (`Pure CGI`, Static, 2s — Start + End)
+- **Target Start:** `assets/keyframes/SH18_start.png`
+- **Refs Start:** `SH10_end`, `CGI_02`
+- **Prompt (`SH18_start`):**
+  > Grounded cinematic live-action VFX macro film still, 16:9 widescreen, 100mm macro lens extreme close-up matching the exact camera angle, weathered yellow-and-black crane hook block, forged steel hook, roof rafters, and amber sodium-vapor backlight of `SH10_end`. On the **LEFT side** of the hook, only the frayed, severed stub of the already-snapped first sling hangs limply from its ferrule; on the **RIGHT side** of the hook, the **second and last remaining braided steel wire-rope sling** is pulled brutally sideways and violently over-stressed from the pipe-stack collision recoil — outer steel cable strands visibly ripping open and beginning to unravel right below the crimped ferrule in amber backlit dust. Photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH18_end.png`
+- **Refs End:** `SH18_start`, `CGI_02`
+- **Prompt (`SH18_end`):**
+  > Exact locked-camera continuation of `SH18_start` (identical 100mm macro framing on the weathered yellow-and-black crane hook block): the **second and final remaining RIGHT braided steel wire-rope sling** violently SNAPS COMPLETELY APART in a blinding shower of white-gold metallic friction sparks and rust dust (matching `CGI_02`), leaving BOTH sides of the overhead crane hook completely severed with jagged recoiling cable ends whipping apart in golden amber haze as the bloom falls free below. Photorealistic 35mm live-action VFX grain, no text, no watermark.
+
+---
+
+### SH19 (`28Q`) — WS Side-Profile Master Axis: Freed Bloom Crashes Flat + Dust Wall Erupts (`Composite`, Static, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH19_start.png`
+- **Refs Start:** `SH17_end`, `LOC_02`, `CGI_01`
+- **Prompt (`SH19_start`):**
+  > Exact locked-camera continuation of `SH17_end` on the identical `LOC_02` wide side-profile axis: now completely freed from both snapped slings (broken wire-rope tails trailing upward into the air), the massive 6-meter rectangular raw steel bloom (`CGI_01`) plunges flat through mid-air just 1 meter above the open dusty concrete walkway right-of-center, about to slam down horizontally onto the concrete floor, while on **screen-right** the destabilized towering pipe stack continues shifting and shedding heavy loose steel pipes downward. Warm amber sodium-vapor light and swirling industrial haze, photorealistic 35mm cinema grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH19_end.png`
+- **Refs End:** `SH19_start`, `CGI_01`
+- **Prompt (`SH19_end`):**
+  > Exact locked-camera continuation of `SH19_start` on the identical `LOC_02` wide side-profile axis: deafening **THUD (`ఢామ్`)**! The massive 6-meter steel bloom (`CGI_01`) has slammed flat and heavy onto the cracked concrete floor right-of-center, blasting an enormous, dense, billowing golden-amber-lit wall and shockwave cloud of industrial grey-amber dust violently upward and outward toward **screen-left** across the entire yard, partially swallowing the destabilized towering steel pipe stack on screen-right in thick backlit dust. Visceral practical SFX dust-mortar realism, photorealistic 35mm cinema grain, no text, no watermark.
+
+---
+
+### SH20 (`28R`) — CU Frontal: Dust Cloud Blinds Raju's Unprotected Eyes (`Live-Action`, Static, 2s)
+- **Target:** `assets/keyframes/SH20_start.png`
+- **Refs:** `CHAR_01`, `LOC_03`
+- **Prompt (`SH20_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 50mm frontal close-up on Raju (`CHAR_01` — exact same 36-year-old South Indian man, zero PPE, bare head, NO goggles, dusty light slate-blue shirt coated with fresh grey plant grit) having just scrambled upright as a thick, dense billowing wave of golden-amber backlit industrial dust hits him straight in the face from screen-right. With no safety goggles, fine dust blasts directly into his unprotected eyes — he winces hard, squinting and blinking furiously in distress with one dusty hand raised halfway to wipe blindly at his stinging eyes, completely disoriented in the choking amber haze of `LOC_03`. Photorealistic 35mm film grain, raw gritty realism, no text, no watermark.
+
+---
+
+## Beat 4 — Blind Stumble, Rolling Pipe Slip, Pipe Avalanche & Silence (`SH21`–`SH26` | 9 Keyframes)
+
+### SH21 (`28S`) — MS Blinded Raju POV: Heavy Defocus Staggering Right Toward Collapsing Stack (`Live-Action`, Unsteady Handheld, 3s)
+- **Target:** `assets/keyframes/SH21_start.png`
+- **Refs:** `LOC_02`, `CGI_03`
+- **Prompt (`SH21_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 35mm unsteady eye-level subjective **Raju POV** looking blindly toward **screen-right** through thick choking golden-amber airborne warehouse dust inside `LOC_02`. Extremely heavy optical defocus, watery tear-blurred lens diffusion, and blinding amber sodium-vapor glare reduce the entire yard to hazy distorted shapes — through the blurry dust wall ahead on screen-right, the ominous dark towering silhouette of the unstable 3m+ steel pipe stack (`CGI_03`) looms indistinctly with vague dark cylindrical shapes shifting at its base, impossible for Raju to read clearly. Slight tilted handheld stumble angle, photorealistic 35mm cinema lens blur and film grain, no text, no watermark.
+
+---
+
+### SH22 (`28T`) — ECU Floor-Level Profile: Raju's Chappal Steps Onto Rolling Steel Pipe (`Live-Action`, Static Ground Plate, 2s)
+- **Target:** `assets/keyframes/SH22_start.png`
+- **Refs:** `CHAR_01`, `CGI_03`
+- **Prompt (`SH22_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 85mm floor-level side-profile extreme close-up (camera resting directly on the soot-streaked dusty concrete floor). Raju's (`CHAR_01`) bare dusty right foot wearing his **worn dark-brown everyday Indian leather chappal / open slip-on slipper** (dark charcoal trouser cuff above ankle, bare heel and toes clearly visible, zero safety boot) plants squarely down on top of one loose, heavy cylindrical 25cm hollow dark weathered steel pipe (`CGI_03`) resting on the gritty concrete floor. The smooth dusty curved steel pipe instantly starts shooting forward across the concrete, kicking up fine grit as Raju's unprotected foot and ankle violently lose traction and begin twisting sideways out from under him. Harsh amber sodium-vapor floor glint, crisp 35mm realism, no text, no watermark.
+
+---
+
+### SH23 (`28U`) — WS Side-Profile Master Axis: Raju Slips Backward as Pipe Stack Begins Cascading (`Composite`, Static, 2s)
+- **Target:** `assets/keyframes/SH23_start.png`
+- **Refs:** `LOC_02`, `CHAR_01`, `CGI_03`
+- **Prompt (`SH23_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm wide side-profile shot locked on the `LOC_02` master axis with the towering 3m+ steel pipe pyramid stack (`CGI_03`) dominating **screen-right** in heavy amber-lit airborne dust. In foreground center-left, Raju (`CHAR_01` — zero PPE, bare head, dusty slate-blue rolled-sleeve shirt, dark charcoal trousers, brown Indian chappals) slips violently off the loose rolling 25cm steel pipe underfoot — his feet flying out from under him as his body pitches backward mid-fall toward the concrete floor, arms flailing upward in sheer shock. Simultaneously directly behind/right of him, the towering unstable steel pipe stack (`CGI_03`) on **screen-right** breaks loose in earnest — heavy dark 25cm hollow steel pipes beginning to pour and cascade down the slope straight toward where Raju is falling. Photorealistic 35mm cinema grain, thick golden-amber dust haze, no text, no watermark.
+
+---
+
+### SH24 (`28V`) — WS Overhead Top-Down: Heavy Steel Pipes Rain Down Across Sprawled Raju (`Composite`, Static Top-Down Rig, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH24_start.png`
+- **Refs Start:** `CHAR_01`, `CGI_03`, `LOC_02`
+- **Prompt (`SH24_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 24mm **90-degree directly overhead top-down** bird's-eye shot looking straight down onto the soot-streaked dusty grey concrete floor of the steel plant yard (`LOC_02`). Sprawled flat on his back in the center of frame is Raju (`CHAR_01` — exact same 36-year-old South Indian man, zero PPE, bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, worn brown Indian leather chappals with one chappal half-slipped loose), arms thrown up defensively and face grimacing in terror. Entering rapidly from **screen-right** across the concrete floor are the first wave of heavy, weathered dark 25cm cylindrical steel pipes (`CGI_03`) rolling and tumbling straight toward Raju's legs and torso, kicking up sharp plumes of amber-lit dust. Harsh overhead amber sodium-vapor light casting dramatic hard shadows across the concrete, photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH24_end.png`
+- **Refs End:** `SH24_start`, `CHAR_01`, `CGI_03`
+- **Prompt (`SH24_end`):**
+  > Exact locked-camera continuation of `SH24_start` (identical 24mm 90-degree overhead top-down framing over the exact same soot-streaked concrete floor): two seconds later, an avalanche of 6 to 8 massive dark oxidized 25cm hollow cylindrical steel pipes (`CGI_03`) has rolled and crashed in from **screen-right** diagonally across Raju (`CHAR_01`), brutally striking and pinning his legs, lower torso, and one arm beneath heavy steel pipes in swirling golden-amber dust bursts. Raju's bare head and upper chest remain visible near center-left, head turned sideways grimacing in agonizing pain, trapped and immobilized under the heavy pipes. Grounded realistic cinema depiction (dust, grime, authentic weight — no gratuitous gore), photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH25 (`28W`) — CU Floor-Level Profile Beside Raju's Head: Rolling Pipe Strikes Bare Head (`Composite`, Static Ground Plate, 3s — Start + End)
+- **Target Start:** `assets/keyframes/SH25_start.png`
+- **Refs Start:** `CHAR_01`, `CGI_03`, `LOC_02`
+- **Prompt (`SH25_start`):**
+  > Grounded Indian cinema film still, 16:9 widescreen, 50mm **floor-level side-profile close-up** (camera resting directly on the gritty dusty concrete floor). On **screen-left**, trapped Raju (`CHAR_01` — exact same 36-year-old South Indian man, bare unprotected head with NO helmet, NO goggles, face dusty and sweat-streaked, dusty slate-blue shirt shoulder pinned down) lies flat against the concrete floor screaming in agonizing pain, eyes darting wide open toward **screen-right** in sudden dread. Entering cleanly along the open dusty concrete lane from **screen-right**, one heavy, dark weathered 25cm hollow cylindrical steel pipe (`CGI_03`, dark circular open end slightly angled, amber rim glint along its top) rolls rapidly straight toward Raju's bare unprotected head just two feet away. Intense golden-amber dusty haze, shallow depth of field, photorealistic 35mm cinema grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH25_end.png`
+- **Refs End:** `SH25_start`, `CHAR_01`, `CGI_03`
+- **Prompt (`SH25_end`):**
+  > Exact locked-camera continuation of `SH25_start` (identical 50mm floor-level close-up on the concrete floor): brutal moment of impact — the heavy dark weathered 25cm cylindrical steel pipe (`CGI_03`) from screen-right has rolled all the way in and struck squarely against the side of Raju's (`CHAR_01`) bare unprotected head on **screen-left** with a sharp burst of suspended golden-amber floor dust. Raju's eyes slam shut as his head jolts limp against the concrete floor losing consciousness (restrained, grounded Indian cinema realism — dust and bruise/scuff, zero graphic/gratuitous gore). Shallow depth of field, warm amber sodium-vapor rim light on the steel pipe, photorealistic 35mm film grain, no text, no watermark.
+
+---
+
+### SH26 (`28X`) — WS Overhead Top-Down: Total Silence, Settling Dust Over Unconscious Raju (`Live-Action`, Locked-Off Top-Down, 4s — Start + End)
+- **Target Start:** `assets/keyframes/SH26_start.png`
+- **Refs Start:** `SH24_end`, `CHAR_01`, `CGI_03`
+- **Prompt (`SH26_start`):**
+  > Exact locked-camera continuation of `SH24_end` (identical 24mm 90-degree overhead top-down rig looking straight down onto the soot-streaked concrete floor): sudden eerie stillness after the catastrophe. Scattered across the concrete floor, heavy dark weathered 25cm cylindrical steel pipes (`CGI_03`) lie tumbled and settled across Raju's (`CHAR_01`, zero PPE, dusty slate-blue shirt, charcoal trousers, brown Indian chappals with one chappal lying loose nearby) legs and torso, with one final steel pipe now resting stopped directly beside his bare head. Raju lies completely motionless, limp, and unconscious on the concrete floor as a dense cloud of golden-amber backlit industrial dust hangs thick in the air above him. Somber, haunting Indian cinema framing, photorealistic 35mm film grain, no text, no watermark.
+
+- **Target End:** `assets/keyframes/SH26_end.png`
+- **Refs End:** `SH26_start`, `CHAR_01`
+- **Prompt (`SH26_end`):**
+  > Exact locked-camera continuation of `SH26_start` (identical 24mm 90-degree overhead top-down shot, zero movement in Raju or pipes): four silent seconds later, the thick airborne dust cloud has softly drifted down and settled, clearing the air slightly to reveal the stark, heartbreaking stillness — Raju (`CHAR_01`, bare head, dusty slate-blue shirt, zero PPE) lying utterly motionless and unconscious pinned beneath the dark heavy steel pipes on the soot-streaked concrete floor under quiet harsh amber sodium-vapor light, holding the devastating final image cleanly for the Smash Cut to Scene 29 (Hospital Ward). Photorealistic 35mm cinema grain, no text, no watermark.
