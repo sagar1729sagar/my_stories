@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-11-30  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS** — `prompts/keyframes.md` APPROVED, **`SH01_start.png`–`SH05_start.png` generated (`5 / 36`, awaiting user review; batch mode requested)**.  
-**Immediate Next Action on Resume:** Confirm approval of revised `SH01_start.png`–`SH05_start.png` (split-pathway rigger blocking + `SH05` rear view toward bloom), then generate **Batch 2 (`SH06_start.png`–`SH09_start.png`)** onward.
+**Last Updated:** 2026-12-01  
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`5 / 36` Keyframes Approved)** — `prompts/keyframes.md` APPROVED, **Batch 1 (`SH01_start.png`–`SH05_start.png`) COMPLETE & APPROVED** (single Hero Rigger on screen-right, `SH03` aligned with `SH02` + bloom on hook, `SH05` high-clearance bloom locked).  
+**Immediate Next Action on Resume:** Generate **Batch 2 (`SH06_start.png`–`SH09_start.png`)** in `preViz/assets/keyframes/`, review & approve Batch 2, then continue in paced batches (`2–3` images per batch) through `SH26_end.png`.
 
 ---
 
@@ -32,9 +32,11 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
   - Stacks MUST look **irregular, mixed, and unordered** (varying heights, slightly skewed angles, blooms mixed among pipes — no neat catalog rows).
   - An open dusty grey concrete walkway runs down the **center**.
   - On the **left side**, an Indian flatbed truck (loaded with blooms) sits beneath weathered yellow-and-rust overhead EOT gantry cranes with hanging chains/hooks.
-- **Critical Character PPE Contrast:**
+- **Critical Character PPE Contrast & Blocking (Locked):**
   - **Raju (36, Healthy):** Strictly **ZERO PPE** — bare-headed (no helmet), no goggles, worn dark-brown everyday Indian leather chappals / slippers on bare feet (no socks, no safety boots), dusty light slate-blue rolled-sleeve collared work shirt, dark charcoal trousers.
-  - **Hero Rigger (32) & Yard Riggers:** **FULL PPE** — yellow hard hat with chin strap, clear safety goggles, dusty fluorescent orange high-vis reflective vest over dark navy work shirt, heavy leather gloves, rugged black steel-toe safety boots.
+  - **Single Hero Rigger (32, ONLY Rigger in Yard):** **FULL PPE** — yellow hard hat with chin strap, clear safety goggles, dusty fluorescent orange high-vis reflective vest over dark navy work shirt, heavy leather gloves, rugged black steel-toe safety boots. Positioned strictly on the **RIGHT edge of the central walkway** beside the pipe stacks (**no second rigger anywhere in the yard**).
+- **Locked Overhead Bloom Clearance (`SH05` Revision):**
+  - Before the sling snap, the suspended steel bloom hangs **high above Raju's head** (upper 25–30% of the frame, close beneath the crane hook/overhead gantry crane, well above the truck cab, leaving a clear vertical air gap above Raju's bare head).
 
 ---
 
@@ -55,8 +57,9 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 2** | **Anchor #6 (`CGI_01`)** — 6m rectangular steel bloom suspended by dual wire-rope slings (`1376×768` PNG) | `preViz/assets/cgi/CGI_01_steel_bloom_dual_slings.png` | ☑ **Approved & Locked** |
 | **Stage 2** | **Anchor #7 (`CGI_02`)** — 100mm macro snapped wire-rope sling at crane hook (`1376×768` PNG) | `preViz/assets/cgi/CGI_02_snapped_wire_sling.png` | ☑ **Approved & Locked** |
 | **Stage 2** | **Anchor #8 (`CGI_03`)** — Towering 3m+ heavy 25cm steel pipe pyramid stack + two loose pipes (`1376×768` PNG) | `preViz/assets/cgi/CGI_03_steel_pipe_stack.png` | ☑ **Approved & Locked** |
-| **Stage 3** | Master Keyframe Prompts (26 shots / 36 keyframes, updated with split-pathway rigger blocking & `SH05` rear view) | `preViz/prompts/keyframes.md` | ☑ **Approved** |
-| **Stage 3** | **Keyframes #1–#5 (`SH01_start`–`SH05_start`)** — Batch 1 + revised split-pathway riggers & `SH05` rear follow (`1376×768` PNGs) | `preViz/assets/keyframes/SH01_start.png` … `SH05_start.png` | ⏳ **Generated/Revised (Awaiting Review)** |
+| **Stage 3** | Master Keyframe Prompts (26 shots / 36 keyframes — locked for single Hero Rigger on right & `SH05` high-clearance bloom) | `preViz/prompts/keyframes.md` | ☑ **Approved** |
+| **Stage 3** | **Batch 1 Keyframes (`SH01_start`–`SH05_start`)** — `5 / 36` frames (`1376×768` PNGs; single Hero Rigger on right, `SH03` matched to `SH02` with bloom on hook, `SH05` high-clearance bloom) | `preViz/assets/keyframes/SH01_start.png` … `SH05_start.png` | ☑ **Approved & Locked** |
+| **Stage 3** | **Remaining Keyframes (`SH06_start`–`SH26_end`)** — `31` frames remaining, starting with **Batch 2 (`SH06_start`–`SH09_start`)** | `preViz/assets/keyframes/SH06_start.png` … `SH26_end.png` | ☐ **Next Up (Batch 2)** |
 
 ---
 
@@ -80,9 +83,10 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images** *(batch generation mode requested)*:
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
-   - **Locked Blocking Rule:** Strictly **2 full-PPE riggers** flanking the open central concrete pathway (**1 on the LEFT edge** beside the truck, **1 on the RIGHT edge** beside the pipe stacks); Raju walks **away from camera toward the suspended bloom** in `SH05` & `SH09`.
-2. ⏳ **Confirm approval of `SH01_start.png`–`SH05_start.png`** (revised & pushed, awaiting user review).
-3. ☐ Generate remaining 31 keyframe images in batches starting with **Batch 2 (`SH06_start.png`–`SH09_start.png`)** through `SH26_end.png` into `assets/keyframes/`.
+   - **Locked Blocking Rule:** Strictly **ONE full-PPE Hero Rigger (`CHAR_02`)** in the yard, positioned on the **RIGHT edge of the central concrete pathway** beside the pipe stacks (**no second rigger on the left side**); Raju walks **away from camera toward the high-clearance suspended bloom** in `SH05` & `SH09`.
+2. ☑ **Batch 1 (`SH01_start.png`–`SH05_start.png`):** All 5 opening keyframes approved & locked (`1376×768` PNGs; single Hero Rigger on screen-right, `SH03` consistent with `SH02` + bloom on hook, `SH04` zero people, `SH05` high-clearance bloom).
+3. ☐ **Generate Batch 2 (`SH06_start.png`–`SH09_start.png`):** Generate the 3 zero-PPE ECU inserts (`SH06` bare head, `SH07` unprotected eyes, `SH08` Indian leather chappals) + `SH09` overhead bloom glide composite (`2–3` images per batch to stay comfortably within quota), then pause for user review & approval.
+4. ☐ **Generate Remaining Keyframes (`SH10_start.png`–`SH26_end.png`):** Continue in paced batches (`27` frames after Batch 2) into `assets/keyframes/`.
 
 ---
 
@@ -107,11 +111,11 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 Open `cmd` in `D:\my_stories\safety_short_film_telugu` and run:
 ```cmd
 cd /d D:\my_stories\safety_short_film_telugu
-agy -r e65cad5c-7f4e-4282-a2e4-9b2080b876a6
+agy -r f4b84fb2-c52b-4aca-8ff7-4f54f25419bd
 ```
 *(Or simply `agy -c` if this was your most recent conversation.)*
 
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors are locked and `SH01_start.png`–`SH05_start.png` are generated/revised awaiting my review (batch mode). Confirm my review of `SH01`–`SH05`, then continue generating Stage 3 keyframes in batches starting with **Batch 2 (`SH06_start.png`–`SH09_start.png`)**.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors are locked, the single-Hero-Rigger rule (only 1 rigger on screen-right, zero left-side rigger) and `SH05` high-clearance bloom are locked, and **Batch 1 (`SH01_start.png`–`SH05_start.png`) is approved & locked (`5 / 36` keyframes complete)**. Continue Stage 3 keyframe generation in paced batches starting with **Batch 2 (`SH06_start.png`–`SH09_start.png`)** (`2–3` images per batch, pausing for my review after each batch).

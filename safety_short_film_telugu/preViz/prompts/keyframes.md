@@ -24,10 +24,10 @@
 ### Strict Continuity Guardrails
 1. **Max 3 Reference Images (`ImagePaths` ≤ 3):** Every keyframe below lists the exact 1–3 reference images passed to the generator.
 2. **Start → End Lock:** Every `SH##_end.png` passes its own approved `SH##_start.png` as Reference #1 so camera lock, floor grit, wardrobe, and lighting remain identical across the beat.
-3. **180° Axis, Rigger Blocking & Pendulum Physics:**
-   - **Screen Left:** 18-wheeler flatbed truck, overhead EOT cranes, mixed bloom/pipe stacks, plus **Rigger #1 (full PPE)** standing on the **LEFT edge of the central pathway** beside the truck.
+3. **180° Axis, Single-Rigger Blocking & Pendulum Physics:**
+   - **Screen Left:** 18-wheeler flatbed truck, overhead EOT cranes, mixed bloom/pipe stacks (**no worker/rigger on the left side**).
    - **Screen Center:** Soot-streaked concrete central walkway (Raju's path — walking **away from camera toward the suspended bloom** in `SH05` & `SH09`).
-   - **Screen Right:** Towering 3m+ steel pipe pyramid stack (`CGI_03`), plus **Hero Rigger (`CHAR_02`, full PPE)** standing on the **RIGHT edge of the central pathway** beside the pipe stacks (flanking the pathway symmetrically with Rigger #1 across all wide/medium shots).
+   - **Screen Right:** Towering 3m+ steel pipe pyramid stack (`CGI_03`), plus the **ONLY rigger in the yard — Hero Rigger (`CHAR_02`, full PPE)** standing on the **RIGHT edge of the central pathway** beside the pipe stacks across all wide/medium shots.
    - **1st Snap (`SH10`):** **LEFT sling snaps** at the crane hook → left end of bloom plunges and swings **Left → Right** across Raju (`SH11`, `SH12`, `SH15`) into the pipe stack on **Screen Right** (`SH17`).
    - **2nd Snap (`SH18`):** Remaining **RIGHT sling snaps** on collision recoil → freed bloom slams flat onto concrete (`SH19`).
 4. **Visual DNA:** Grounded Indian cinema 35mm realism, harsh overhead **amber sodium-vapor** high-bay lamps + subtle cool roof skylight strips through thick industrial dust/haze, no text, no borders, no watermarks.
@@ -38,11 +38,11 @@
 
 | # | Keyframe File (`assets/keyframes/`) | Shot / Script | Layering | Reference Images (`ImagePaths` ≤ 3) | Status |
 |---|---|---|---|---|---|
-| 1 | `SH01_start.png` | `SH01` (`28A`) | Live-Action | `LOC_01`, `CGI_01` | ⏳ Revised (Awaiting Review) |
-| 2 | `SH02_start.png` | `SH02` (`28B`) | Live-Action | `LOC_01`, `LOC_02`, `CGI_01` | ⏳ Revised (Awaiting Review) |
-| 3 | `SH03_start.png` | `SH03` (`28C`) | Live-Action | `LOC_03`, `CHAR_02` | ⏳ Revised (Awaiting Review) |
-| 4 | `SH04_start.png` | `SH04` (`28D`) | Live-Action | `CGI_01`, `LOC_02` | ⏳ Generated (Awaiting Review) |
-| 5 | `SH05_start.png` | `SH05` (`28E`) | Live-Action | `LOC_03`, `CHAR_01`, `CGI_01` | ⏳ Revised (Awaiting Review) |
+| 1 | `SH01_start.png` | `SH01` (`28A`) | Live-Action | `LOC_01`, `CGI_01` | ☑ Approved |
+| 2 | `SH02_start.png` | `SH02` (`28B`) | Live-Action | `LOC_01`, `LOC_02`, `CGI_01` | ☑ Approved |
+| 3 | `SH03_start.png` | `SH03` (`28C`) | Live-Action | `SH02_start`, `CHAR_02`, `CGI_01` | ☑ Approved |
+| 4 | `SH04_start.png` | `SH04` (`28D`) | Live-Action | `CGI_01`, `LOC_02` | ☑ Approved |
+| 5 | `SH05_start.png` | `SH05` (`28E`) | Live-Action | `LOC_03`, `CHAR_01`, `CGI_01` | ☑ Approved |
 | 6 | `SH06_start.png` | `SH06` (`28F-1`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
 | 7 | `SH07_start.png` | `SH07` (`28F-2`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
 | 8 | `SH08_start.png` | `SH08` (`28F-3`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
@@ -77,13 +77,13 @@
 
 ---
 
-## Beat 1 — Establishing Yard, Full-PPE Riggers & Raju's Zero-PPE Entrance (`SH01`–`SH09` | 9 Keyframes)
+## Beat 1 — Establishing Yard, Full-PPE Hero Rigger & Raju's Zero-PPE Entrance (`SH01`–`SH09` | 9 Keyframes)
 
 ### SH01 (`28A`) — EWS High-Angle Gantry Establishing (`Live-Action`, Static, 4s)
 - **Target:** `assets/keyframes/SH01_start.png`
 - **Refs:** `LOC_01`, `CGI_01`
 - **Prompt (`SH01_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, 24mm high-angle establishing shot from the overhead gantry walkway matching the exact warehouse geography, lighting, truck, yellow-and-rust EOT gantry cranes, unordered bloom/pipe stacks on BOTH sides, amber sodium-vapor high-bay lamps, and cool roof skylights of `LOC_01`. Bring the yard subtly to life for active operations: the left-side yellow overhead gantry crane holds one long dark rectangular steel bloom suspended horizontally by two wire-rope slings (matching `CGI_01`) a few meters above the parked dark-green Indian flatbed truck on screen-left, while two tiny distant yard riggers in yellow hard hats and orange high-vis vests stand safely clear near the truck guiding the lift. Thick suspended industrial dust catches shafts of warm amber sodium-vapor light across the empty central concrete walkway. Photorealistic 35mm film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, 24mm high-angle establishing shot from the overhead gantry walkway matching the exact warehouse geography, lighting, truck, yellow-and-rust EOT gantry cranes, unordered bloom/pipe stacks on BOTH sides, amber sodium-vapor high-bay lamps, and cool roof skylights of `LOC_01`. Bring the yard subtly to life for active operations: the left-side yellow overhead gantry crane holds one long dark rectangular steel bloom suspended horizontally by two wire-rope slings (matching `CGI_01`) high above the parked dark-green Indian flatbed truck on screen-left, while **a SINGLE full-PPE Hero Rigger** (yellow hard hat, orange high-vis reflective vest) stands safely clear on the **RIGHT edge of the central concrete walkway** beside the steel stacks signaling upward to guide the lift (**zero workers on the left side**). Thick suspended industrial dust catches shafts of warm amber sodium-vapor light across the empty central concrete walkway. Photorealistic 35mm film grain, no text, no watermark.
 
 ---
 
@@ -91,15 +91,15 @@
 - **Target:** `assets/keyframes/SH02_start.png`
 - **Refs:** `LOC_01`, `LOC_02`, `CGI_01`
 - **Prompt (`SH02_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 100mm telephoto compressed lens profile view inside the exact same dusty steel plant warehouse (`LOC_01`/`LOC_02`). On screen-left, the weathered dark-green Indian flatbed truck stacked with raw dark rectangular steel blooms sits beneath two massive weathered yellow-and-rust overhead EOT gantry cranes; the foreground crane is mid-lift, hoisting one long 6-meter solid rectangular steel bloom horizontally on two taut braided wire-rope slings (matching `CGI_01`) off the flatbed bed toward screen-right. Compressed telephoto depth layers rusted vertical lattice columns, unordered steel stacks, and heavy hanging chains through dense golden-amber sodium-vapor haze and subtle roof skylight shafts. Tiny full-PPE riggers in orange vests and yellow helmets stand back safely on the left floor. Photorealistic 35mm cinema grain, realistic industrial grit, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 100mm telephoto compressed lens profile view inside the exact same dusty steel plant warehouse (`LOC_01`/`LOC_02`). On screen-left, the weathered dark-green Indian flatbed truck stacked with raw dark rectangular steel blooms sits beneath two massive weathered yellow-and-rust overhead EOT gantry cranes; the foreground crane is mid-lift, hoisting one long 6-meter solid rectangular steel bloom horizontally on two taut braided wire-rope slings (matching `CGI_01`) off the flatbed bed toward screen-right. Compressed telephoto depth layers rusted vertical lattice columns, unordered steel stacks, and heavy hanging chains through dense golden-amber sodium-vapor haze and subtle roof skylight shafts. **Only ONE full-PPE Hero Rigger** (orange vest and yellow hard hat) stands safely on the **RIGHT edge of the central pathway** signaling upward (**zero workers on the left side**). Photorealistic 35mm cinema grain, realistic industrial grit, no text, no watermark.
 
 ---
 
-### SH03 (`28C`) — MS Full-PPE Riggers Hand-Signaling Crane Operator (`Live-Action`, Static, 3s)
+### SH03 (`28C`) — MS Full-PPE Hero Rigger Hand-Signaling Crane Operator (`Live-Action`, Static, 3s)
 - **Target:** `assets/keyframes/SH03_start.png`
 - **Refs:** `LOC_03`, `CHAR_02`
 - **Prompt (`SH03_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 50mm front 3/4 medium shot inside the dusty steel plant bloom unloading yard (`LOC_03`). Two South Indian steel-plant riggers (the lead foreground rigger matching `CHAR_02` exactly, plus a second distinct South Indian co-worker beside him) stand on the concrete bay floor wearing COMPLETE matching industrial PPE — weathered yellow hard hats with fastened chin straps, clear wraparound safety goggles over their eyes, dusty fluorescent orange high-vis reflective vests over dark navy long-sleeve shirts, heavy grey leather rigging gloves, and scuffed black steel-toe boots. Both riggers look sharply **up-left** toward an overhead gantry crane operator cab softly visible in the hazy upper-left background; the foreground rigger (`CHAR_02`) holds his gloved right hand raised high making a steady crane-lift hand signal. Warm amber sodium-vapor overhead rim light on their helmets and vests, cool roof skylights in blurred background haze, natural 35mm film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 50mm front 3/4 medium shot inside the dusty steel plant bloom unloading yard (`LOC_03`). **ONLY ONE South Indian steel-plant Hero Rigger** (`CHAR_02` — strictly solo, zero other workers in frame) stands on the right edge of the concrete bay floor wearing COMPLETE industrial PPE — weathered yellow hard hat with fastened chin strap, clear wraparound safety goggles over his eyes, dusty fluorescent orange high-vis reflective vest over dark navy long-sleeve shirt, heavy grey leather rigging gloves, and scuffed black steel-toe boots. He looks sharply **up-left** toward an overhead gantry crane operator cab softly visible in the hazy upper-left background, holding his gloved right hand raised high making a steady crane-lift hand signal. Warm amber sodium-vapor overhead rim light on his helmet and vest, cool roof skylights in blurred background haze, natural 35mm film grain, no text, no watermark.
 
 ---
 
@@ -115,7 +115,7 @@
 - **Target:** `assets/keyframes/SH05_start.png`
 - **Refs:** `LOC_03`, `CHAR_01`, `CGI_01`
 - **Prompt (`SH05_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm medium-wide following shot positioned **behind Raju** inside the exact steel plant bloom unloading yard (`LOC_03`). Seen strictly **from behind** (rear full-body view walking away from camera down the soot-streaked central concrete pathway toward the suspended steel bloom ahead) is Raju (`CHAR_01` — strictly ZERO PPE: bare head with no helmet, dusty light slate-blue rolled-sleeve collared shirt, dark charcoal trousers, worn brown Indian leather chappals on bare feet, casual unhurried stride). Ahead down the yard suspended mid-air across the upper pathway from the yellow overhead gantry crane hangs the massive 6-meter rectangular steel bloom on TWO braided wire-rope slings (`CGI_01`). Flanking BOTH edges of the central pathway in midground in their locked positions stand the two full-PPE riggers: **one rigger on the LEFT edge** beside the dark-green flatbed truck, and **one rigger (Hero Rigger) on the RIGHT edge** beside the steel pipe stacks, both looking upward guiding the lift. Warm amber sodium-vapor high-bay lamps on right, cool skylights on upper left, natural 35mm cinematography and film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm medium-wide following shot positioned **behind Raju** inside the exact steel plant bloom unloading yard (`LOC_03`). Seen strictly **from behind** (rear full-body view walking away from camera down the soot-streaked central concrete pathway toward the area beneath the crane ahead) is Raju (`CHAR_01` — strictly ZERO PPE: bare head with no helmet, dusty light slate-blue rolled-sleeve collared shirt, dark charcoal trousers, worn brown Indian leather chappals on bare feet, casual unhurried stride). **HIGH UP in the upper third of the frame**, suspended at high overhead clearance well above Raju's head and far above the truck cab (4–6 meters above the concrete floor, hanging close beneath the overhead yellow gantry crane bridge and roof trusses), hangs the massive 6-meter rectangular steel bloom horizontally on TWO taut braided wire-rope slings (`CGI_01`) from the crane hook block tucked high near the top of the frame — leaving generous open hazy air space between the top of Raju's bare head and the bottom of the suspended steel bloom. Standing solo on the **RIGHT edge of the central pathway** beside the steel pipe stacks in midground is the **SINGLE full-PPE Hero Rigger** (`CHAR_02`), looking steeply upward toward the high overhead bloom guiding the lift (**no worker/rigger on the left side** beside the dark-green flatbed truck). Warm amber sodium-vapor high-bay lamps on right, cool skylights on upper left, natural 35mm cinematography and film grain, no text, no watermark.
 
 ---
 
