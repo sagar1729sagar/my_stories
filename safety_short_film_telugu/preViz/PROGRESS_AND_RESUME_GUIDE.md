@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
 **Last Updated:** 2026-11-30  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS** — `prompts/keyframes.md` APPROVED, **`SH01_start.png` generated (`1 / 36`, awaiting user review)**.  
-**Immediate Next Action on Resume:** Confirm approval of `assets/keyframes/SH01_start.png` (and one-by-one vs. small-batch pacing preference), then continue generating `SH02_start.png` … `SH26_end.png`.
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS** — `prompts/keyframes.md` APPROVED, **`SH01_start.png`–`SH05_start.png` generated (`5 / 36`, awaiting user review; batch mode requested)**.  
+**Immediate Next Action on Resume:** Confirm approval of revised `SH01_start.png`–`SH05_start.png` (split-pathway rigger blocking + `SH05` rear view toward bloom), then generate **Batch 2 (`SH06_start.png`–`SH09_start.png`)** onward.
 
 ---
 
@@ -55,8 +55,8 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 2** | **Anchor #6 (`CGI_01`)** — 6m rectangular steel bloom suspended by dual wire-rope slings (`1376×768` PNG) | `preViz/assets/cgi/CGI_01_steel_bloom_dual_slings.png` | ☑ **Approved & Locked** |
 | **Stage 2** | **Anchor #7 (`CGI_02`)** — 100mm macro snapped wire-rope sling at crane hook (`1376×768` PNG) | `preViz/assets/cgi/CGI_02_snapped_wire_sling.png` | ☑ **Approved & Locked** |
 | **Stage 2** | **Anchor #8 (`CGI_03`)** — Towering 3m+ heavy 25cm steel pipe pyramid stack + two loose pipes (`1376×768` PNG) | `preViz/assets/cgi/CGI_03_steel_pipe_stack.png` | ☑ **Approved & Locked** |
-| **Stage 3** | Master Keyframe Prompts (26 shots / 36 keyframes) | `preViz/prompts/keyframes.md` | ☑ **Approved** |
-| **Stage 3** | **Keyframe #1 (`SH01_start`)** — High-angle establishing yard with active crane lift (`1376×768` PNG) | `preViz/assets/keyframes/SH01_start.png` | ⏳ **Generated (Awaiting Review)** |
+| **Stage 3** | Master Keyframe Prompts (26 shots / 36 keyframes, updated with split-pathway rigger blocking & `SH05` rear view) | `preViz/prompts/keyframes.md` | ☑ **Approved** |
+| **Stage 3** | **Keyframes #1–#5 (`SH01_start`–`SH05_start`)** — Batch 1 + revised split-pathway riggers & `SH05` rear follow (`1376×768` PNGs) | `preViz/assets/keyframes/SH01_start.png` … `SH05_start.png` | ⏳ **Generated/Revised (Awaiting Review)** |
 
 ---
 
@@ -77,11 +77,12 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 ---
 
 ### B. Stage 3 — Keyframes / Storyboard Frames (`prompts/keyframes.md` → `assets/keyframes/`) ← **START HERE ON RESUME**
-1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images**:
+1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images** *(batch generation mode requested)*:
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
-2. ⏳ **Confirm approval of `SH01_start.png`** (already generated at `assets/keyframes/SH01_start.png`) and confirm one-by-one vs. small-batch pacing preference.
-3. ☐ Generate remaining 35 keyframe images (`SH02_start.png` … `SH26_end.png`) referencing the locked Stage 2 anchors (and `SH##_start.png` for every `SH##_end.png`) and save to `assets/keyframes/`.
+   - **Locked Blocking Rule:** Strictly **2 full-PPE riggers** flanking the open central concrete pathway (**1 on the LEFT edge** beside the truck, **1 on the RIGHT edge** beside the pipe stacks); Raju walks **away from camera toward the suspended bloom** in `SH05` & `SH09`.
+2. ⏳ **Confirm approval of `SH01_start.png`–`SH05_start.png`** (revised & pushed, awaiting user review).
+3. ☐ Generate remaining 31 keyframe images in batches starting with **Batch 2 (`SH06_start.png`–`SH09_start.png`)** through `SH26_end.png` into `assets/keyframes/`.
 
 ---
 
@@ -113,4 +114,4 @@ agy -r e65cad5c-7f4e-4282-a2e4-9b2080b876a6
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors are locked and `prompts/keyframes.md` is approved, with `SH01_start.png` generated and awaiting review. Inspect `preViz/assets/keyframes/SH01_start.png`, confirm my approval + batch preference, and continue generating Stage 3 keyframes starting with `SH02_start.png`.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors are locked and `SH01_start.png`–`SH05_start.png` are generated/revised awaiting my review (batch mode). Confirm my review of `SH01`–`SH05`, then continue generating Stage 3 keyframes in batches starting with **Batch 2 (`SH06_start.png`–`SH09_start.png`)**.

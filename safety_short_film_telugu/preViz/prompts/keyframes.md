@@ -24,10 +24,10 @@
 ### Strict Continuity Guardrails
 1. **Max 3 Reference Images (`ImagePaths` ≤ 3):** Every keyframe below lists the exact 1–3 reference images passed to the generator.
 2. **Start → End Lock:** Every `SH##_end.png` passes its own approved `SH##_start.png` as Reference #1 so camera lock, floor grit, wardrobe, and lighting remain identical across the beat.
-3. **180° Axis & Pendulum Physics:**
-   - **Screen Left:** 18-wheeler flatbed truck, overhead EOT cranes, mixed bloom/pipe stacks.
-   - **Screen Center:** Soot-streaked concrete central walkway (Raju's path).
-   - **Screen Right:** Towering 3m+ steel pipe pyramid stack (`CGI_03`) & Hero Rigger (`CHAR_02`).
+3. **180° Axis, Rigger Blocking & Pendulum Physics:**
+   - **Screen Left:** 18-wheeler flatbed truck, overhead EOT cranes, mixed bloom/pipe stacks, plus **Rigger #1 (full PPE)** standing on the **LEFT edge of the central pathway** beside the truck.
+   - **Screen Center:** Soot-streaked concrete central walkway (Raju's path — walking **away from camera toward the suspended bloom** in `SH05` & `SH09`).
+   - **Screen Right:** Towering 3m+ steel pipe pyramid stack (`CGI_03`), plus **Hero Rigger (`CHAR_02`, full PPE)** standing on the **RIGHT edge of the central pathway** beside the pipe stacks (flanking the pathway symmetrically with Rigger #1 across all wide/medium shots).
    - **1st Snap (`SH10`):** **LEFT sling snaps** at the crane hook → left end of bloom plunges and swings **Left → Right** across Raju (`SH11`, `SH12`, `SH15`) into the pipe stack on **Screen Right** (`SH17`).
    - **2nd Snap (`SH18`):** Remaining **RIGHT sling snaps** on collision recoil → freed bloom slams flat onto concrete (`SH19`).
 4. **Visual DNA:** Grounded Indian cinema 35mm realism, harsh overhead **amber sodium-vapor** high-bay lamps + subtle cool roof skylight strips through thick industrial dust/haze, no text, no borders, no watermarks.
@@ -38,11 +38,11 @@
 
 | # | Keyframe File (`assets/keyframes/`) | Shot / Script | Layering | Reference Images (`ImagePaths` ≤ 3) | Status |
 |---|---|---|---|---|---|
-| 1 | `SH01_start.png` | `SH01` (`28A`) | Live-Action | `LOC_01`, `CGI_01` | ⏳ Generated (Awaiting Review) |
-| 2 | `SH02_start.png` | `SH02` (`28B`) | Live-Action | `LOC_01`, `LOC_02`, `CGI_01` | ☐ Pending |
-| 3 | `SH03_start.png` | `SH03` (`28C`) | Live-Action | `LOC_03`, `CHAR_02` | ☐ Pending |
-| 4 | `SH04_start.png` | `SH04` (`28D`) | Live-Action | `CGI_01`, `LOC_02` | ☐ Pending |
-| 5 | `SH05_start.png` | `SH05` (`28E`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |
+| 1 | `SH01_start.png` | `SH01` (`28A`) | Live-Action | `LOC_01`, `CGI_01` | ⏳ Revised (Awaiting Review) |
+| 2 | `SH02_start.png` | `SH02` (`28B`) | Live-Action | `LOC_01`, `LOC_02`, `CGI_01` | ⏳ Revised (Awaiting Review) |
+| 3 | `SH03_start.png` | `SH03` (`28C`) | Live-Action | `LOC_03`, `CHAR_02` | ⏳ Revised (Awaiting Review) |
+| 4 | `SH04_start.png` | `SH04` (`28D`) | Live-Action | `CGI_01`, `LOC_02` | ⏳ Generated (Awaiting Review) |
+| 5 | `SH05_start.png` | `SH05` (`28E`) | Live-Action | `LOC_03`, `CHAR_01`, `CGI_01` | ⏳ Revised (Awaiting Review) |
 | 6 | `SH06_start.png` | `SH06` (`28F-1`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
 | 7 | `SH07_start.png` | `SH07` (`28F-2`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
 | 8 | `SH08_start.png` | `SH08` (`28F-3`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
@@ -111,11 +111,11 @@
 
 ---
 
-### SH05 (`28E`) — MS Raju Walking Casually Down Center Aisle (`Live-Action`, Smooth Steadicam Backward Track, 4s)
+### SH05 (`28E`) — MS Rear Follow: Raju Walking Casually Down Pathway Toward Bloom (`Live-Action`, Steadicam Follow, 4s)
 - **Target:** `assets/keyframes/SH05_start.png`
-- **Refs:** `LOC_03`, `CHAR_01`
+- **Refs:** `LOC_03`, `CHAR_01`, `CGI_01`
 - **Prompt (`SH05_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm front 3/4 leading medium shot (mid-thigh up) of Raju (`CHAR_01` — exact same 36-year-old South Indian man, neat short black hair, trimmed mustache, calm unhurried expression) walking casually straight toward camera down the wide soot-streaked central concrete walkway of the steel plant yard (`LOC_03`). Strictly ZERO PPE: bare head (no helmet), unprotected eyes (no goggles), slightly dusty light slate-blue rolled-sleeve collared shirt tucked into dark charcoal trousers with worn black leather belt and steel wristwatch on left wrist, hands relaxed at his sides in mid-stride. Behind him in shallow background depth matching `LOC_03`: weathered yellow overhead gantry cranes and the dark-green flatbed truck on screen-left, and towering irregular stacks of dark steel blooms and cylindrical steel pipes stretching deep on screen-right under glowing amber sodium-vapor high-bay lamps and cool roof skylights through dusty haze. Natural 35mm cinematography and film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm medium-wide following shot positioned **behind Raju** inside the exact steel plant bloom unloading yard (`LOC_03`). Seen strictly **from behind** (rear full-body view walking away from camera down the soot-streaked central concrete pathway toward the suspended steel bloom ahead) is Raju (`CHAR_01` — strictly ZERO PPE: bare head with no helmet, dusty light slate-blue rolled-sleeve collared shirt, dark charcoal trousers, worn brown Indian leather chappals on bare feet, casual unhurried stride). Ahead down the yard suspended mid-air across the upper pathway from the yellow overhead gantry crane hangs the massive 6-meter rectangular steel bloom on TWO braided wire-rope slings (`CGI_01`). Flanking BOTH edges of the central pathway in midground in their locked positions stand the two full-PPE riggers: **one rigger on the LEFT edge** beside the dark-green flatbed truck, and **one rigger (Hero Rigger) on the RIGHT edge** beside the steel pipe stacks, both looking upward guiding the lift. Warm amber sodium-vapor high-bay lamps on right, cool skylights on upper left, natural 35mm cinematography and film grain, no text, no watermark.
 
 ---
 
