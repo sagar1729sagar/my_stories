@@ -47,13 +47,13 @@
 | 7 | `SH07_start.png` | `SH07` (`28F-2`) | Live-Action | `CHAR_01`, `LOC_03` | ☑ Approved |
 | 8 | `SH08_start.png` | `SH08` (`28F-3`) | Live-Action | `CHAR_01`, `LOC_03` | ☑ Approved |
 | 9 | `SH09_start.png` | `SH09` (`28G`) | Composite | `LOC_03`, `CHAR_01`, `CGI_01` | ☑ Approved |
-| 10 | `SH10_start.png` | `SH10` (`28H`) | Pure CGI | `CGI_01`, `CGI_02` | ☐ Pending Revision (Peeling strands ~10cm below ferrule — Quota Reset ~19:19 IST) |
-| 11 | `SH10_end.png` | `SH10` (`28H`) | Pure CGI | `SH10_start`, `CGI_02` | ☐ Pending Revision (No white-gold sparks, rust dust only, ~10cm below ferrule) |
-| 12 | `SH11_start.png` | `SH11` (`28I`) | Composite | `LOC_02`, `CHAR_01`, `CGI_01` | ☐ Pending Revision (Higher bloom, 30° rotation, Raju facing away, Rigger on walkway edge) |
-| 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☐ Pending Revision (Continuity, 30° rotation, held end ~2–3m above Raju's eye level) |
-| 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `CGI_01`, `LOC_02` | ☐ Pending |
-| 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_start`, `CGI_01` | ☐ Pending |
-| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending |
+| 10 | `SH10_start.png` | `SH10` (`28H`) | Pure CGI | `CGI_01` | ☑ Approved |
+| 11 | `SH10_end.png` | `SH10` (`28H`) | Pure CGI | `SH10_start` | ☑ Approved |
+| 12 | `SH11_start.png` | `SH11` (`28I`) | Composite | `LOC_02`, `CHAR_01`, `CGI_01` | ☑ Approved |
+| 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☑ Approved |
+| 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` *(edit)* | ☐ Pending Revision (Snapped sling must have ONLY ONE free frayed end; other end closed/choked around bloom — quota resets ~12:12 PST / ~01:42 IST) |
+| 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` | ☐ Pending Revision (Locked continuation of revised `SH12_start` — strictly ONE free frayed end on snapped nose sling) |
+| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending (quota resets ~12:12 PST / ~01:42 IST) |
 | 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending |
 | 18 | `SH14_end.png` | `SH14` (`28L`) | Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending |
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☐ Pending |
@@ -181,14 +181,14 @@
 
 ### SH12 (`28J`) — MS Low-Angle Raju POV: 120fps Slow-Mo Bloom Plunging Straight at Lens (`Pure CGI`, Static, 3s — Start + End)
 - **Target Start:** `assets/keyframes/SH12_start.png`
-- **Refs Start:** `CGI_01`, `LOC_02`
+- **Refs Start:** `SH12_start` *(surgical edit on current draft)* / `LOC_02`
 - **Prompt (`SH12_start`):**
-  > Grounded cinematic live-action VFX film still, 16:9 widescreen, dramatic 24mm low-angle POV shot from Raju's standing eye height (~1.6m) looking sharply **up-left** under the crane inside the exact warehouse of `LOC_02` (weathered yellow gantry girders, corrugated dark roof trusses, blinding warm amber sodium-vapor high-bay lamp glow and dusty haze). High above on upper-left, the massive dark oxidized rectangular steel bloom (`CGI_01`) has tipped violently nose-down after its left sling snapped — hanging wildly by only one remaining taut braided wire-rope sling at its far upper end as its massive square-cut raw steel nose pitches downward and begins swinging directly toward camera in crisp 120fps slow motion. Zero people, intense dread, photorealistic 35mm film grain, no text, no watermark.
+  > Grounded cinematic live-action VFX film still, 16:9 widescreen, dramatic 24mm low-angle POV shot from Raju's standing eye height (~1.6m) looking steeply upward under the crane inside the exact warehouse of `LOC_02` (weathered yellow gantry girders, corrugated dark roof trusses, glowing amber sodium-vapor high-bay lamps, white roof skylight strip, dusty haze). Coming nose-first straight toward the camera lens in terrifying 3D foreshortening is the massive dark oxidized rectangular steel bloom, hanging by ONLY ONE single taut braided wire-rope sling at its far distant upper-right end up to the weathered yellow-and-black crane hook block. Wrapped tightly in a closed choker loop around the plunging front nose end closest to camera is the snapped wire-rope sling — **STRICTLY ONLY ONE single frayed snapped free end** trailing upward/left into a plume of reddish-brown rust dust (**NO second dangling free end**; the other end of the sling is cleanly looped/choked closed around the steel bloom; strictly NO sparks). Zero people, intense dread, photorealistic 35mm film grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH12_end.png`
-- **Refs End:** `SH12_start`, `CGI_01`
+- **Refs End:** `SH12_start` *(revised)*
 - **Prompt (`SH12_end`):**
-  > Exact locked-camera continuation of `SH12_start` (identical 24mm low-angle Raju POV looking up-left under the same hazy amber-lit warehouse rafters): moments later in terrifying 120fps slow motion, the massive dark raw rectangular steel bloom (`CGI_01`) has plunged and swung right into the foreground, its huge scarred, rusted rectangular steel end-face looming huge and dominating 60% of the frame mere feet from the lens, rim-lit fiercely by overhead amber sodium-vapor lamps with fine rust particles and dust drifting around its edges. Visceral life-or-death scale, photorealistic 35mm cinema grain, no text, no watermark.
+  > Exact locked-camera continuation of revised `SH12_start` (identical 24mm low-angle Raju POV looking steeply upward under the same hazy amber-lit warehouse rafters): moments later in terrifying 120fps slow motion, the massive dark raw rectangular steel bloom has plunged and swung right into the immediate foreground, its huge scarred square-cut raw steel nose dominating ~60% of the frame mere feet from the lens, rim-lit fiercely by amber sodium-vapor light. Wrapped tightly in a closed choker loop around the oncoming nose end is the snapped wire-rope sling with **STRICTLY ONLY ONE single frayed snapped free end** trailing reddish-brown rust dust (**NO second free dangling end**, strictly NO sparks). Visceral life-or-death scale, photorealistic 35mm cinema grain, no text, no watermark.
 
 ---
 

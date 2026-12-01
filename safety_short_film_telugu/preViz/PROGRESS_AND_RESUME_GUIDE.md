@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
 **Last Updated:** 2026-12-01  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`9 / 36` Keyframes Approved — Batch 1 & Batch 2 Locked, `4` Batch 3 Frames Pending Revision)** — `prompts/keyframes.md` updated with Batch 3 director revisions; paused on `RESOURCE_EXHAUSTED` (`429`) image-gen quota (resets in `4h14m40s` → **~19:19 IST on 2026-12-01**).  
-**Immediate Next Action on Resume:** Once quota resets (~19:19 IST on 2026-12-01), regenerate **Batch 3 (`SH10_start.png`–`SH11_end.png`)** sequentially (one image at a time) using the updated prompts in `prompts/keyframes.md`, get Batch 3 approval, then proceed to **Batch 4 (`SH12_start.png`, `SH12_end.png`, `SH13_start.png`)** through `SH26_end.png`.
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`13 / 36` Approved — Batches 1–3 Locked including `SH11_start.png`; `SH12_start.png` & `SH12_end.png` Pending Revision for single snapped free end; `SH13_start.png` pending)** — paused on `gemini-3.1-flash-image` quota (resets **~12:12 PST / ~01:42 IST**).  
+**Immediate Next Action on Resume:** Once quota resets (~12:12 PST / ~01:42 IST), surgically edit **`SH12_start.png`** & **`SH12_end.png`** so the snapped sling wrapped around the bloom nose has **strictly ONE single frayed free end** (removing the extra 2nd dangling tail), then generate **`SH13_start.png`** to complete Batch 4 and pause for review.
 
 ---
 
@@ -64,8 +64,9 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | Master Keyframe Prompts (26 shots / 36 keyframes — locked for single Hero Rigger on right & `SH05` high-clearance bloom) | `preViz/prompts/keyframes.md` | ☑ **Approved** |
 | **Stage 3** | **Batch 1 Keyframes (`SH01_start`–`SH05_start`)** — `5 / 36` frames (`1376×768` PNGs; single Hero Rigger on right, `SH03` matched to `SH02` with bloom on hook, `SH05` high-clearance bloom) | `preViz/assets/keyframes/SH01_start.png` … `SH05_start.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 2 Keyframes (`SH06_start`–`SH09_start`)** — `4 / 36` frames (`1376×768` PNGs; `SH06` bare head, `SH07` unprotected eyes, `SH08` chappals, `SH09` revised overhead bloom + gantry crane bridge) | `preViz/assets/keyframes/SH06_start.png` … `SH09_start.png` | ☑ **Approved & Locked** |
-| **Stage 3** | **Batch 3 Keyframes (`SH10_start`–`SH11_end`)** — `4 / 36` frames (`1376×768` PNGs; prompts updated in `prompts/keyframes.md` for ~10cm strand peeling, rust-dust-only snap, higher bloom, 30° yaw rotation, Raju facing away, walkway-edge Hero Rigger, and held end 2–3m above eye level; paused on `429` reset ~19:19 IST) | `preViz/assets/keyframes/SH10_start.png` … `SH11_end.png` | ☐ **Pending Revision** |
-| **Stage 3** | **Remaining Keyframes (`SH12_start`–`SH26_end`)** — `23` frames remaining, starting with **Batch 4 (`SH12_start`–`SH13_start`)** | `preViz/assets/keyframes/SH12_start.png` … `SH26_end.png` | ☐ **Next Up (Batch 4)** |
+| **Stage 3** | **Batch 3 Keyframes (`SH10_start`–`SH11_end`)** — `4 / 36` frames (`1376×768` PNGs; ~10cm intact below ferrule before peel/snap, rust-dust-only snap with zero sparks, high bloom clearance + 30° yaw, wrapped broken left sling, Raju facing away in chappals, single Hero Rigger on inner walkway edge, held end ~2–3m above eye level) | `preViz/assets/keyframes/SH10_start.png` … `SH11_end.png` | ☑ **Approved & Locked** |
+| **Stage 3** | **Batch 4 Keyframes (`SH12_start`, `SH12_end`, `SH13_start`)** — `SH12_start` & `SH12_end` drafts generated (`1376×768` PNGs, pending surgical edit to keep **strictly ONE free frayed end** on the snapped nose sling); `SH13_start` paused on `gemini-3.1-flash-image` quota reset (~12:12 PST / ~01:42 IST) | `preViz/assets/keyframes/SH12_start.png` … `SH13_start.png` | ☐ **In Progress (Quota Pause)** |
+| **Stage 3** | **Remaining Keyframes (`SH14_start`–`SH26_end`)** — `20` frames remaining, starting with **Batch 5 (`SH14_start`, `SH14_end`, `SH15_start`, `SH16_start`)** | `preViz/assets/keyframes/SH14_start.png` … `SH26_end.png` | ☐ **Pending** |
 
 ---
 
@@ -90,14 +91,14 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
    - **Locked Blocking Rule:** Strictly **ONE full-PPE Hero Rigger (`CHAR_02`)** in the yard, positioned on the **RIGHT edge of the central concrete pathway** beside the pipe stacks (**no second rigger on the left side**); Raju walks **away from camera toward the high-clearance suspended bloom** in `SH05` & `SH09`.
-2. ☑ **Batch 1 (`SH01_start.png`–`SH05_start.png`):** All 5 opening keyframes approved & locked (`1376×768` PNGs; single Hero Rigger on screen-right, `SH03` consistent with `SH02` + bloom on hook, `SH04` zero people, `SH05` high-clearance bloom).
-3. ☑ **Batch 2 (`SH06_start.png`–`SH09_start.png`):** All 4 frames (`1376×768` PNGs) approved & locked (`SH06` bare head, `SH07` unprotected eyes, `SH08` chappals, `SH09` raised bloom + overhead gantry crane bridge).
-4. ☐ **Revise Batch 3 (`SH10_start.png`–`SH11_end.png`):** Prompts are already updated in `prompts/keyframes.md`. Once quota resets (~19:19 IST on 2026-12-01), regenerate sequentially (one image at a time) to apply:
-   - `SH10_start.png`: First ~10 cm below the crimped ferrule intact; outer woven steel strands peeling outward ~10 cm below the ferrule.
-   - `SH10_end.png`: Snap ~10 cm below ferrule matching `SH10_start`; **NO white-gold friction sparks**, dense reddish-brown / golden-amber rust dust burst instead.
-   - `SH11_start.png`: Higher bloom elevation (matching `SH09`), clear **~30° horizontal yaw rotation** + downward pitch, Raju **facing away / 3/4 away from camera** (continuity with `SH05`/`SH09`, turning head up-left), Hero Rigger positioned on the **inner right edge of the central walkway beside the pipe stack** (matching `SH01`–`SH05`).
-   - `SH11_end.png`: Locked continuity from `SH11_start` (Hero Rigger on walkway edge, Raju facing away / 3/4 away looking steeply up-left), clear **~30° bloom rotation**, and **bloom height increased** so the held end above Raju sits **~2–3 meters above his eye level**.
-5. ☐ **Generate Remaining Keyframes (`SH12_start.png`–`SH26_end.png`):** Continue in paced batches (`23` frames remaining, starting with **Batch 4: `SH12_start.png`, `SH12_end.png`, `SH13_start.png`**) into `assets/keyframes/`.
+2. ☑ **Batch 1 (`SH01_start.png`–`SH05_start.png`):** All 5 opening keyframes approved & locked (`1376×768` PNGs).
+3. ☑ **Batch 2 (`SH06_start.png`–`SH09_start.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
+4. ☑ **Batch 3 (`SH10_start.png`–`SH11_end.png`):** All 4 frames (`1376×768` PNGs) approved & locked (`13 / 36` complete).
+5. ☐ **Finish Batch 4 (`SH12_start.png`, `SH12_end.png`, `SH13_start.png`):** Once image-gen quota resets (~12:12 PST / ~01:42 IST):
+   - Surgically edit `SH12_start.png` so the snapped nose sling wrapped around the bloom has **strictly ONE single frayed snapped free end** (removing the extra 2nd dangling cable tail while keeping the other end looped closed around the bloom).
+   - Regenerate/edit `SH12_end.png` chained cleanly from revised `SH12_start.png` (also strictly ONE free frayed end).
+   - Generate `SH13_start.png` (85mm CU of Hero Rigger `CHAR_02` on the right side spotting danger and bracing to sprint screen-left), then pause for user review with a clear display-order mapping table.
+6. ☐ **Generate Remaining Keyframes (`SH14_start.png`–`SH26_end.png`):** Continue in paced batches (`20` frames remaining, starting with **Batch 5: `SH14_start.png`, `SH14_end.png`, `SH15_start.png`, `SH16_start.png`**) into `assets/keyframes/`.
 
 ---
 
@@ -129,4 +130,4 @@ agy -r d407e2a5-30c1-4c81-a92d-2896d23806c3
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors are locked, the single-Hero-Rigger rule and `SH05` high-clearance bloom are locked, and **Batch 1 (`SH01_start.png`–`SH05_start.png`) & Batch 2 (`SH06_start.png`–`SH09_start.png`) are approved & locked (`9 / 36` keyframes)**. Regenerate **Batch 3 (`SH10_start.png`–`SH11_end.png`)** sequentially (one image at a time) using the updated director-revision prompts in `prompts/keyframes.md`, pause for my review of Batch 3, then continue Stage 3 keyframe generation in paced batches starting with **Batch 4 (`SH12_start.png`, `SH12_end.png`, `SH13_start.png`)** (`2–3` images per batch, pausing for my review after each batch).
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, and `preViz/prompts/keyframes.md`. All 8 Stage 2 visual anchors and **Batches 1–3 (`SH01_start.png`–`SH11_end.png`, `13 / 36` keyframes)** are approved & locked. Finish **Batch 4** sequentially: surgically edit `SH12_start.png` & `SH12_end.png` so the snapped sling wrapped around the bloom nose has strictly ONE free frayed end (other end closed/choked around the bloom), then generate `SH13_start.png`, pause for my review with a table mapping each generated image to its shot, and then continue with Batch 5 (`SH14_start.png`–`SH16_start.png`) onward.
