@@ -19,8 +19,10 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 ### Workflow Rules Requested by the User
 1. **Stage-Gate Review Files:** Generate an `.md` file for **every stage** and wait for explicit user review/approval before proceeding.
 2. **One-by-One Anchor Image Generation:** Generate **ONLY ONE anchor image at a time**, save it to its exact target PNG path, show/link it to the user, and **wait for user review, edits, and explicit approval** before generating the next anchor.
-3. **Direct Image Generation Here:** Anchor images (Stage 2) and keyframe images (Stage 3) are generated directly in this workspace (e.g., via `image-generator` subagent, then converted from `.jpg` to `.png` into the exact `assets/...` path). I2V video clips (Stage 4) will use prompts generated in `prompts/motion.md` for external video tools (Veo / Kling / Runway / etc.).
+3. **Direct Image Generation Here:** Anchor images (Stage 2) and keyframe images (Stage 3) are generated directly in this workspace (converted to `1376×768` PNG into the exact `assets/...` path). I2V video clips (Stage 4) use prompts in `prompts/motion.md` for external video tools (Veo / Kling / Runway / etc.).
 4. **Physically Achievable Shoot Blueprint:** Avoid impossible floating AI camera moves in `Live-Action` and `Composite` shots; preserve real-world camera rigs, actor eyelines, and clean negative space for CGI blooms/pipes.
+5. **Display-Order Mapping Table (Batch Mode):** For Stage 3 keyframe batches, always present a clear table mapping each generated image (in display order) to its exact saved filename, Shot # / Script Ref, and status.
+6. **No Repeated Polling Timers:** Do not schedule recurring background wakeup timers to poll image quota (preserves credits).
 
 ### Locked Technical & Visual Specs
 - **Aspect Ratio:** `16:9` Standard HD for YouTube (`1920×1080` target; current `image-generator` outputs `1376×768` ~16:9).
@@ -37,8 +39,9 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
   - **Single Hero Rigger (32, ONLY Rigger in Yard):** **FULL PPE** — yellow hard hat with chin strap, clear safety goggles, dusty fluorescent orange high-vis reflective vest over dark navy work shirt, heavy leather gloves, rugged black steel-toe safety boots. Positioned strictly on the **RIGHT edge of the central walkway** beside the pipe stacks (**no second rigger anywhere in the yard**).
 - **Locked Overhead Bloom Clearance (`SH05` & `SH09` Revisions):**
   - Before the sling snap, the suspended steel bloom hangs **high above Raju's head** (upper 25–30% of the frame, close beneath the crane hook/overhead gantry crane, well above the truck cab, leaving a clear vertical air gap above Raju's bare head), with the weathered yellow-and-rust gantry crane bridge/trolley visible across the top edge (`SH09`).
-- **Locked Sling-Snap & Pendulum Continuity (`SH10`–`SH11` Director Notes, Also Applies to `SH18`):**
+- **Locked Sling-Snap & Pendulum Continuity (`SH10`–`SH12` Director Notes, Also Applies to `SH15`, `SH17`, `SH18`):**
   - **Wire-Rope Snap (`SH10`, `SH18`):** Outer woven steel strands peel/split and snap **~10 cm below the crimped ferrule** (leaving the first ~10 cm below the ferrule intact). **Strictly NO white-gold friction sparks** — show a dense burst of **reddish-brown / golden-amber rust dust** instead.
+  - **Closed Choker Loop / Single Free End (`SH11`, `SH12`, `SH15`, `SH17`):** A snapped sling wrapped around the bloom must show **strictly ONE frayed snapped free end**; the other end stays looped closed tightly around the steel bloom (never two dangling free tails).
   - **Pendulum Swing & Rotation (`SH11`):** As the snapped bloom descends, it remains **high** (held end **~2–3 meters above Raju's eye level** in `SH11_end`) and visibly **rotates ~30° in horizontal yaw** in addition to tilting downward.
   - **Facing & Rigger Continuity (`SH11`+):** Raju preserves his **away / 3/4-away facing continuity** from `SH05` & `SH09` (turning his head sharply up-left at the snap rather than facing flat toward the camera). The single full-PPE Hero Rigger stays on the **inner right edge of the central concrete walkway** beside the pipe stack (matching `SH01`–`SH05`).
 
