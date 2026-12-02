@@ -43,7 +43,7 @@
 | **SH10** | `28H` | **`Start + End`** | `SH10_start.png` → `SH10_end.png` | 2s | Static Macro Tripod · Real-time **SNAP** | ☑ **Ready Now** | `SH10.mp4` |
 | **SH11** | `28I` | **`Start + End`** | `SH11_start.png` → `SH11_end.png` | 4s | Static Tripod · **120fps Slow-Mo** | ☑ **Ready Now** | `SH11.mp4` |
 | **SH12** | `28J` | **`Start + End`** | `SH12_start.png` → `SH12_end.png` | 3s | Static Low POV · **120fps Slow-Mo** | ☑ **Ready Now** | `SH12.mp4` |
-| **SH13** | `28K` | `Start-Only` | `SH13_start.png` | 2s | Static Tripod · Real-time | ☐ Pending KF | `SH13.mp4` |
+| **SH13** | `28K` | `Start-Only` | `SH13_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH13.mp4` |
 | **SH14** | `28L` | **`Start + End`** | `SH14_start.png` → `SH14_end.png` | 3s | **Handheld Jolt · Real-Time Snap-Back** | ☐ Pending KF | `SH14.mp4` |
 | **SH15** | `28M` | `Start-Only` | `SH15_start.png` | 2s | Static Tripod · Real-time | ☐ Pending KF | `SH15.mp4` |
 | **SH16** | `28N` | `Start-Only` | `SH16_start.png` | 2s | Static Ground Plate · Real-time | ☐ Pending KF | `SH16.mp4` |

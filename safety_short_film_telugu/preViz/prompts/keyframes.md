@@ -53,9 +53,9 @@
 | 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☑ Approved |
 | 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` *(edit)* | ☑ Approved |
 | 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_end`, `SH12_start` | ☑ Approved |
-| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ⏳ Generated (Awaiting Review) |
-| 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending (quota resets **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) |
-| 18 | `SH14_end.png` | `SH14` (`28L`) | Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending |
+| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☑ Approved |
+| 17 | `SH14_start.png` | `SH14` (`28L`) | Composite / Live-Action | `SH11_end`, `CHAR_01`, `CHAR_02` | ☑ Approved |
+| 18 | `SH14_end.png` | `SH14` (`28L`) | Composite / Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending — Next Up One-by-One (quota resets **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) |
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☐ Pending |
 | 20 | `SH16_start.png` | `SH16` (`28N`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |
 | 21 | `SH17_start.png` | `SH17` (`28O`) | Composite | `LOC_02`, `CGI_03`, `CGI_01` | ☐ Pending |
@@ -200,16 +200,16 @@
 
 ---
 
-### SH14 (`28L`) — MS Two-Shot Side Profile: Real-Time Handheld Rescue Tackle (`Live-Action`, Handheld Jolt, 3s — Start + End)
+### SH14 (`28L`) — MS Two-Shot Side Profile: Real-Time Handheld Rescue Shove (`Composite / Live-Action`, Handheld Jolt, 3s — Start + End)
 - **Target Start:** `assets/keyframes/SH14_start.png`
-- **Refs Start:** `LOC_02`, `CHAR_01`, `CHAR_02`
+- **Refs Start:** `SH11_end`, `CHAR_01`, `CHAR_02`
 - **Prompt (`SH14_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm handheld medium two-shot matching the exact `LOC_02` side-profile axis (dusty concrete walkway center, tall pipe stack blurred right, gantry girders and amber sodium-vapor haze overhead). Snapping from slow-motion back into frantic real-time handheld chaos: Hero Rigger (`CHAR_02` — full PPE: yellow hard hat, clear goggles, dusty orange reflective vest, dark navy shirt, grey leather gloves, black boots) bursts explosively in from **screen-right** in full athletic lunge, gloved arms outstretched grabbing frozen Raju (`CHAR_01` — zero PPE: bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, brown chappals) around the torso/shoulders at center-left as Raju looks up-left in shock. Slight raw handheld motion blur, authentic physical stunt urgency, 35mm film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm raw handheld medium-wide two-shot continuing directly from `SH11_end` on the exact `LOC_02` side-profile axis (weathered yellow gantry girders overhead, left stacks, wide soot-streaked concrete walkway, towering steel pipe pyramid stack on screen-right, amber sodium-vapor glow and cool skylights). **VISIBLE ONCOMING BLOOM:** Hanging solely by its single intact taut RIGHT wire-rope sling from the high crane hook block, the massive 6-meter dark oxidized rectangular steel bloom — with its loose snapped left choker sling wrapped tightly around the left end showing **strictly ONE frayed snapped free end** trailing reddish-brown rust dust (zero sparks) — swings steeply and dangerously close toward Raju from upper-left/center. Below on the central concrete walkway, Raju (`CHAR_01`, strictly ZERO PPE: bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, worn brown Indian leather chappals) is seen **FACING AWAY FROM CAMERA with his back toward camera** (exact continuity with `SH11_end` and `SH09`), head tilted up staring directly at the oncoming bloom. Bursting explosively in from **SCREEN-RIGHT** in frantic real-time handheld motion, the single full-PPE Hero Rigger (`CHAR_02` — yellow hard hat with fastened chin strap, clear safety goggles, dusty orange reflective vest over dark navy shirt, grey leather gloves, black boots) sprints in from the side and **PUSHES Raju forcefully from the right side, making urgent contact against Raju's right shoulder** with his gloved hands/body to shove Raju violently clear toward screen-left out of the bloom's path, kicking up concrete dust under their feet. Strictly only these two men, slight raw handheld urgency, photorealistic 35mm film grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH14_end.png`
 - **Refs End:** `SH14_start`, `CHAR_01`, `CHAR_02`
 - **Prompt (`SH14_end`):**
-  > Immediate raw handheld real-time continuation of `SH14_start` on the same `LOC_02` side-profile axis: with urgent kinetic force, Hero Rigger (`CHAR_02`, full PPE) has yanked and tackled Raju (`CHAR_01`, zero PPE, bare head, dusty slate-blue shirt, charcoal trousers, brown Indian chappals) violently clear toward **screen-left and downward** toward the dusty concrete floor, both men off-balance mid-fall in a swirl of kicked-up floor dust while the center-right zone where Raju stood a split second earlier is now completely cleared. Slight chaotic handheld camera jolt, amber sodium-vapor light cutting through dust, photorealistic 35mm film grain, no text, no watermark.
+  > Immediate raw handheld real-time continuation of `SH14_start` on the same `LOC_02` side-profile axis: propelled violently leftward by the Hero Rigger's (`CHAR_02`, full PPE) forceful side-shoulder shove, Raju (`CHAR_01`, zero PPE, bare head, dusty slate-blue shirt, dark charcoal trousers, brown Indian chappals) is launched tumbling off-balance toward **screen-left and downward** toward the dusty concrete floor in a burst of kicked-up floor dust, while the massive swinging rectangular steel bloom (hanging solely by its single right wire-rope sling) whips violently past the exact center space where Raju stood a split second earlier heading right toward the pipe stack. Slight chaotic handheld camera jolt, amber sodium-vapor light cutting through dust, photorealistic 35mm film grain, no text, no watermark.
 
 ---
 
