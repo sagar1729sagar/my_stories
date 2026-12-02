@@ -51,9 +51,9 @@
 | 11 | `SH10_end.png` | `SH10` (`28H`) | Pure CGI | `SH10_start` | ☑ Approved |
 | 12 | `SH11_start.png` | `SH11` (`28I`) | Composite | `LOC_02`, `CHAR_01`, `CGI_01` | ☑ Approved |
 | 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☑ Approved |
-| 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` *(edit)* | ☐ Pending Revision (Snapped sling must have ONLY ONE free frayed end; other end closed/choked around bloom — quota resets ~12:12 PST / ~01:42 IST) |
-| 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` | ☐ Pending Revision (Locked continuation of revised `SH12_start` — strictly ONE free frayed end on snapped nose sling) |
-| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending (quota resets ~12:12 PST / ~01:42 IST) |
+| 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` *(edit)* | ☑ Approved |
+| 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_end`, `SH12_start` | ☑ Approved |
+| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending (quota resets **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) |
 | 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending |
 | 18 | `SH14_end.png` | `SH14` (`28L`) | Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending |
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☐ Pending |
