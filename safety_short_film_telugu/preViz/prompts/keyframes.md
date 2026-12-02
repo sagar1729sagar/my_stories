@@ -53,8 +53,8 @@
 | 13 | `SH11_end.png` | `SH11` (`28I`) | Composite | `SH11_start`, `CHAR_01`, `CGI_01` | ☑ Approved |
 | 14 | `SH12_start.png` | `SH12` (`28J`) | Pure CGI | `SH12_start` *(edit)* | ☑ Approved |
 | 15 | `SH12_end.png` | `SH12` (`28J`) | Pure CGI | `SH12_end`, `SH12_start` | ☑ Approved |
-| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ☐ Pending (quota resets **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) |
-| 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending |
+| 16 | `SH13_start.png` | `SH13` (`28K`) | Live-Action | `CHAR_02`, `LOC_02` | ⏳ Generated (Awaiting Review) |
+| 17 | `SH14_start.png` | `SH14` (`28L`) | Live-Action | `LOC_02`, `CHAR_01`, `CHAR_02` | ☐ Pending (quota resets **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) |
 | 18 | `SH14_end.png` | `SH14` (`28L`) | Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☐ Pending |
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☐ Pending |
 | 20 | `SH16_start.png` | `SH16` (`28N`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |

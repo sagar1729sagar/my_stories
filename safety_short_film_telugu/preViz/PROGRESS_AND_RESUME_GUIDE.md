@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-12-01  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`15 / 36` Approved — `SH01_start.png` through `SH12_end.png` Locked; `21` frames remaining starting with `SH13_start.png`, paused on weekly `gemini-3.1-flash-image` quota resetting Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review**.  
-**Immediate Next Action on Resume:** Review & approve `preViz/prompts/motion.md` (shots `SH01`–`SH12` can already be sent to Veo/Kling/Runway now!), and once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), generate **`SH13_start.png`** onward through `SH26_end.png`.
+**Last Updated:** 2026-12-02  
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`15 / 36` Approved — `SH01_start.png` through `SH12_end.png` Locked; `SH13_start.png` Generated & Awaiting Review; `20` frames remaining starting with `SH14_start.png`, paused on weekly `gemini-3.1-flash-image` quota resetting Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review**.  
+**Immediate Next Action on Resume:** Review & approve `SH13_start.png` and `preViz/prompts/motion.md` (shots `SH01`–`SH13` can be sent to Veo/Kling/Runway once `SH13_start.png` and `motion.md` are approved!), and once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), generate **Batch 5 (`SH14_start.png`–`SH16_start.png`)** onward through `SH26_end.png`.
 
 ---
 
@@ -68,8 +68,8 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | **Batch 1 Keyframes (`SH01_start`–`SH05_start`)** — `5 / 36` frames (`1376×768` PNGs; single Hero Rigger on right, `SH03` matched to `SH02` with bloom on hook, `SH05` high-clearance bloom) | `preViz/assets/keyframes/SH01_start.png` … `SH05_start.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 2 Keyframes (`SH06_start`–`SH09_start`)** — `4 / 36` frames (`1376×768` PNGs; `SH06` bare head, `SH07` unprotected eyes, `SH08` chappals, `SH09` revised overhead bloom + gantry crane bridge) | `preViz/assets/keyframes/SH06_start.png` … `SH09_start.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 3 Keyframes (`SH10_start`–`SH11_end`)** — `4 / 36` frames (`1376×768` PNGs; ~10cm intact below ferrule before peel/snap, rust-dust-only snap with zero sparks, high bloom clearance + 30° yaw, wrapped broken left sling, Raju facing away in chappals, single Hero Rigger on inner walkway edge, held end ~2–3m above eye level) | `preViz/assets/keyframes/SH10_start.png` … `SH11_end.png` | ☑ **Approved & Locked** |
-| **Stage 3** | **Batch 4 Keyframes (`SH12_start`, `SH12_end`, `SH13_start`)** — `SH12_start.png` & `SH12_end.png` (`1376×768` PNGs, single snapped free end) **Approved & Locked (`15 / 36`)**; `SH13_start.png` pending weekly quota reset (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**) | `preViz/assets/keyframes/SH12_start.png` … `SH13_start.png` | ⏳ **2 / 3 Locked (`SH13` Quota Pause)** |
-| **Stage 3** | **Remaining Keyframes (`SH13_start`–`SH26_end`)** — `21` frames remaining, starting with **`SH13_start.png`** + **Batch 5 (`SH14_start`–`SH16_start`)** | `preViz/assets/keyframes/SH13_start.png` … `SH26_end.png` | ☐ **Pending Quota Reset** |
+| **Stage 3** | **Batch 4 Keyframes (`SH12_start`, `SH12_end`, `SH13_start`)** — `SH12_start.png` & `SH12_end.png` (`1376×768` PNGs, single snapped free end) **Approved & Locked (`15 / 36`)**; `SH13_start.png` (`1376×768` PNG) **Generated & Awaiting Review** | `preViz/assets/keyframes/SH12_start.png` … `SH13_start.png` | ⏳ **2 / 3 Locked (`SH13` Awaiting Review)** |
+| **Stage 3** | **Remaining Keyframes (`SH14_start`–`SH26_end`)** — `20` frames remaining, starting with **Batch 5 (`SH14_start`–`SH16_start`)** | `preViz/assets/keyframes/SH14_start.png` … `SH26_end.png` | ☐ **Pending Quota Reset (Sat Dec 5, ~11:01 PM IST)** |
 | **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH12` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
 
 ---
@@ -99,7 +99,8 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 3. ☑ **Batch 2 (`SH06_start.png`–`SH09_start.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
 4. ☑ **Batch 3 (`SH10_start.png`–`SH11_end.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
 5. ☑ **`SH12_start.png` & `SH12_end.png`:** Approved & locked (`15 / 36` complete — strictly ONE snapped frayed free end on nose sling).
-6. ☐ **Generate Remaining 21 Keyframes (`SH13_start.png`–`SH26_end.png`):** Once weekly image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), resume with **`SH13_start.png`** + **Batch 5 (`SH14_start.png`, `SH14_end.png`, `SH15_start.png`, `SH16_start.png`)** in paced batches into `assets/keyframes/` (always posting a display-order image-to-shot mapping table).
+6. ⏳ **`SH13_start.png`:** Generated & saved (`1376×768` PNG) — awaiting user review & approval.
+7. ☐ **Generate Remaining 20 Keyframes (`SH14_start.png`–`SH26_end.png`):** Once weekly image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), resume with **Batch 5 (`SH14_start.png`, `SH14_end.png`, `SH15_start.png`, `SH16_start.png`)** in paced batches into `assets/keyframes/` (always posting a display-order image-to-shot mapping table).
 
 ---
 
@@ -130,4 +131,4 @@ agy -r d407e2a5-30c1-4c81-a92d-2896d23806c3
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/prompts/keyframes.md`, and `preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH12_end.png` (`15 / 36` keyframes) are approved & locked, and Stage 4 `prompts/motion.md` is drafted. Once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), resume Stage 3 keyframe generation starting with `SH13_start.png` + Batch 5 (`SH14_start.png`–`SH16_start.png`) in paced batches, pausing for review with a display-order image-to-shot table after each batch.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/prompts/keyframes.md`, and `preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH12_end.png` (`15 / 36` keyframes) are approved & locked, `SH13_start.png` is generated & awaiting review, and Stage 4 `prompts/motion.md` is drafted. Once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), resume Stage 3 keyframe generation starting with Batch 5 (`SH14_start.png`–`SH16_start.png`) in paced batches, pausing for review with a display-order image-to-shot table after each batch.
