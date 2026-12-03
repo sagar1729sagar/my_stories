@@ -59,15 +59,15 @@
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☑ Approved |
 | 20 | `SH16_start.png` | `SH16` (`28N`) | Composite / Live-Action | `LOC_02`, `CGI_01`, `CHAR_01`, `CHAR_02` | ☑ Approved |
 | 21 | `SH17_start.png` | `SH17` (`28O`) | Pure CGI | `SH10_start`, `SH10_end`, `CGI_02` *(Python VFX)* | ☑ Approved |
-| 22 | `SH17_end.png` | `SH17` (`28O`) | Pure CGI | `SH17_start`, `SH10_end` *(Python VFX)* | ☐ Pending |
-| 23 | `SH18_start.png` | `SH18` (`28P`) | Composite | `LOC_02`, `CGI_03`, `CGI_01` | ☐ Pending |
-| 24 | `SH18_end.png` | `SH18` (`28P`) | Composite | `SH18_start`, `CGI_03`, `CGI_01` | ☐ Pending |
-| 25 | `SH19_start.png` | `SH19` (`28Q`) | Composite | `SH17_end`, `LOC_02`, `CGI_01` | ☐ Pending |
-| 26 | `SH19_end.png` | `SH19` (`28Q`) | Composite | `SH19_start`, `CGI_01` | ☐ Pending |
-| 27 | `SH20_start.png` | `SH20` (`28R`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
-| 28 | `SH21_start.png` | `SH21` (`28S`) | Live-Action | `LOC_02`, `CGI_03` | ☐ Pending |
-| 29 | `SH22_start.png` | `SH22` (`28T`) | Live-Action | `CHAR_01`, `CGI_03` | ☐ Pending |
-| 30 | `SH23_start.png` | `SH23` (`28U`) | Composite | `LOC_02`, `CHAR_01`, `CGI_03` | ☐ Pending |
+| 22 | `SH17_end.png` | `SH17` (`28O`) | Pure CGI | `SH17_start`, `SH10_end` *(Python VFX)* | ☑ Approved |
+| 23 | `SH18_start.png` | `SH18` (`28P`) | Composite | `LOC_02`, `SH16_start`, `CGI_03`, `CGI_01` *(Python VFX)* | ☑ Approved |
+| 24 | `SH18_end.png` | `SH18` (`28P`) | Composite | `SH18_start`, `CGI_03`, `CGI_01` *(Python VFX)* | ☑ Approved |
+| 25 | `SH19_start.png` | `SH19` (`28Q`) | Composite | `SH18_end`, `LOC_02`, `SH16_start`, `SH14_start`, `SH12_start` *(Python VFX)* | ☑ Approved |
+| 26 | `SH19_end.png` | `SH19` (`28Q`) | Composite | `SH19_start`, `LOC_02`, `SH16_start`, `SH14_start`, `SH12_start` *(Python VFX)* | ☑ Approved |
+| 27 | `SH20_start.png` | `SH20` (`28R`) | Live-Action | `CHAR_01`, `LOC_03` *(cleaned to 1376×768)* | ☑ Approved |
+| 28 | `SH21_start.png` | `SH21` (`28S`) | Live-Action | `CGI_03`, `SH12_start`, `SH10_end` *(Python VFX)* | ☑ Approved |
+| 29 | `SH22_start.png` | `SH22` (`28T`) | Live-Action | `SH08_start`, `CGI_03`, `CHAR_01` *(cleaned to 1376×768)* | ☑ Approved |
+| 30 | `SH23_start.png` | `SH23` (`28U`) | Composite | `SH19_end`, `CHAR_01`, `CGI_03` *(uncropped, watermark removed to 1376×768)* | ☑ Approved |
 | 31 | `SH24_start.png` | `SH24` (`28V`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
 | 32 | `SH24_end.png` | `SH24` (`28V`) | Composite | `SH24_start`, `CHAR_01`, `CGI_03` | ☐ Pending |
 | 33 | `SH25_start.png` | `SH25` (`28W`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
@@ -246,27 +246,27 @@
 
 ### SH18 (`28P`) — WS Side-Profile Master Axis: 90° Bloom Drops Newly Broken End Onto Towering Pipe Stack, Displacing Pipes (`Composite`, Static, 3s — Start + End)
 - **Target Start:** `assets/keyframes/SH18_start.png`
-- **Refs Start:** `LOC_02`, `CGI_03`, `CGI_01`, `SH16_start`
+- **Refs Start:** `LOC_02`, `SH16_start`, `CGI_03`, `CGI_01` *(Python VFX)*
 - **Prompt (`SH18_start`):**
-  > Horizontal 16:9 widescreen landscape grounded Indian cinema film still, eye-level 35mm wide side-profile shot locked on the exact `LOC_02` master axis, with the **towering 3m+ unstable steel pipe pyramid stack** (`CGI_03` — massive dark oxidized 25cm hollow steel pipes on weathered timber dunnage, with two loose pipes resting on the concrete floor at its base) looming high on **screen-right**. Having slewed to **~90° perpendicular to the screen** right as its second holding sling snapped (`SH17`), the massive 6-meter dark oxidized rectangular steel bloom (`CGI_01`) is foreshortened almost end-on — its **free front end** huge in near-camera foreground (shallow-DOF softness) and its **newly broken back end** (severed right choker sling whipping loose) plunging straight **DOWNWARD** inches above the top tiers of the towering 3m+ pipe stack on screen-right! Warm amber sodium-vapor light cutting through hazy industrial dust, zero sparks, photorealistic 35mm film grain, no text, no watermark.
+  > Horizontal 16:9 widescreen landscape grounded Indian cinema film still, eye-level 35mm wide side-profile shot locked on the exact `LOC_02` master axis, with the **towering 3m+ unstable steel pipe pyramid stack** (`CGI_03` — massive dark oxidized 25cm hollow steel pipes on weathered timber dunnage, with two loose pipes resting on the concrete floor at its base) looming high on **screen-right**, and **Raju (`CHAR_01`, zero PPE, sprawled on the concrete floor) and the full-PPE Hero Rigger (`CHAR_02`, crouched low beside him)** preserved in exact continuity from `SH16_start` on the central concrete walkway below. Having slewed to **~90° perpendicular to the screen** right as its second holding sling snapped (`SH17`), the massive 6-meter dark oxidized rectangular steel bloom (`CGI_01`) clears the Hero Rigger's yellow hard hat cleanly in foreshortened almost end-on 3D depth — its **free front end** huge in near-camera foreground (shallow-DOF softness) and its **newly broken back end** (severed right choker sling whipping loose) plunging straight **DOWNWARD** inches above the top tiers of the towering 3m+ pipe stack on screen-right! Warm amber sodium-vapor light cutting through hazy industrial dust, zero sparks, photorealistic 35mm film grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH18_end.png`
-- **Refs End:** `SH18_start`, `CGI_03`, `CGI_01`
+- **Refs End:** `SH18_start`, `CGI_03`, `CGI_01` *(Python VFX)*
 - **Prompt (`SH18_end`):**
-  > Exact locked-camera continuation of `SH18_start` on the identical `LOC_02` wide side-profile axis: violent moment of catastrophic steel-on-steel impact! The **newly broken back end** of the ~90°-oriented 6-meter rectangular steel bloom (`CGI_01`) has slammed brutally **DOWN** onto the upper-middle tiers of the towering 3m+ steel pipe pyramid stack (`CGI_03`) on **screen-right**, erupting with splintered timber dunnage blocks flying and a heavy billowing burst of reddish-brown and golden-amber rust dust and dark metallic grit flakes (**strictly NO white-gold friction sparks or fire**). The entire towering pipe stack jolts and buckles violently — multiple heavy 25cm hollow steel pipes on the upper and middle tiers are knocked loose and **displaced**, tipping and beginning to slide and roll off the stack toward the left concrete walkway. Photorealistic 35mm cinema grain, no text, no watermark.
+  > Exact locked-camera continuation of `SH18_start` on the identical `LOC_02` wide side-profile axis (preserving Raju sprawled on the concrete floor and the full-PPE Hero Rigger crouched beside him below): violent moment of catastrophic steel-on-steel impact! The **newly broken back end** of the ~90°-oriented 6-meter rectangular steel bloom (`CGI_01`) has slammed brutally **DOWN** onto the upper-middle tiers of the towering 3m+ steel pipe pyramid stack (`CGI_03`) on **screen-right**, erupting with splintered timber dunnage blocks flying and a heavy billowing burst of reddish-brown and golden-amber rust dust and dark metallic grit flakes (**strictly NO white-gold friction sparks or fire**). The entire towering pipe stack jolts and buckles violently — multiple heavy 25cm hollow steel pipes on the upper and middle tiers are knocked loose and **displaced**, tipping and beginning to slide and roll off the stack toward the left concrete walkway. Photorealistic 35mm cinema grain, no text, no watermark.
 
 ---
 
 ### SH19 (`28Q`) — WS Side-Profile Master Axis: Freed Bloom Crashes Flat + Dust Wall Erupts (`Composite`, Static, 3s — Start + End)
 - **Target Start:** `assets/keyframes/SH19_start.png`
-- **Refs Start:** `SH17_end`, `LOC_02`, `CGI_01`
+- **Refs Start:** `SH18_end`, `LOC_02`, `SH14_start`, `SH14_end`, `CGI_01` *(Python VFX)*
 - **Prompt (`SH19_start`):**
-  > Exact locked-camera continuation of `SH17_end` on the identical `LOC_02` wide side-profile axis: now completely freed from both snapped slings (broken wire-rope tails trailing upward into the air), the massive 6-meter rectangular raw steel bloom (`CGI_01`) plunges flat through mid-air just 1 meter above the open dusty concrete walkway right-of-center, about to slam down horizontally onto the concrete floor, while on **screen-right** the destabilized towering pipe stack continues shifting and shedding heavy loose steel pipes downward. Warm amber sodium-vapor light and swirling industrial haze, photorealistic 35mm cinema grain, no text, no watermark.
+  > Exact locked-camera continuation of `SH18_end` on the identical `LOC_02` wide side-profile axis: now completely freed from both snapped slings (both broken frayed wire-rope tails whipping upward into the air), the massive 6-meter rectangular raw steel bloom (`CGI_01`) plunges flat through mid-air just ~1 meter above the open dusty concrete walkway right-of-center, about to slam down horizontally onto the concrete floor, while on **screen-right** the cratered, destabilized towering pipe stack continues shedding heavy loose 25cm steel pipes down the slope and across the concrete base. **PPE-DRIVEN ESCAPE CONTRAST:** Having spotted the collapsing pipe stack through his clear safety goggles and gripping the concrete in rugged steel-toe safety boots, the **full-PPE Hero Rigger (`CHAR_02`)** is already **sprinting clear toward safe screen-left** (away from the collapsing right pipe stack), kicking up floor dust behind his boots; meanwhile **zero-PPE Raju (`CHAR_01`, bare head, NO goggles, slippery brown Indian leather chappals)** lags behind on the center-left concrete walkway, still scrambling awkwardly off the floor directly in the path of the oncoming dust shockwave. Warm amber sodium-vapor light and swirling industrial haze, zero sparks, photorealistic 35mm cinema grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH19_end.png`
-- **Refs End:** `SH19_start`, `CGI_01`
+- **Refs End:** `SH19_start`, `CGI_01` *(Python VFX)*
 - **Prompt (`SH19_end`):**
-  > Exact locked-camera continuation of `SH19_start` on the identical `LOC_02` wide side-profile axis: deafening **THUD (`ఢామ్`)**! The massive 6-meter steel bloom (`CGI_01`) has slammed flat and heavy onto the cracked concrete floor right-of-center, blasting an enormous, dense, billowing golden-amber-lit wall and shockwave cloud of industrial grey-amber dust violently upward and outward toward **screen-left** across the entire yard, partially swallowing the destabilized towering steel pipe stack on screen-right in thick backlit dust. Visceral practical SFX dust-mortar realism, photorealistic 35mm cinema grain, no text, no watermark.
+  > Exact locked-camera continuation of `SH19_start` on the identical `LOC_02` wide side-profile axis: deafening **THUD (`ఢామ్`)**! Falling at ~90° perpendicular to the screen and **angled cleanly away from fallen Raju**, the massive 6-meter steel bloom (`CGI_01`) has slammed down with its **newly cut back end resting up on top of the disrupted right pipe stack** and its **free front end slammed heavy onto the foreground-right concrete floor** cleanly to the right of Raju's outstretched chappals (zero contact with Raju), blasting an enormous, dense, billowing golden-amber-lit wall and shockwave cloud of industrial grey-amber dust violently upward and outward **Right → Left** across the entire yard—half-swallowing the destabilized right pipe stack and **engulfing fallen zero-PPE Raju (`CHAR_01`) straight in the face** (blinding his unprotected eyes with no goggles so he will stagger blindly right into the collapsing pipes in `SH20`–`SH23`), while the **full-PPE Hero Rigger (`CHAR_02`)** has escaped clear all the way to **far screen-left** behind the safe left steel stacks, completely clear of the collapsing pipes. Visceral practical SFX dust-mortar realism, zero sparks, photorealistic 35mm cinema grain, no text, no watermark.
 
 ---
 
@@ -282,9 +282,9 @@
 
 ### SH21 (`28S`) — MS Blinded Raju POV: Heavy Defocus Staggering Right Toward Collapsing Stack (`Live-Action`, Unsteady Handheld, 3s)
 - **Target:** `assets/keyframes/SH21_start.png`
-- **Refs:** `LOC_02`, `CGI_03`
+- **Refs:** `CGI_03`, `SH12_start`, `SH10_end` *(Python VFX)*
 - **Prompt (`SH21_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, 35mm unsteady eye-level subjective **Raju POV** looking blindly toward **screen-right** through thick choking golden-amber airborne warehouse dust inside `LOC_02`. Extremely heavy optical defocus, watery tear-blurred lens diffusion, and blinding amber sodium-vapor glare reduce the entire yard to hazy distorted shapes — through the blurry dust wall ahead on screen-right, the ominous dark towering silhouette of the unstable 3m+ steel pipe stack (`CGI_03`) looms indistinctly with vague dark cylindrical shapes shifting at its base, impossible for Raju to read clearly. Slight tilted handheld stumble angle, photorealistic 35mm cinema lens blur and film grain, no text, no watermark.
+  > Grounded Indian cinema film still, 16:9 widescreen, 35mm unsteady eye-level subjective **Raju POV** looking blindly toward **screen-right** through thick choking golden-amber airborne warehouse dust inside `LOC_02`. Heavy optical defocus, watery tear-blurred lens diffusion, and blinding amber sodium-vapor glare distort the yard — through the blurry dust wall ahead on screen-right, the ominous dark towering silhouette of the **visibly disoriented, jackknifed 3m+ steel pipe stack (`CGI_03`)** looms indistinctly with the **fallen 3D rectangular steel bloom (`SH19_end` continuity)** resting diagonally with its newly cut upper end atop the disrupted pipe stack and its heavy lower end grounded on the concrete floor just right of two loose rolling floor pipes ahead on bottom-left. Slight tilted handheld stumble angle, photorealistic 35mm cinema lens blur and film grain, zero sparks, no text, no watermark.
 
 ---
 

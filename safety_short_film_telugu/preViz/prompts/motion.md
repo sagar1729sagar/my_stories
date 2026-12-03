@@ -47,13 +47,13 @@
 | **SH14** | `28L` | **`Start + End`** | `SH14_start.png` → `SH14_end.png` | 3s | **Handheld Jolt · Real-Time Snap-Back** | ☑ **Ready Now** | `SH14.mp4` |
 | **SH15** | `28M` | `Start-Only` | `SH15_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH15.mp4` |
 | **SH16** | `28N` | `Start-Only` | `SH16_start.png` | 2s | Static Ground Plate · Real-time | ☑ **Ready Now** | `SH16.mp4` |
-| **SH17** | `28O` | **`Start + End`** | `SH17_start.png` → `SH17_end.png` | 2s | Static Macro Tripod · Real-time **2nd SNAP (60° Hook)** | ⏳ Start Done (Need End) | `SH17.mp4` |
-| **SH18** | `28P` | **`Start + End`** | `SH18_start.png` → `SH18_end.png` | 3s | Static Tripod · Real-time **90° Bloom Drop Impact** | ☐ Pending KF | `SH18.mp4` |
-| **SH19** | `28Q` | **`Start + End`** | `SH19_start.png` → `SH19_end.png` | 3s | Static Tripod · Real-time **THUD** | ☐ Pending KF | `SH19.mp4` |
-| **SH20** | `28R` | `Start-Only` | `SH20_start.png` | 2s | Static Tripod · Real-time | ☐ Pending KF | `SH20.mp4` |
-| **SH21** | `28S` | `Start-Only` | `SH21_start.png` | 3s | Unsteady Stumbling Handheld POV · Real-time | ☐ Pending KF | `SH21.mp4` |
-| **SH22** | `28T` | `Start-Only` | `SH22_start.png` | 2s | Static Ground Plate · Real-time | ☐ Pending KF | `SH22.mp4` |
-| **SH23** | `28U` | `Start-Only` | `SH23_start.png` | 2s | Static Tripod · Real-time | ☐ Pending KF | `SH23.mp4` |
+| **SH17** | `28O` | **`Start + End`** | `SH17_start.png` → `SH17_end.png` | 2s | Static Macro Tripod · Real-time **2nd SNAP (60° Hook)** | ☑ **Ready Now** | `SH17.mp4` |
+| **SH18** | `28P` | **`Start + End`** | `SH18_start.png` → `SH18_end.png` | 3s | Static Tripod · Real-time **90° Bloom Drop Impact** | ☑ **Ready Now** | `SH18.mp4` |
+| **SH19** | `28Q` | **`Start + End`** | `SH19_start.png` → `SH19_end.png` | 3s | Static Tripod · Real-time **THUD** | ☑ **Ready Now** | `SH19.mp4` |
+| **SH20** | `28R` | `Start-Only` | `SH20_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH20.mp4` |
+| **SH21** | `28S` | `Start-Only` | `SH21_start.png` | 3s | Unsteady Stumbling Handheld POV · Real-time | ☑ **Ready Now** | `SH21.mp4` |
+| **SH22** | `28T` | `Start-Only` | `SH22_start.png` | 2s | Static Ground Plate · Real-time | ☑ **Ready Now** | `SH22.mp4` |
+| **SH23** | `28U` | `Start-Only` | `SH23_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH23.mp4` |
 | **SH24** | `28V` | **`Start + End`** | `SH24_start.png` → `SH24_end.png` | 3s | Static Top-Down Rig · Real-time | ☐ Pending KF | `SH24.mp4` |
 | **SH25** | `28W` | **`Start + End`** | `SH25_start.png` → `SH25_end.png` | 3s | Static Ground Plate · Real-time | ☐ Pending KF | `SH25.mp4` |
 | **SH26** | `28X` | **`Start + End`** | `SH26_start.png` → `SH26_end.png` | 4s | Locked-Off Top-Down Rig · **Total Stillness** | ☐ Pending KF | `SH26.mp4` |
@@ -163,7 +163,7 @@
 ### SH19 (`28Q`) — Freed Bloom Crashes Flat + Blinding Dust Wall (`Start + End` · 3s)
 - **Inputs:** `assets/keyframes/SH19_start.png` → `assets/keyframes/SH19_end.png`
 - **Motion Prompt:**
-  > Locked-off 35mm wide profile tripod shot in heavy real time (with a slight grounded floor-vibration camera shudder at impact). Completely freed from both snapped slings, the massive 6-meter steel bloom drops heavily straight down and slams flat onto the concrete floor right-of-center with seismic weight, instantly erupting a massive, dense billowing wall and shockwave cloud of golden-amber-lit grey industrial dust surging explosively upward and leftward across the entire yard while loose pipes continue shifting on the towering right stack. Practical SFX dust-mortar realism, 35mm film grain.
+  > Locked-off 35mm wide profile tripod shot in heavy real time (with a slight grounded floor-vibration camera shudder at impact). Completely freed from both snapped slings, the massive 6-meter steel bloom drops heavily straight down and slams flat onto the concrete floor right-of-center with seismic weight, instantly erupting a massive, dense billowing wall and shockwave cloud of golden-amber-lit grey industrial dust surging explosively upward and leftward across the entire yard while loose pipes continue tumbling off the towering right stack. On screen-left, the full-PPE Hero Rigger (protected by safety goggles and steel-toe boots) sprints all the way clear to safe far screen-left away from the collapsing pipes; left behind in center-left in slippery chappals and with no goggles, zero-PPE Raju scrambles up just as the blinding dust wall slams straight into his unprotected face. Practical SFX dust-mortar realism, zero sparks, 35mm film grain.
 
 ### SH20 (`28R`) — Dust Cloud Blinds Raju's Unprotected Eyes (`Start-Only` · 2s)
 - **Input:** `assets/keyframes/SH20_start.png`
@@ -208,7 +208,7 @@
 
 ## Stage 4 → Stage 5 Handoff Checklist
 - [ ] User reviews & approves `prompts/motion.md`
-- [ ] Generate I2V clips for **Ready Now** shots (`SH01.mp4` – `SH16.mp4`) and place in `preViz/assets/clips/`
-- [ ] Finish remaining Stage 3 keyframes (`SH17_end.png` – `SH26_end.png`, 15 frames) via Python VFX pipeline / built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**
-- [ ] Generate remaining I2V clips (`SH17.mp4` – `SH26.mp4`) into `preViz/assets/clips/`
+- [ ] Generate I2V clips for **Ready Now** shots (`SH01.mp4` – `SH23.mp4`) and place in `preViz/assets/clips/`
+- [ ] Finish remaining Stage 3 keyframes (`SH24_start.png` – `SH26_end.png`, 6 frames) via Flash-app Prompt Cards / Python VFX pipeline / built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**
+- [ ] Generate remaining I2V clips (`SH24.mp4` – `SH26.mp4`) into `preViz/assets/clips/`
 - [ ] Proceed to **Stage 5** — scratch SFX audio + FFmpeg assembly (`output/animatic_v1.mp4` & `output/animatic_v1_crew_burnin.mp4`)

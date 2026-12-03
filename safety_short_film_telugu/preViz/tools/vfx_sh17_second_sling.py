@@ -359,5 +359,364 @@ def render_sh17_start(out_path):
     print(f"Rendered SH17_start -> {out_path}")
 
 
+def _extract_right_cable_segment(sh10s, s_min, s_max, fade_start=0.0, fade_end=0.0):
+    """Cleanly extract a segment of SH10_start's right braided sling along its axis from (722, 245)."""
+    W, H = sh10s.size
+    dx_c, dy_c = 598.0, 523.0
+    L_c = math.hypot(dx_c, dy_c)
+    ux_c, uy_c = dx_c / L_c, dy_c / L_c
+
+    mask = Image.new("L", (W, H), 0)
+    px_s, px_m = sh10s.load(), mask.load()
+    for y in range(230, H):
+        for x in range(700, W):
+            rx, ry = x - 722.0, y - 245.0
+            s = rx * ux_c + ry * uy_c
+            if s < s_min - fade_start or s > s_max + fade_end:
+                continue
+            d_signed = rx * (-uy_c) + ry * ux_c
+            d_c = abs(d_signed)
+            r, g, b, _ = px_s[x, y]
+            lum = 0.299 * r + 0.587 * g + 0.114 * b
+
+            a_s = 1.0
+            if fade_start > 0 and s < s_min:
+                a_s = max(0.0, (s - (s_min - fade_start)) / fade_start)
+            if fade_end > 0 and s > s_max:
+                a_s = min(a_s, max(0.0, ((s_max + fade_end) - s) / fade_end))
+
+            a_px = 0.0
+            if s < 112:
+                max_pos, max_neg = 16.5, 22.0
+                if -max_neg < d_signed < max_pos:
+                    margin_d = min(max_pos - d_signed, d_signed + max_neg)
+                    edge = min(1.0, margin_d / 3.0)
+                    if lum < 68 and (r - b) > -4:
+                        a_px = edge
+                    elif lum < 88 and (r - b) > 8:
+                        a_px = edge * (88 - lum) / 20.0
+            elif s < 180:
+                max_pos, max_neg = 14.5, 18.0
+                if -max_neg < d_signed < max_pos:
+                    margin_d = min(max_pos - d_signed, d_signed + max_neg)
+                    edge = min(1.0, margin_d / 2.8)
+                    if lum < 118:
+                        a_px = edge
+                    elif lum < 145 and (r - b) > 6:
+                        a_px = edge * (145 - lum) / 27.0
+            else:
+                max_w = 13.5
+                if d_c < max_w:
+                    edge = min(1.0, (max_w - d_c) / 3.2)
+                    if lum < 115:
+                        a_px = edge
+                    elif lum < 146:
+                        a_px = edge * (146 - lum) / 31.0
+            a_val = int(255 * a_px * a_s)
+            if a_val > 0:
+                px_m[x, y] = a_val
+
+    cut = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cut.paste(sh10s, (0, 0), mask.filter(ImageFilter.GaussianBlur(radius=0.5)))
+    return cut
+
+
+def _extract_dark_steel_strands(src_rgba, crop_box, poly_global, bg_blur_radius=16, min_dark_diff=13, max_lum=110, alpha_boost=1.45):
+    """Extract razor-sharp dark oiled braided steel strands while rejecting 100% of bright sparks and flat girders."""
+    x0, y0, x1, y1 = crop_box
+    crop = src_rgba.crop(crop_box)
+    cw, ch = crop.size
+    blur = crop.filter(ImageFilter.GaussianBlur(radius=bg_blur_radius))
+
+    pmask = Image.new("L", (cw, ch), 0)
+    poly_local = [(px - x0, py - y0) for (px, py) in poly_global]
+    ImageDraw.Draw(pmask).polygon(poly_local, fill=255)
+    pmask = pmask.filter(ImageFilter.GaussianBlur(radius=2.5))
+
+    out = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    p_src, p_blr, p_pm, p_out = crop.load(), blur.load(), pmask.load(), out.load()
+
+    for y in range(ch):
+        for x in range(cw):
+            pm = p_pm[x, y] / 255.0
+            if pm < 0.02:
+                continue
+            r, g, b, _ = p_src[x, y]
+            rb, gb, bb, _ = p_blr[x, y]
+            lum = 0.299 * r + 0.587 * g + 0.114 * b
+            lum_b = 0.299 * rb + 0.587 * gb + 0.114 * bb
+            diff = lum_b - lum
+            warmth = r - b
+
+            if lum > max_lum:
+                continue
+
+            a_core = 0.0
+            if lum < 46 and warmth < 32:
+                a_core = 1.0
+            elif lum < 68 and warmth < 34 and diff > 8:
+                a_core = (68 - lum) / 22.0
+
+            a_strand = 0.0
+            if diff > min_dark_diff and warmth < 58:
+                a_strand = min(1.0, (diff - min_dark_diff) / 20.0) * min(1.0, (max_lum - lum) / 26.0)
+
+            a = min(1.0, max(a_core, a_strand) * alpha_boost) * pm
+            if a > 0.08:
+                nr = int(min(130, r * 0.84))
+                ng = int(min(120, g * 0.82))
+                nb = int(min(115, b * 0.84))
+                p_out[x, y] = (nr, ng, nb, int(255 * min(1.0, a)))
+
+    r_c, g_c, b_c, a_c = out.split()
+    return Image.merge("RGBA", (r_c, g_c, b_c, a_c.filter(ImageFilter.GaussianBlur(radius=0.4))))
+
+
+def _make_fractal_rust_cloud(width, height, cx, cy, rad_x, rad_y, seed, density=1.0, lamp_xy=(1038, 430), blur_r=3.2):
+    """Build a volumetric multi-octave Pillow fractal billowing reddish-brown/amber rust dust cloud (strictly zero sparks)."""
+    rng = random.Random(seed)
+    octaves = [
+        (10, 0.44),
+        (22, 0.30),
+        (46, 0.18),
+        (92, 0.08),
+    ]
+    bx0 = max(0, int(cx - rad_x * 1.45))
+    by0 = max(0, int(cy - rad_y * 1.55))
+    bx1 = min(width, int(cx + rad_x * 1.45))
+    by1 = min(height, int(cy + rad_y * 1.45))
+    bw, bh = bx1 - bx0, by1 - by0
+
+    noise_imgs = []
+    for grid_n, wt in octaves:
+        gw = max(4, int(bw / (260.0 / grid_n)))
+        gh = max(4, int(bh / (260.0 / grid_n)))
+        g_img = Image.new("L", (gw, gh))
+        g_img.putdata([rng.randint(0, 255) for _ in range(gw * gh)])
+        up = g_img.resize((bw, bh), Image.Resampling.BICUBIC)
+        noise_imgs.append((up.load(), wt))
+
+    lw_g, lh_g = 6, 6
+    lobe_img = Image.new("L", (lw_g, lh_g))
+    lobe_img.putdata([rng.randint(85, 255) for _ in range(lw_g * lh_g)])
+    lobe_px = lobe_img.resize((bw, bh), Image.Resampling.BICUBIC).load()
+
+    cloud = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    p_out = cloud.load()
+    lx, ly = lamp_xy
+
+    for y in range(bh):
+        gy = by0 + y
+        dy_n = (gy - cy) / float(rad_y)
+        for x in range(bw):
+            gx = bx0 + x
+            dx_n = (gx - cx) / float(rad_x)
+
+            lobe = 0.72 + 0.46 * (lobe_px[x, y] / 255.0)
+            dist = math.hypot(dx_n, dy_n) / lobe
+            if dist >= 1.0:
+                continue
+
+            env = (1.0 - dist * dist) ** 1.30
+            n_val = 0.0
+            for px_n, wt in noise_imgs:
+                n_val += (px_n[x, y] / 255.0) * wt
+
+            turb = max(0.0, min(1.0, (n_val - 0.18) / 0.62))
+            core_boost = max(0.0, 1.0 - math.hypot(dx_n * 1.45, dy_n * 1.45)) * 0.36
+            alpha_f = min(1.0, (turb * 0.88 + core_boost) * env * density)
+            if alpha_f < 0.015:
+                continue
+
+            d_lamp = math.hypot((gx - lx) / 225.0, (gy - ly) / 225.0)
+            backlight = max(0.0, min(1.0, 1.0 - d_lamp * 0.70)) ** 1.20
+
+            t_col = min(1.0, 0.28 * turb + 0.72 * backlight)
+            if t_col < 0.5:
+                k = t_col * 2.0
+                rr = int(134 + (180 - 134) * k)
+                gg = int(56 + (94 - 56) * k)
+                bb = int(24 + (40 - 24) * k)
+            else:
+                k = (t_col - 0.5) * 2.0
+                rr = int(180 + (220 - 180) * k)
+                gg = int(94 + (136 - 94) * k)
+                bb = int(40 + (60 - 40) * k)
+
+            grain = rng.randint(-6, 6)
+            rr = max(0, min(224, rr + grain))
+            gg = max(0, min(145, gg + int(grain * 0.6)))
+            bb = max(0, min(72, bb + int(grain * 0.4)))
+            p_out[gx, gy] = (rr, gg, bb, int(236 * alpha_f))
+
+    return cloud.filter(ImageFilter.GaussianBlur(radius=blur_r))
+
+
+def render_sh17_end(out_path):
+    """
+    Exact locked-camera continuation of SH17_start.png:
+    - Identical 60-degree canted/swiveled crane hook assembly, spotless warehouse background,
+      and dead-vertical severed left stub.
+    - Second remaining RIGHT braided steel sling snaps completely apart ~10 cm below its
+      crimped ferrule with jagged splayed steel wire strands on both broken ends, a clear open
+      rupture gap, dense billowing reddish-brown/golden-amber rust dust, and showering dark
+      metallic grit flakes (strictly zero white-gold sparks).
+    """
+    sh10s = Image.open(os.path.join(ASSETS_DIR, "keyframes", "SH10_start.png")).convert("RGBA")
+    sh10e = Image.open(os.path.join(ASSETS_DIR, "keyframes", "SH10_end.png")).convert("RGBA")
+    cgi02 = Image.open(os.path.join(ASSETS_DIR, "cgi", "CGI_02_snapped_wire_sling.png")).convert("RGBA")
+    W, H = sh10s.size
+
+    bg_rgba = build_hookfree_background(sh10s, cgi02)
+    # Clean two faint right-cable slivers horizontally where the open snap gap now exposes the background
+    bg_rgb = bg_rgba.convert("RGB")
+    paste_soft(bg_rgb, bg_rgb.crop((820, 415, 910, 488)), (922, 415), margin=16)
+    paste_soft(bg_rgb, bg_rgb.crop((1020, 628, 1118, 708)), (1130, 628), margin=16)
+    paste_soft(bg_rgb, bg_rgb.crop((1115, 700, 1215, 768)), (1222, 700), margin=14)
+    bg_rgba = bg_rgb.convert("RGBA")
+
+    assembly_canted, saddle = build_60deg_hook_assembly(sh10s)
+    stub_final = build_vertical_left_stub(sh10e, saddle)
+
+    shift_rx = int(round((saddle[0] + 4) - 722))
+    shift_ry = int(round((saddle[1] - 2) - 245))
+
+    dx_c, dy_c = 598.0, 523.0
+    L_c = math.hypot(dx_c, dy_c)
+    ux_c, uy_c = dx_c / L_c, dy_c / L_c
+
+    # Upper snapped half: eye loop + crimped ferrule + ~10 cm intact braided cable + splayed frayed strands
+    upper_cable = _extract_right_cable_segment(sh10s, s_min=0, s_max=268, fade_start=0, fade_end=14)
+    u_box_cgi = (826, 336, 998, 498)
+    u_poly_cgi = [
+        (830, 355), (855, 355), (905, 344), (945, 348), (994, 392),
+        (980, 422), (962, 444), (935, 488), (900, 492), (868, 450), (836, 402),
+    ]
+    u_fray = _extract_dark_steel_strands(cgi02, u_box_cgi, u_poly_cgi)
+    u_fray = u_fray.resize((int(u_fray.width * 0.76), int(u_fray.height * 0.76)), Image.Resampling.LANCZOS)
+    u_pad = Image.new("RGBA", (220, 220), (0, 0, 0, 0))
+    u_pad.paste(u_fray, (40, 40), u_fray)
+    u_pad_rot = u_pad.rotate(-8.0, resample=Image.Resampling.BICUBIC, center=(52, 66))
+
+    nx_u = 722 + 262 * ux_c
+    ny_u = 245 + 262 * uy_c
+    u_canvas = Image.new("RGBA", (W + 240, H + 240), (0, 0, 0, 0))
+    u_canvas.paste(u_pad_rot, (int(nx_u - 52), int(ny_u - 66)), u_pad_rot)
+
+    big_upper = Image.new("RGBA", (W + 240, H + 240), (0, 0, 0, 0))
+    big_upper.paste(upper_cable, (0, 0))
+    big_upper = Image.alpha_composite(big_upper, u_canvas)
+    upper_rot = big_upper.rotate(-16.0, resample=Image.Resampling.BICUBIC, center=(722, 245))
+    upper_final = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    upper_final.paste(upper_rot, (shift_rx, shift_ry))
+
+    # Lower snapped half: clear ~85px open rupture gap + splayed frayed strands recoiling downward-right
+    lower_cable_raw = _extract_right_cable_segment(sh10s, s_min=525, s_max=900, fade_start=18, fade_end=0)
+    big_lower = Image.new("RGBA", (W + 240, H + 240), (0, 0, 0, 0))
+    big_lower.paste(lower_cable_raw, (0, 0))
+    seg = lower_cable_raw.crop((1140, 610, 1320, 760))
+    big_lower.paste(seg, (1210, 671), seg)
+
+    l_box_cgi = (912, 412, 1082, 566)
+    l_poly_cgi = [
+        (975, 416), (1002, 422), (1026, 476), (1076, 534), (1060, 560),
+        (1015, 538), (940, 534), (916, 514), (935, 468), (956, 434),
+    ]
+    l_fray = _extract_dark_steel_strands(cgi02, l_box_cgi, l_poly_cgi)
+    l_fray = l_fray.resize((int(l_fray.width * 0.76), int(l_fray.height * 0.76)), Image.Resampling.LANCZOS)
+    nx_l = 722 + 528 * ux_c
+    ny_l = 245 + 528 * uy_c
+    l_canvas = Image.new("RGBA", (W + 240, H + 240), (0, 0, 0, 0))
+    l_canvas.paste(l_fray, (int(nx_l - 109), int(ny_l - 94)), l_fray)
+
+    big_lower_full = Image.alpha_composite(big_lower, l_canvas)
+    lower_rot = big_lower_full.rotate(-17.4, resample=Image.Resampling.BICUBIC, center=(722, 245))
+    lower_final = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    lower_final.paste(lower_rot, (shift_rx + 8, shift_ry + 12))
+
+    # Open snap gap center in final SH17 screen coordinates
+    gx0, gy0 = rot_pt(722 + 412 * ux_c, 245 + 412 * uy_c, 722, 245, -16.0)
+    gap_cx, gap_cy = gx0 + shift_rx, gy0 + shift_ry
+
+    # Dense billowing reddish-brown & golden-amber rust dust (zero sparks)
+    dust_back = _make_fractal_rust_cloud(
+        W, H, cx=gap_cx - 8, cy=gap_cy - 30, rad_x=245, rad_y=225, seed=1751, density=1.12, lamp_xy=(1038, 430), blur_r=4.2
+    )
+    dust_core = _make_fractal_rust_cloud(
+        W, H, cx=gap_cx + 12, cy=gap_cy + 12, rad_x=155, rad_y=150, seed=1752, density=0.88, lamp_xy=(1038, 430), blur_r=2.8
+    )
+    dust_back = Image.alpha_composite(dust_back, dust_core)
+
+    dust_front = _make_fractal_rust_cloud(
+        W, H, cx=gap_cx + 4, cy=gap_cy + 4, rad_x=125, rad_y=115, seed=1753, density=0.38, lamp_xy=(1038, 430), blur_r=3.8
+    )
+
+    # Crisp irregular dark oxidized rust flakes & gritty shards showering downward (zero sparks)
+    flake_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fd = ImageDraw.Draw(flake_layer)
+    random.seed(1755)
+    for i in range(295):
+        if i < 160:
+            ang = random.uniform(0, 2 * math.pi)
+            rad = abs(random.gauss(0, 66))
+            fx = gap_cx + math.cos(ang) * rad * 1.16
+            fy = gap_cy + math.sin(ang) * rad * 1.05
+        else:
+            fx = random.gauss(gap_cx - 2, 40)
+            fy = random.uniform(gap_cy - 32, H - 3)
+        near_lamp = math.hypot(fx - 1038, fy - 430) < 55
+        r_pick = random.random()
+        if near_lamp or r_pick < 0.74:
+            size = random.uniform(0.7, 1.9)
+        elif r_pick < 0.94:
+            size = random.uniform(1.9, 3.0)
+        else:
+            size = random.uniform(3.0, 4.1)
+        n_v = random.randint(4, 6)
+        pts = []
+        elong = random.uniform(0.6, 1.65)
+        rot_a = random.uniform(0, math.pi)
+        for k in range(n_v):
+            a = 2 * math.pi * k / n_v + random.uniform(-0.35, 0.35)
+            r_v = size * random.uniform(0.55, 1.15)
+            px_v = math.cos(a) * r_v
+            py_v = math.sin(a) * r_v * elong
+            rx_v = px_v * math.cos(rot_a) - py_v * math.sin(rot_a)
+            ry_v = px_v * math.sin(rot_a) + py_v * math.cos(rot_a)
+            pts.append((fx + rx_v, fy + ry_v))
+        shade = random.randint(14, 48)
+        col = (shade + random.randint(4, 15), int(shade * 0.56), int(shade * 0.32), random.randint(165, 245))
+        fd.polygon(pts, fill=col)
+
+    for _ in range(95):
+        ang = random.uniform(0, 2 * math.pi)
+        rad = abs(random.gauss(0, 78))
+        fx = gap_cx + math.cos(ang) * rad * 1.12
+        fy = gap_cy + math.sin(ang) * rad * 1.10
+        rr = random.uniform(0.6, 1.4)
+        fd.ellipse(
+            [fx - rr, fy - rr, fx + rr, fy + rr],
+            fill=(random.randint(142, 174), random.randint(72, 94), random.randint(32, 46), random.randint(75, 145)),
+        )
+
+    flake_layer = flake_layer.filter(ImageFilter.GaussianBlur(radius=0.45))
+
+    out = bg_rgba.copy()
+    out = Image.alpha_composite(out, dust_back)
+    out = Image.alpha_composite(out, assembly_canted)
+    out = Image.alpha_composite(out, stub_final)
+    out = Image.alpha_composite(out, upper_final)
+    out = Image.alpha_composite(out, lower_final)
+    out = Image.alpha_composite(out, dust_front)
+    out = Image.alpha_composite(out, flake_layer)
+    out.convert("RGB").save(out_path, "PNG")
+    print(f"Rendered SH17_end -> {out_path}")
+
+
 if __name__ == "__main__":
-    render_sh17_start(os.path.join(ASSETS_DIR, "keyframes", "SH17_start.png"))
+    import sys
+    mode = sys.argv[1] if len(sys.argv) > 1 else "both"
+    if mode in ("start", "both"):
+        render_sh17_start(os.path.join(ASSETS_DIR, "keyframes", "SH17_start.png"))
+    if mode in ("end", "both"):
+        render_sh17_end(os.path.join(ASSETS_DIR, "keyframes", "SH17_end.png"))
