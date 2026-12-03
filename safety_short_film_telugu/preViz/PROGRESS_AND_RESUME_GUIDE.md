@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-12-02  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`19 / 36` Approved — `SH01_start.png` through `SH15_start.png` Locked; `17` frames remaining starting with `SH16_start.png`, ONE-BY-ONE review mode)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review (`SH01`–`SH15` Ready Now)**.  
-**Immediate Next Action on Resume:** Continue Stage 3 **ONE BY ONE** starting with **`SH16_start.png`** (`28N` — floor-level frontal concrete skid; either via Flash app + `tools/clean_keyframe.py` cleanup/16:9 composite or built-in quota after Sat Dec 5 ~9:31 AM PST / ~11:01 PM IST). *(Also review & approve `preViz/prompts/motion.md` whenever ready.)*
+**Last Updated:** 2026-12-03  
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`21 / 36` Approved — `SH01_start.png` through `SH17_start.png` Locked, Beat 1 & Beat 2 COMPLETE, Beat 3 started; `15` frames remaining starting with `SH17_end.png`, ONE-BY-ONE review mode)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review (`SH01`–`SH16` Ready Now)**.  
+**Immediate Next Action on Resume:** Continue Stage 3 **ONE BY ONE** starting with **`SH17_end.png`** (`28O` — exact locked-camera continuation of `SH17_start.png` on the 60°-canted/swiveled crane hook where the second remaining right braided sling snaps completely apart ~10cm below its ferrule in dense reddish-brown rust dust, zero sparks) using our **Python (`Pillow`) VFX Compositing Pipeline** (`preViz/tools/vfx_sh17_second_sling.py`) until built-in `generate_image` quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**). *(Also review & approve `preViz/prompts/motion.md` whenever ready.)*
 
 ---
 
@@ -70,10 +70,12 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | **Batch 3 Keyframes (`SH10_start`–`SH11_end`)** — `4 / 36` frames (`1376×768` PNGs; ~10cm intact below ferrule before peel/snap, rust-dust-only snap with zero sparks, high bloom clearance + 30° yaw, wrapped broken left sling, Raju facing away in chappals, single Hero Rigger on inner walkway edge, held end ~2–3m above eye level) | `preViz/assets/keyframes/SH10_start.png` … `SH11_end.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 4 Keyframes (`SH12_start`, `SH12_end`, `SH13_start`)** — `3 / 3` frames (`1376×768` PNGs; `SH12` single snapped free end, `SH13` Hero Rigger CU spotting danger) | `preViz/assets/keyframes/SH12_start.png` … `SH13_start.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **`SH14_start.png` & `SH14_end.png`** — Real-time handheld rescue shove pair (`1376×768` PNGs; `SH14_end` cleaned & composited to 16:9 via `tools/clean_keyframe.py`) | `preViz/assets/keyframes/SH14_start.png`, `SH14_end.png` | ☑ **Approved & Locked** |
-| **Stage 3** | **`SH15_start.png`** — 50mm hair's-breadth near-miss close-up (`1376×768` PNG; watermark removed & extended to 16:9) | `preViz/assets/keyframes/SH15_start.png` | ☑ **Approved & Locked (`19 / 36`)** |
-| **Stage 3** | Keyframe cleanup & 16:9 compositing utility (Pillow-only watermark removal + vertical-to-16:9 plate alignment) | `preViz/tools/clean_keyframe.py` | ☑ **Done** |
-| **Stage 3** | **Remaining Keyframes (`SH16_start`–`SH26_end`)** — `17` frames remaining (**one-by-one mode**), starting with **`SH16_start.png`** | `preViz/assets/keyframes/SH16_start.png` … `SH26_end.png` | ☐ **Next Up (`SH16_start`)** |
-| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH15` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
+| **Stage 3** | **`SH15_start.png`** — 50mm hair's-breadth near-miss close-up (`1376×768` PNG; watermark removed & extended to 16:9) | `preViz/assets/keyframes/SH15_start.png` | ☑ **Approved & Locked** |
+| **Stage 3** | **`SH16_start.png`** — Floor-level concrete skid beside crouched Hero Rigger & 3D foreground passing bloom (free left end huge & blurred near camera, held right end sharp directly above towering right pipe stack; `1376×768` PNG via `tools/vfx_sh16_foreground_bloom.py`) | `preViz/assets/keyframes/SH16_start.png` | ☑ **Approved & Locked (Beat 2 Complete)** |
+| **Stage 3** | **`SH17_start.png`** — 100mm macro 2nd remaining sling peeling/fraying ~10cm below ferrule on **60°-canted & 60°-swiveled crane hook** (severed left stub hanging dead-vertical under gravity, rust dust only, zero sparks; `1376×768` PNG via `tools/vfx_sh17_second_sling.py`) | `preViz/assets/keyframes/SH17_start.png` | ☑ **Approved & Locked (`21 / 36`)** |
+| **Stage 3** | Python VFX & cleanup utilities (Pillow-only watermark removal, 16:9 plate alignment, 3D perspective VFX compositing for `SH16`/`SH17`) | `preViz/tools/clean_keyframe.py`, `vfx_sh16_foreground_bloom.py`, `vfx_sh17_second_sling.py` | ☑ **Done** |
+| **Stage 3** | **Remaining Keyframes (`SH17_end`–`SH26_end`)** — `15` frames remaining (**one-by-one mode**), starting with **`SH17_end.png`** | `preViz/assets/keyframes/SH17_end.png` … `SH26_end.png` | ☐ **Next Up (`SH17_end`)** |
+| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH16` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
 
 ---
 
@@ -97,41 +99,33 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images** *(**ONE-BY-ONE** generation & review mode)*:
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
-   - **Locked Blocking Rule:** Strictly **ONE full-PPE Hero Rigger (`CHAR_02`)** in the yard, positioned on the **RIGHT edge of the central concrete pathway** beside the pipe stacks (**no second rigger on the left side**); Raju walks **away from camera toward the high-clearance suspended bloom** (`SH05`, `SH09`, `SH11`, `SH14`).
-2. ☑ **Batch 1 (`SH01_start.png`–`SH05_start.png`):** All 5 opening keyframes approved & locked (`1376×768` PNGs).
-3. ☑ **Batch 2 (`SH06_start.png`–`SH09_start.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
-4. ☑ **Batch 3 (`SH10_start.png`–`SH11_end.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
-5. ☑ **Batch 4 (`SH12_start.png`, `SH12_end.png`, `SH13_start.png`):** All 3 frames (`1376×768` PNGs) approved & locked.
-6. ☑ **`SH14_start.png`, `SH14_end.png`, `SH15_start.png`:** All 3 frames (`1376×768` PNGs) approved & locked (**`19 / 36` complete**).
-7. ☐ **Generate Remaining 17 Keyframes (`SH16_start.png`–`SH26_end.png`) ONE BY ONE:** Starting with **`SH16_start.png`** (either via user's Flash app + `tools/clean_keyframe.py` watermark/16:9 cleanup, or built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**). For each shot when using Flash app: first explain what it is for, then give the copy-paste prompt, then list exact reference images to attach.
+   - **Locked Blocking & Beat 3 Upgraded Physics Rules:**
+     - Strictly **ONE full-PPE Hero Rigger (`CHAR_02`)** in the yard, positioned on the **RIGHT edge of the central concrete pathway** beside the pipe stacks (**no second rigger on the left side**); Raju wears **ZERO PPE** (bare head, no goggles, worn brown Indian leather chappals on bare feet).
+     - **`SH16` → `SH17` → `SH18` → `SH19` Continuity:** In `SH16_start.png`, the bloom's **free left end** is huge & soft in near-camera foreground (depth < Raju's depth) while its **held right end** recedes sharp directly above the towering right pipe stack. As the bloom slews to **~90° perpendicular to the screen**, **`SH17`** (`Start` + `End`) cuts to the **60°-canted & 60°-swiveled crane hook** where the **2nd remaining right sling snaps completely apart ~10 cm below its ferrule** (severed left stub hanging dead-vertical under gravity, dense reddish-brown rust dust, **strictly ZERO white-gold sparks**). Then **`SH18`** (`Start` + `End`) shows the **newly broken back end of the ~90° bloom dropping straight DOWN onto the towering right pipe stack**, smashing & displacing heavy 25cm pipes off the stack (splintered timber dunnage + rust dust, zero sparks), leading into **`SH19`** (freed bloom crashes flat + blinding golden-amber dust wall).
+     - **Active Generation Mode Until Quota Reset (Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST):** User requested using our **Python (`Pillow`) VFX Compositing Pipeline** (`preViz/tools/vfx_*.py`, pure Pillow — `numpy` is not installed) for VFX/composite frames (`SH17_end`, `SH18_start`, `SH18_end`, `SH19_start`, `SH19_end`, etc.) until built-in `generate_image` quota resets; for any live-action character-heavy frames before quota resets, provide the Flash-app prompt card (**1. What it is for → 2. Copy-paste prompt → 3. Exact refs to attach**) and clean/composite uploads with `tools/clean_keyframe.py`.
+2. ☑ **Beat 1 (`SH01_start.png`–`SH09_start.png`):** All 9 opening keyframes approved & locked (`1376×768` PNGs).
+3. ☑ **Beat 2 (`SH10_start.png`–`SH16_start.png`):** All 11 keyframes approved & locked (`1376×768` PNGs).
+4. ☑ **Beat 3 Started (`SH17_start.png`):** Approved & locked (**`21 / 36` complete**).
+5. ☐ **Generate Remaining 15 Keyframes (`SH17_end.png`–`SH26_end.png`) ONE BY ONE:** Starting immediately with **`SH17_end.png`** via Python VFX pipeline (reusing `preViz/tools/vfx_sh17_second_sling.py` exact 60°-canted/swiveled hook geometry & spotless background so `SH17_start` → `SH17_end` is pixel-locked!).
 
 ---
 
 ### C. Stage 4 — Image-to-Video (I2V) Motion Prompts (`prompts/motion.md` → `assets/clips/`) ← **READY FOR REVIEW NOW**
 1. ☑ Draft `prompts/motion.md` with concise, physically grounded 2–4s motion prompts for all 26 shots (`SH01`–`SH26`), flagging **Start-only** vs **Start + End Frame interpolation**, 120fps slow-mo beats (`SH11`, `SH12`), and real-time handheld snap-back (`SH14`).
-2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, `SH01`–`SH15` can be rendered immediately into `assets/clips/SH01.mp4` … `SH15.mp4` while finishing keyframes `SH16_start`–`SH26_end`.
+2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, `SH01`–`SH16` can be rendered immediately into `assets/clips/SH01.mp4` … `SH16.mp4` while finishing keyframes `SH17_end`–`SH26_end`.
 
 ---
 
 ### D. Stage 5 — Scratch Audio & Animatic Assembly (`assets/audio/` → `output/animatic_v1.mp4`)
-1. Prepare scratch SFX / sound-design timeline (`assets/audio/`): industrial bay drone → crane hum → sharp metallic **SNAP** (`SH10`) → muffled slow-mo dread (`SH11`–`SH12`) → shove/tackle thud (`SH14`/`SH16`) → pipe crash + 2nd **SNAP** (`SH17`–`SH18`) → deafening **THUD** (`SH19`) → clattering pipes & cry (`SH24`–`SH25`) → **total silence** (`SH26` hold before Smash Cut to Scene 29 Hospital Ward).
+1. Prepare scratch SFX / sound-design timeline (`assets/audio/`): industrial bay drone → crane hum → sharp metallic **SNAP** (`SH10`) → muffled slow-mo dread (`SH11`–`SH12`) → shove/tackle thud (`SH14`/`SH16`) → 2nd **SNAP** (`SH17`) → pipe stack crash & displaced pipes (`SH18`) → deafening **THUD** (`SH19`) → clattering pipes & cry (`SH24`–`SH25`) → **total silence** (`SH26` hold before Smash Cut to Scene 29 Hospital Ward).
 2. Use **FFmpeg** to normalize resolution (`1920×1080`, 24fps), trim clips to exact rhythm (~72s), mix scratch audio, and export:
    - `output/animatic_v1.mp4` (clean watchable cut)
    - `output/animatic_v1_crew_burnin.mp4` (optional on-set reference with burned-in `SH## / 28#`, lens/rig, and `LIVE-ACTION / COMPOSITE / CGI` tags)
 
 ---
 
-## 5. How to Resume (CLI Command & Copy-Paste Prompt)
+## 5. How to Resume in a Fresh Conversation (Copy-Paste Prompt)
 
-### Option A — Resume This Exact `agy` Conversation
-Open `cmd` in `D:\my_stories\safety_short_film_telugu` and run:
-```cmd
-cd /d D:\my_stories\safety_short_film_telugu
-agy -r d407e2a5-30c1-4c81-a92d-2896d23806c3
-```
-*(Or simply `agy -c` if this was your most recent conversation.)*
+Start a fresh conversation connected to `sagar1729sagar/my_stories` and paste this:
 
-### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
-Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
-
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/prompts/keyframes.md`, and `preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH15_start.png` (`19 / 36` keyframes) are approved & locked, and Stage 4 `prompts/motion.md` is drafted. Continue Stage 3 **ONE BY ONE** starting with **`SH16_start.png`** (first tell me what it is for, then give me the prompt, then tell me what reference images to attach — or generate directly if quota is available).
+> Read `safety_short_film_telugu/preViz/PROGRESS_AND_RESUME_GUIDE.md`, `safety_short_film_telugu/preViz/pre_viz_director_agent_instructions.md`, `safety_short_film_telugu/preViz/prompts/keyframes.md`, `safety_short_film_telugu/preViz/prompts/motion.md`, and `safety_short_film_telugu/preViz/tools/vfx_sh17_second_sling.py`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH17_start.png` (`21 / 36` keyframes — Beat 1 & Beat 2 complete, Beat 3 started) are approved & locked. Continue Stage 3 **ONE BY ONE** starting with **`SH17_end.png`** (`22 / 36` — exact locked-camera continuation of `SH17_start.png` on the 60°-canted/swiveled crane hook where the second remaining right braided sling snaps completely apart ~10cm below its ferrule in dense reddish-brown rust dust, zero sparks) using our **Python (`Pillow`) VFX compositing pipeline** until built-in image-generation quota resets (Sat Dec 5 ~9:31 AM PST / ~11:01 PM IST). Show me a preview artifact for approval before moving to `SH18_start.png`.

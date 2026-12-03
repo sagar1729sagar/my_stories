@@ -46,9 +46,9 @@
 | **SH13** | `28K` | `Start-Only` | `SH13_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH13.mp4` |
 | **SH14** | `28L` | **`Start + End`** | `SH14_start.png` → `SH14_end.png` | 3s | **Handheld Jolt · Real-Time Snap-Back** | ☑ **Ready Now** | `SH14.mp4` |
 | **SH15** | `28M` | `Start-Only` | `SH15_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH15.mp4` |
-| **SH16** | `28N` | `Start-Only` | `SH16_start.png` | 2s | Static Ground Plate · Real-time | ☐ Pending KF | `SH16.mp4` |
-| **SH17** | `28O` | **`Start + End`** | `SH17_start.png` → `SH17_end.png` | 3s | Static Tripod · Real-time Impact | ☐ Pending KF | `SH17.mp4` |
-| **SH18** | `28P` | **`Start + End`** | `SH18_start.png` → `SH18_end.png` | 2s | Static Macro Tripod · Real-time **2nd SNAP** | ☐ Pending KF | `SH18.mp4` |
+| **SH16** | `28N` | `Start-Only` | `SH16_start.png` | 2s | Static Ground Plate · Real-time | ☑ **Ready Now** | `SH16.mp4` |
+| **SH17** | `28O` | **`Start + End`** | `SH17_start.png` → `SH17_end.png` | 2s | Static Macro Tripod · Real-time **2nd SNAP (60° Hook)** | ⏳ Start Done (Need End) | `SH17.mp4` |
+| **SH18** | `28P` | **`Start + End`** | `SH18_start.png` → `SH18_end.png` | 3s | Static Tripod · Real-time **90° Bloom Drop Impact** | ☐ Pending KF | `SH18.mp4` |
 | **SH19** | `28Q` | **`Start + End`** | `SH19_start.png` → `SH19_end.png` | 3s | Static Tripod · Real-time **THUD** | ☐ Pending KF | `SH19.mp4` |
 | **SH20** | `28R` | `Start-Only` | `SH20_start.png` | 2s | Static Tripod · Real-time | ☐ Pending KF | `SH20.mp4` |
 | **SH21** | `28S` | `Start-Only` | `SH21_start.png` | 3s | Unsteady Stumbling Handheld POV · Real-time | ☐ Pending KF | `SH21.mp4` |
@@ -148,17 +148,17 @@
 
 ---
 
-## Beat 3 — Pipe Stack Collision, Second Snap & Blinding Dust Cloud (`SH17`–`SH20`)
+## Beat 3 — Second Sling Snap (60° Slewed Hook), 90° Bloom Drop Onto Pipe Stack & Blinding Dust Cloud (`SH17`–`SH20`)
 
-### SH17 (`28O`) — Swinging Bloom Smashes Towering 3m+ Pipe Stack (`Start + End` · 3s)
+### SH17 (`28O`) — Macro 2nd Remaining Wire-Rope Sling Snaps on 60° Slewed Hook (`Start + End` · 2s)
 - **Inputs:** `assets/keyframes/SH17_start.png` → `assets/keyframes/SH17_end.png`
 - **Motion Prompt:**
-  > Locked-off 35mm wide profile tripod shot in heavy real time. Swinging at terrifying velocity left-to-right on its single remaining wire-rope sling, the massive 6-meter rectangular steel bloom smashes squarely into the towering 3-meter-plus steel pipe pyramid stack on screen-right. Violent steel-on-steel impact snaps wooden timber dunnage spacers, blasts dense clouds of reddish-brown rust dust into the amber air, whips the taut overhead sling wildly in recoil, and jolts the entire towering stack so heavy 25cm hollow steel pipes on the upper tiers shift loose and begin rolling off toward the left walkway. Heavy physical weight, 35mm film grain.
+  > Locked-off 100mm macro tripod shot matching `SH10` in crisp real time. With the yellow-and-black hook block canted ~60° right and the forged steel hook swiveled ~60° from the slewed bloom (severed left stub hanging dead-vertical under gravity), the last remaining RIGHT braided steel wire-rope sling strains taut, outer steel strands tear open ~10 cm below the crimped ferrule, and the RIGHT sling SNAPS COMPLETELY APART in a violent whip-recoil and dense billowing cloud of dark reddish-brown rust dust and metal flakes. Strictly NO white-gold sparks or fire — pure gritty steel rupture and rust dust, 35mm film grain.
 
-### SH18 (`28P`) — Macro 2nd Remaining Wire-Rope Sling Snaps (`Start + End` · 2s)
+### SH18 (`28P`) — 90° Bloom Drops Newly Broken End Onto Pipe Stack, Displacing Pipes (`Start + End` · 3s)
 - **Inputs:** `assets/keyframes/SH18_start.png` → `assets/keyframes/SH18_end.png`
 - **Motion Prompt:**
-  > Locked-off 100mm macro tripod shot matching `SH10` in crisp real time. With the frayed left stub already hanging limp from the left side of the hook, the last remaining RIGHT braided steel wire-rope sling jerks violently sideways from the collision recoil, outer steel strands tear open ~10 cm below the ferrule, and the RIGHT sling SNAPS COMPLETELY APART in a violent whip-recoil and dense billowing cloud of dark reddish-brown rust dust and metal flakes. Strictly NO white-gold sparks or fire — pure gritty steel rupture and rust dust, 35mm film grain.
+  > Locked-off 35mm wide profile tripod shot in heavy real time. Rotated ~90° perpendicular to the screen with its free front end towering near camera foreground and its newly broken back end directly over the towering 3-meter-plus steel pipe pyramid stack on screen-right, the freed 6-meter steel bloom drops violently straight down onto the pipe stack. Brutal steel-on-steel impact snaps wooden timber dunnage spacers, blasts dense clouds of reddish-brown rust dust into the amber air (**strictly NO white-gold sparks**), and jolts the entire towering stack so heavy 25cm hollow steel pipes on the upper tiers are displaced and begin rolling off toward the left walkway. Heavy physical weight, 35mm film grain.
 
 ### SH19 (`28Q`) — Freed Bloom Crashes Flat + Blinding Dust Wall (`Start + End` · 3s)
 - **Inputs:** `assets/keyframes/SH19_start.png` → `assets/keyframes/SH19_end.png`
@@ -208,7 +208,7 @@
 
 ## Stage 4 → Stage 5 Handoff Checklist
 - [ ] User reviews & approves `prompts/motion.md`
-- [ ] Generate I2V clips for **Ready Now** shots (`SH01.mp4` – `SH12.mp4`) and place in `preViz/assets/clips/`
-- [ ] Once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**), finish remaining Stage 3 keyframes (`SH13_start.png` – `SH26_end.png`)
-- [ ] Generate remaining I2V clips (`SH13.mp4` – `SH26.mp4`) into `preViz/assets/clips/`
+- [ ] Generate I2V clips for **Ready Now** shots (`SH01.mp4` – `SH16.mp4`) and place in `preViz/assets/clips/`
+- [ ] Finish remaining Stage 3 keyframes (`SH17_end.png` – `SH26_end.png`, 15 frames) via Python VFX pipeline / built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**
+- [ ] Generate remaining I2V clips (`SH17.mp4` – `SH26.mp4`) into `preViz/assets/clips/`
 - [ ] Proceed to **Stage 5** — scratch SFX audio + FFmpeg assembly (`output/animatic_v1.mp4` & `output/animatic_v1_crew_burnin.mp4`)

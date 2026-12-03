@@ -57,11 +57,11 @@
 | 17 | `SH14_start.png` | `SH14` (`28L`) | Composite / Live-Action | `SH11_end`, `CHAR_01`, `CHAR_02` | ☑ Approved |
 | 18 | `SH14_end.png` | `SH14` (`28L`) | Composite / Live-Action | `SH14_start`, `CHAR_01`, `CHAR_02` | ☑ Approved |
 | 19 | `SH15_start.png` | `SH15` (`28M`) | Composite | `CHAR_01`, `CGI_01`, `LOC_02` | ☑ Approved |
-| 20 | `SH16_start.png` | `SH16` (`28N`) | Live-Action | `LOC_03`, `CHAR_01` | ☐ Pending |
-| 21 | `SH17_start.png` | `SH17` (`28O`) | Composite | `LOC_02`, `CGI_03`, `CGI_01` | ☐ Pending |
-| 22 | `SH17_end.png` | `SH17` (`28O`) | Composite | `SH17_start`, `CGI_03`, `CGI_01` | ☐ Pending |
-| 23 | `SH18_start.png` | `SH18` (`28P`) | Pure CGI | `SH10_end`, `CGI_02` | ☐ Pending |
-| 24 | `SH18_end.png` | `SH18` (`28P`) | Pure CGI | `SH18_start`, `CGI_02` | ☐ Pending |
+| 20 | `SH16_start.png` | `SH16` (`28N`) | Composite / Live-Action | `LOC_02`, `CGI_01`, `CHAR_01`, `CHAR_02` | ☑ Approved |
+| 21 | `SH17_start.png` | `SH17` (`28O`) | Pure CGI | `SH10_start`, `SH10_end`, `CGI_02` *(Python VFX)* | ☑ Approved |
+| 22 | `SH17_end.png` | `SH17` (`28O`) | Pure CGI | `SH17_start`, `SH10_end` *(Python VFX)* | ☐ Pending |
+| 23 | `SH18_start.png` | `SH18` (`28P`) | Composite | `LOC_02`, `CGI_03`, `CGI_01` | ☐ Pending |
+| 24 | `SH18_end.png` | `SH18` (`28P`) | Composite | `SH18_start`, `CGI_03`, `CGI_01` | ☐ Pending |
 | 25 | `SH19_start.png` | `SH19` (`28Q`) | Composite | `SH17_end`, `LOC_02`, `CGI_01` | ☐ Pending |
 | 26 | `SH19_end.png` | `SH19` (`28Q`) | Composite | `SH19_start`, `CGI_01` | ☐ Pending |
 | 27 | `SH20_start.png` | `SH20` (`28R`) | Live-Action | `CHAR_01`, `LOC_03` | ☐ Pending |
@@ -221,39 +221,39 @@
 
 ---
 
-### SH16 (`28N`) — MS Floor-Level Frontal: Raju Hits the Concrete Floor Hard (`Live-Action`, Static Ground Plate, 2s)
+### SH16 (`28N`) — MS Floor-Level Frontal: Raju Hits Concrete Floor Hard Beside Crouched Rigger & Foreground Passing Bloom (`Composite / Live-Action`, Static Ground Plate, 2s)
 - **Target:** `assets/keyframes/SH16_start.png`
-- **Refs:** `LOC_03`, `CHAR_01`
+- **Refs:** `LOC_02`, `CGI_01`, `CHAR_01`, `CHAR_02`
 - **Prompt (`SH16_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, 35mm floor-level frontal medium shot (camera resting directly on the soot-streaked concrete floor looking down the central aisle of `LOC_03`). Raju (`CHAR_01` — zero PPE: bare head, dusty light slate-blue rolled-sleeve shirt, dark charcoal trousers, worn brown Indian leather chappals) slams hard onto the dusty concrete floor skidding forward toward camera on his side/elbows, hands scraping concrete to brace himself, hair disheveled and shirt smeared with grey floor dust, kicking up an immediate low puff of dust in the foreground. Warm amber sodium-vapor glow and hazy warehouse aisle stretching behind him, gritty realistic stunt fall, photorealistic 35mm film grain, no text, no watermark.
+  > Horizontal 16:9 widescreen landscape cinematic live-action film still inside the exact amber-lit steel plant yard of `LOC_02` (unordered bloom/pipe stacks on left, towering 3m+ pipe stack on right, yellow overhead gantry girder, warm sodium-vapor lights, dusty concrete aisle). **SHARP MIDGROUND FOCUS:** Raju (`CHAR_01` — strictly ZERO PPE: bare head, dusty light slate-blue rolled-sleeve shirt, steel wristwatch, dark charcoal trousers, worn brown Indian leather chappals on bare feet) has slammed hard onto the dusty concrete floor, skidding low in a burst of kicked-up floor dust; right next to him is the single full-PPE Hero Rigger (`CHAR_02` — yellow hard hat with chin strap, clear safety goggles, dusty orange reflective vest over dark navy shirt, grey leather gloves, black steel-toe boots) crouched low in his shove follow-through stance. **3D FORCED-PERSPECTIVE BLOOM (FREE END FRONT → HELD END BACK DIRECTLY ABOVE PIPE STACK):** Sweeping clear above both men, the massive dark oxidized rectangular steel bloom (`CGI_01`) angles sharply in 3D depth: its **FREE LEFT END** juts **forward close to the camera lens** (depth strictly less than Raju's depth — huge in perspective with strong shallow-DOF foreground softness, kinetic whip motion blur, and warm amber dust wake), while its **HELD RIGHT END** recedes cleanly into **deeper midground focus** (smaller and razor-sharp) with its **single intact taut braided wire-rope sling** wrapped tightly around the bloom **directly above the towering right steel pipe stack** — poised to drop straight onto the pipes when the holding sling snaps. Strictly zero sparks, only these two men, gritty 35mm Indian cinema film grain, no text, no watermark.
 
 ---
 
-## Beat 3 — Pipe Stack Collision, Second Snap & Blinding Dust Cloud (`SH17`–`SH20` | 7 Keyframes)
+## Beat 3 — Second Sling Snap (60° Slewed Hook), 90° Bloom Drop Onto Pipe Stack & Blinding Dust Cloud (`SH17`–`SH20` | 7 Keyframes)
 
-### SH17 (`28O`) — WS Side-Profile Master Axis: Swinging Bloom Smashes Into Towering Pipe Stack (`Composite`, Static, 3s — Start + End)
-- **Target Start:** `assets/keyframes/SH17_start.png`
-- **Refs Start:** `LOC_02`, `CGI_03`, `CGI_01`
+### SH17 (`28O`) — ECU Macro: Second Remaining Wire-Rope Sling Breaks (60° Canted & Slewed Hook) (`Pure CGI`, Static, 2s — Start + End)
+- **Target Start:** `assets/keyframes/SH17_start.png` *(Approved via Python VFX `tools/vfx_sh17_second_sling.py`)*
+- **Refs Start:** `SH10_start`, `SH10_end`, `CGI_02`
 - **Prompt (`SH17_start`):**
-  > Grounded Indian cinema film still, 16:9 widescreen, eye-level 35mm wide side-profile shot locked on the exact `LOC_02` master axis, incorporating the **towering 3m+ unstable steel pipe pyramid stack** (`CGI_03`) looming high on **screen-right** (with two loose pipes at its base). Swinging violently Left → Right at high velocity on its single remaining taut right wire-rope sling from the overhead gantry hook, the massive 6-meter dark rectangular steel bloom (`CGI_01`) rockets straight across the center aisle, its heavy leading steel nose just a split-second away from colliding squarely into the mid-upper tiers of the towering 3m+ steel pipe stack on screen-right. Warm amber sodium-vapor light cutting through hazy dust, zero foreground people (Raju out of frame left), photorealistic 35mm film grain, no text, no watermark.
+  > Grounded cinematic live-action VFX macro film still, 16:9 widescreen, 100mm macro lens extreme close-up matching the exact warehouse rafters, skylight, yellow girder, and amber sodium-vapor backlight of `SH10`. Because the swinging steel bloom has slewed toward 90° perpendicular to the screen, the yellow-and-black crane hook block is **canted ~60° from horizontal** (tilted ~28° right under violent off-axis load) and the forged steel hook itself is **swiveled ~60° in yaw**. On the **LEFT side** of the hook, the already-snapped first sling stub hangs **dead-vertical straight down under gravity** (no lower left cable, no leftover dust). On the **RIGHT side** of the hook, the **second and last remaining braided steel wire-rope sling** pulls steeply taut down-right — keeping the first **~10 cm below its crimped ferrule intact** while outer woven steel strands violently peel and fray open in backlit reddish-brown rust dust and falling dark metallic grit flakes (**strictly NO white-gold sparks**). Photorealistic 35mm film grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH17_end.png`
-- **Refs End:** `SH17_start`, `CGI_03`, `CGI_01`
+- **Refs End:** `SH17_start`, `SH10_end` *(Python VFX pipeline)*
 - **Prompt (`SH17_end`):**
-  > Exact locked-camera continuation of `SH17_start` on the identical `LOC_02` wide side-profile axis: violent moment of catastrophic steel-on-steel impact! The swinging 6-meter rectangular steel bloom (`CGI_01`) has smashed brutally into the towering 3m+ steel pipe pyramid stack (`CGI_03`) on **screen-right**, erupting with sharp metallic friction sparks, splintered timber dunnage blocks flying, and a heavy burst of rust dust. The entire towering pipe stack jolts and buckles violently — multiple heavy 25cm hollow steel pipes on the upper and middle tiers are knocked loose, tipping and beginning to slide and roll off the stack toward the left concrete walkway. Single remaining overhead wire-rope sling whips violently under the recoil shock. Photorealistic 35mm cinema grain, no text, no watermark.
+  > Exact locked-camera continuation of `SH17_start` (identical 100mm macro framing on the **60°-canted & 60°-swiveled yellow-and-black crane hook block**, with the severed left stub hanging dead-vertical under gravity): the **second and final remaining RIGHT braided steel wire-rope sling** violently **SNAPS COMPLETELY APART ~10 cm below its crimped ferrule** — jagged frayed woven steel strands whipping apart surrounded by a **dense billowing burst of reddish-brown and golden-amber rust dust** and dark metallic grit flakes (**strictly NO white-gold friction sparks or bright flash**), leaving BOTH sides of the overhead crane hook severed in golden amber haze as the freed bloom plunges onto the right pipe stack below. Photorealistic 35mm live-action VFX grain, no text, no watermark.
 
 ---
 
-### SH18 (`28P`) — ECU Macro: Second Remaining Wire-Rope Sling Snaps (`Pure CGI`, Static, 2s — Start + End)
+### SH18 (`28P`) — WS Side-Profile Master Axis: 90° Bloom Drops Newly Broken End Onto Towering Pipe Stack, Displacing Pipes (`Composite`, Static, 3s — Start + End)
 - **Target Start:** `assets/keyframes/SH18_start.png`
-- **Refs Start:** `SH10_end`, `CGI_02`
+- **Refs Start:** `LOC_02`, `CGI_03`, `CGI_01`, `SH16_start`
 - **Prompt (`SH18_start`):**
-  > Grounded cinematic live-action VFX macro film still, 16:9 widescreen, 100mm macro lens extreme close-up matching the exact camera angle, weathered yellow-and-black crane hook block, forged steel hook, roof rafters, and amber sodium-vapor backlight of `SH10_end`. On the **LEFT side** of the hook, only the frayed, severed stub of the already-snapped first sling hangs limply ~10 cm below its ferrule; on the **RIGHT side** of the hook, the **second and last remaining braided steel wire-rope sling** is pulled brutally sideways and violently over-stressed from the pipe-stack collision recoil — leaving the first ~10 cm below its crimped ferrule intact while outer woven steel cable strands visibly peel and rip open **~10 cm below the ferrule** in amber backlit rust dust. Photorealistic 35mm film grain, no text, no watermark.
+  > Horizontal 16:9 widescreen landscape grounded Indian cinema film still, eye-level 35mm wide side-profile shot locked on the exact `LOC_02` master axis, with the **towering 3m+ unstable steel pipe pyramid stack** (`CGI_03` — massive dark oxidized 25cm hollow steel pipes on weathered timber dunnage, with two loose pipes resting on the concrete floor at its base) looming high on **screen-right**. Having slewed to **~90° perpendicular to the screen** right as its second holding sling snapped (`SH17`), the massive 6-meter dark oxidized rectangular steel bloom (`CGI_01`) is foreshortened almost end-on — its **free front end** huge in near-camera foreground (shallow-DOF softness) and its **newly broken back end** (severed right choker sling whipping loose) plunging straight **DOWNWARD** inches above the top tiers of the towering 3m+ pipe stack on screen-right! Warm amber sodium-vapor light cutting through hazy industrial dust, zero sparks, photorealistic 35mm film grain, no text, no watermark.
 
 - **Target End:** `assets/keyframes/SH18_end.png`
-- **Refs End:** `SH18_start`, `CGI_02`
+- **Refs End:** `SH18_start`, `CGI_03`, `CGI_01`
 - **Prompt (`SH18_end`):**
-  > Exact locked-camera continuation of `SH18_start` (identical 100mm macro framing on the weathered yellow-and-black crane hook block): the **second and final remaining RIGHT braided steel wire-rope sling** violently SNAPS COMPLETELY APART **~10 cm below its crimped ferrule** — jagged frayed woven steel strands whipping apart surrounded by a **dense billowing burst of reddish-brown and golden-amber rust dust** and dark metallic grit flakes (**strictly NO white-gold friction sparks or bright flash**), leaving BOTH sides of the overhead crane hook severed in golden amber haze as the bloom falls free below. Photorealistic 35mm live-action VFX grain, no text, no watermark.
+  > Exact locked-camera continuation of `SH18_start` on the identical `LOC_02` wide side-profile axis: violent moment of catastrophic steel-on-steel impact! The **newly broken back end** of the ~90°-oriented 6-meter rectangular steel bloom (`CGI_01`) has slammed brutally **DOWN** onto the upper-middle tiers of the towering 3m+ steel pipe pyramid stack (`CGI_03`) on **screen-right**, erupting with splintered timber dunnage blocks flying and a heavy billowing burst of reddish-brown and golden-amber rust dust and dark metallic grit flakes (**strictly NO white-gold friction sparks or fire**). The entire towering pipe stack jolts and buckles violently — multiple heavy 25cm hollow steel pipes on the upper and middle tiers are knocked loose and **displaced**, tipping and beginning to slide and roll off the stack toward the left concrete walkway. Photorealistic 35mm cinema grain, no text, no watermark.
 
 ---
 
