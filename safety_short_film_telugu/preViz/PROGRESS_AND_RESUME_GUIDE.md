@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
 **Last Updated:** 2026-12-02  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`17 / 36` Approved — `SH01_start.png` through `SH14_start.png` Locked; `19` frames remaining starting with `SH14_end.png`, ONE-BY-ONE review mode; paused on weekly `gemini-3.1-flash-image` quota resetting Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review**.  
-**Immediate Next Action on Resume:** Generate **`SH14_end.png`** (one image at a time — pause for user visual review & approval after every single keyframe!) and continue one-by-one through `SH26_end.png`. *(Also review & approve `preViz/prompts/motion.md` whenever ready.)*
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`19 / 36` Approved — `SH01_start.png` through `SH15_start.png` Locked; `17` frames remaining starting with `SH16_start.png`, ONE-BY-ONE review mode)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review (`SH01`–`SH15` Ready Now)**.  
+**Immediate Next Action on Resume:** Continue Stage 3 **ONE BY ONE** starting with **`SH16_start.png`** (`28N` — floor-level frontal concrete skid; either via Flash app + `tools/clean_keyframe.py` cleanup/16:9 composite or built-in quota after Sat Dec 5 ~9:31 AM PST / ~11:01 PM IST). *(Also review & approve `preViz/prompts/motion.md` whenever ready.)*
 
 ---
 
@@ -69,9 +69,11 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | **Batch 2 Keyframes (`SH06_start`–`SH09_start`)** — `4 / 36` frames (`1376×768` PNGs; `SH06` bare head, `SH07` unprotected eyes, `SH08` chappals, `SH09` revised overhead bloom + gantry crane bridge) | `preViz/assets/keyframes/SH06_start.png` … `SH09_start.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 3 Keyframes (`SH10_start`–`SH11_end`)** — `4 / 36` frames (`1376×768` PNGs; ~10cm intact below ferrule before peel/snap, rust-dust-only snap with zero sparks, high bloom clearance + 30° yaw, wrapped broken left sling, Raju facing away in chappals, single Hero Rigger on inner walkway edge, held end ~2–3m above eye level) | `preViz/assets/keyframes/SH10_start.png` … `SH11_end.png` | ☑ **Approved & Locked** |
 | **Stage 3** | **Batch 4 Keyframes (`SH12_start`, `SH12_end`, `SH13_start`)** — `3 / 3` frames (`1376×768` PNGs; `SH12` single snapped free end, `SH13` Hero Rigger CU spotting danger) | `preViz/assets/keyframes/SH12_start.png` … `SH13_start.png` | ☑ **Approved & Locked** |
-| **Stage 3** | **`SH14_start.png`** — Real-time handheld two-shot (`1376×768` PNG; oncoming one-end-loose bloom visible, Raju facing away in chappals looking up at bloom, Hero Rigger pushing Raju from side at shoulder) | `preViz/assets/keyframes/SH14_start.png` | ☑ **Approved & Locked (`17 / 36`)** |
-| **Stage 3** | **Remaining Keyframes (`SH14_end`–`SH26_end`)** — `19` frames remaining (**one-by-one mode**), starting with **`SH14_end.png`** | `preViz/assets/keyframes/SH14_end.png` … `SH26_end.png` | ☐ **Pending Quota Reset (Sat Dec 5, ~9:31 AM PST / ~11:01 PM IST)** |
-| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH13` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
+| **Stage 3** | **`SH14_start.png` & `SH14_end.png`** — Real-time handheld rescue shove pair (`1376×768` PNGs; `SH14_end` cleaned & composited to 16:9 via `tools/clean_keyframe.py`) | `preViz/assets/keyframes/SH14_start.png`, `SH14_end.png` | ☑ **Approved & Locked** |
+| **Stage 3** | **`SH15_start.png`** — 50mm hair's-breadth near-miss close-up (`1376×768` PNG; watermark removed & extended to 16:9) | `preViz/assets/keyframes/SH15_start.png` | ☑ **Approved & Locked (`19 / 36`)** |
+| **Stage 3** | Keyframe cleanup & 16:9 compositing utility (Pillow-only watermark removal + vertical-to-16:9 plate alignment) | `preViz/tools/clean_keyframe.py` | ☑ **Done** |
+| **Stage 3** | **Remaining Keyframes (`SH16_start`–`SH26_end`)** — `17` frames remaining (**one-by-one mode**), starting with **`SH16_start.png`** | `preViz/assets/keyframes/SH16_start.png` … `SH26_end.png` | ☐ **Next Up (`SH16_start`)** |
+| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH15` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
 
 ---
 
@@ -92,7 +94,7 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 ---
 
 ### B. Stage 3 — Keyframes / Storyboard Frames (`prompts/keyframes.md` → `assets/keyframes/`)
-1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images** *(switched to **ONE-BY-ONE** generation & review mode per user request)*:
+1. ☑ Write & approve `prompts/keyframes.md` covering all **26 shots (`SH01`–`SH26`)** = **36 total keyframe images** *(**ONE-BY-ONE** generation & review mode)*:
    - **16 Start-Only frames:** `SH01`–`SH09`, `SH13`, `SH15`, `SH16`, `SH20`–`SH23` (`SH##_start.png`)
    - **10 Start + End Frame pairs:** `SH10`, `SH11`, `SH12`, `SH14`, `SH17`, `SH18`, `SH19`, `SH24`, `SH25`, `SH26` (`SH##_start.png` + `SH##_end.png`)
    - **Locked Blocking Rule:** Strictly **ONE full-PPE Hero Rigger (`CHAR_02`)** in the yard, positioned on the **RIGHT edge of the central concrete pathway** beside the pipe stacks (**no second rigger on the left side**); Raju walks **away from camera toward the high-clearance suspended bloom** (`SH05`, `SH09`, `SH11`, `SH14`).
@@ -100,14 +102,14 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 3. ☑ **Batch 2 (`SH06_start.png`–`SH09_start.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
 4. ☑ **Batch 3 (`SH10_start.png`–`SH11_end.png`):** All 4 frames (`1376×768` PNGs) approved & locked.
 5. ☑ **Batch 4 (`SH12_start.png`, `SH12_end.png`, `SH13_start.png`):** All 3 frames (`1376×768` PNGs) approved & locked.
-6. ☑ **`SH14_start.png`:** Approved & locked (`17 / 36` complete — chained from `SH11_end.png` with oncoming one-end-loose bloom visible, Raju facing away in chappals looking up at bloom, Hero Rigger pushing Raju from side at his right shoulder).
-7. ☐ **Generate Remaining 19 Keyframes (`SH14_end.png`–`SH26_end.png`) ONE BY ONE:** Once image-gen quota resets (**Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**, or earlier if a daily slot opens), generate **ONLY ONE keyframe at a time** starting with **`SH14_end.png`** into `assets/keyframes/`, present a clear display-order mapping table, and wait for user approval before generating the next frame.
+6. ☑ **`SH14_start.png`, `SH14_end.png`, `SH15_start.png`:** All 3 frames (`1376×768` PNGs) approved & locked (**`19 / 36` complete**).
+7. ☐ **Generate Remaining 17 Keyframes (`SH16_start.png`–`SH26_end.png`) ONE BY ONE:** Starting with **`SH16_start.png`** (either via user's Flash app + `tools/clean_keyframe.py` watermark/16:9 cleanup, or built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**). For each shot when using Flash app: first explain what it is for, then give the copy-paste prompt, then list exact reference images to attach.
 
 ---
 
 ### C. Stage 4 — Image-to-Video (I2V) Motion Prompts (`prompts/motion.md` → `assets/clips/`) ← **READY FOR REVIEW NOW**
 1. ☑ Draft `prompts/motion.md` with concise, physically grounded 2–4s motion prompts for all 26 shots (`SH01`–`SH26`), flagging **Start-only** vs **Start + End Frame interpolation**, 120fps slow-mo beats (`SH11`, `SH12`), and real-time handheld snap-back (`SH14`).
-2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, `SH01`–`SH13` can be rendered immediately into `assets/clips/SH01.mp4` … `SH13.mp4` while finishing keyframes `SH14_end`–`SH26_end`.
+2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, `SH01`–`SH15` can be rendered immediately into `assets/clips/SH01.mp4` … `SH15.mp4` while finishing keyframes `SH16_start`–`SH26_end`.
 
 ---
 
@@ -132,4 +134,4 @@ agy -r d407e2a5-30c1-4c81-a92d-2896d23806c3
 ### Option B — Resume on Another PC or Fresh Session (Copy-Paste Prompt)
 Copy/sync the `safety_short_film_telugu` folder to the other PC, open `agy` inside `safety_short_film_telugu`, and paste this:
 
-> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/prompts/keyframes.md`, and `preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH14_start.png` (`17 / 36` keyframes) are approved & locked, and Stage 4 `prompts/motion.md` is drafted. Resume Stage 3 keyframe generation **ONE BY ONE** (never in batches!) starting with **`SH14_end.png`** (chained from `SH14_start.png`), present a display-order image-to-shot table, and pause for my approval before generating `SH15_start.png`.
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md`, `preViz/pre_viz_director_agent_instructions.md`, `preViz/prompts/keyframes.md`, and `preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH15_start.png` (`19 / 36` keyframes) are approved & locked, and Stage 4 `prompts/motion.md` is drafted. Continue Stage 3 **ONE BY ONE** starting with **`SH16_start.png`** (first tell me what it is for, then give me the prompt, then tell me what reference images to attach — or generate directly if quota is available).
