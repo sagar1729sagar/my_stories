@@ -54,9 +54,9 @@
 | **SH21** | `28S` | `Start-Only` | `SH21_start.png` | 3s | Unsteady Stumbling Handheld POV · Real-time | ☑ **Ready Now** | `SH21.mp4` |
 | **SH22** | `28T` | `Start-Only` | `SH22_start.png` | 2s | Static Ground Plate · Real-time | ☑ **Ready Now** | `SH22.mp4` |
 | **SH23** | `28U` | `Start-Only` | `SH23_start.png` | 2s | Static Tripod · Real-time | ☑ **Ready Now** | `SH23.mp4` |
-| **SH24** | `28V` | **`Start + End`** | `SH24_start.png` → `SH24_end.png` | 3s | Static Top-Down Rig · Real-time | ☐ Pending KF | `SH24.mp4` |
-| **SH25** | `28W` | **`Start + End`** | `SH25_start.png` → `SH25_end.png` | 3s | Static Ground Plate · Real-time | ☐ Pending KF | `SH25.mp4` |
-| **SH26** | `28X` | **`Start + End`** | `SH26_start.png` → `SH26_end.png` | 4s | Locked-Off Top-Down Rig · **Total Stillness** | ☐ Pending KF | `SH26.mp4` |
+| **SH24** | `28V` | **`Start + End`** | `SH24_start.png` → `SH24_end.png` | 3s | Static Top-Down Rig · Real-time | ☑ **Ready Now** | `SH24.mp4` |
+| **SH25** | `28W` | **`Start + End`** | `SH25_start.png` → `SH25_end.png` | 3s | Static Ground Plate · Real-time | ☑ **Ready Now** | `SH25.mp4` |
+| **SH26** | `28X` | **`Start + End`** | `SH26_start.png` → `SH26_end.png` | 4s | Locked-Off Top-Down Rig · **Total Stillness** | ☑ **Ready Now** | `SH26.mp4` |
 
 ---
 
@@ -174,41 +174,40 @@
 
 ## Beat 4 — Blind Stumble, Rolling Pipe Slip, Pipe Avalanche & Silence (`SH21`–`SH26`)
 
-### SH21 (`28S`) — Blinded Raju POV Staggering Right Toward Collapsing Stack (`Start-Only` · 3s)
+### SH21 (`28S`) — Blinded Raju POV Staggering Right Toward Disoriented Stack & Fallen Bloom (`Start-Only` · 3s)
 - **Input:** `assets/keyframes/SH21_start.png`
 - **Motion Prompt:**
-  > Unsteady, disoriented eye-level handheld subjective Raju POV stumbling clumsily forward toward screen-right through a choking, heavily defocused golden-amber cloud of airborne dust. Heavy watery lens blur, shaky uneven footsteps, and blinding amber sodium-vapor glare distort the looming dark silhouette of the unstable towering steel pipe stack growing closer ahead on screen-right. Visceral disorientation, 35mm film grain.
+  > Unsteady, disoriented eye-level handheld subjective Raju POV stumbling clumsily forward toward screen-right through a choking, heavily defocused golden-amber cloud of airborne dust. Heavy watery lens blur, shaky uneven footsteps, and blinding amber sodium-vapor glare distort the disoriented, jackknifed steel pipe stack, the massive fallen rectangular steel bloom resting diagonally from the top of the stack down onto the floor, and two loose dark cylindrical floor pipes growing closer ahead on bottom-left. Visceral disorientation, zero sparks, 35mm film grain.
 
 ### SH22 (`28T`) — Raju's Chappal Steps Onto Rolling Steel Pipe (`Start-Only` · 2s)
 - **Input:** `assets/keyframes/SH22_start.png`
 - **Motion Prompt:**
-  > Locked-off 85mm floor-level static ground-plate shot in sharp real time. Raju's bare dusty foot in his worn brown Indian leather chappal plants down squarely onto the curved top of a loose heavy 25cm cylindrical steel pipe on the concrete floor; the smooth dusty steel pipe instantly shoots forward across the gritty concrete while Raju's unprotected foot and ankle slip violently sideways out from under him in a puff of floor grit. Crisp realistic physics, 35mm film grain.
+  > Locked-off 85mm floor-level static ground-plate shot in sharp real time. Raju's bare dusty foot in his worn dark-brown Indian leather chappal plants down squarely onto the curved top of a loose heavy 25cm cylindrical steel pipe on the concrete floor; the smooth dusty steel pipe instantly shoots forward across the gritty concrete while Raju's unprotected foot and ankle slip violently sideways out from under him in a puff of floor grit. Crisp realistic physics, zero sparks, 35mm film grain.
 
 ### SH23 (`28U`) — Raju Slips Backward as Pipe Stack Cascades (`Start-Only` · 2s)
 - **Input:** `assets/keyframes/SH23_start.png`
 - **Motion Prompt:**
-  > Locked-off 35mm wide profile tripod shot in brutal real time through thick amber-lit dust. In foreground center-left, Raju's feet fly out from under him off the rolling steel pipe as his body pitches violently backward toward the concrete floor, arms flailing upward in shock. Simultaneously behind him on screen-right, the towering 3m+ steel pipe stack gives way and heavy dark 25cm hollow steel pipes begin cascading and pouring down the slope straight toward his falling body. Heavy realistic weight and dust, 35mm film grain.
+  > Locked-off 35mm wide profile tripod shot in brutal real time through thick amber-lit dust. On far screen-left, the full-PPE Hero Rigger stays safely clear behind the low left steel stacks. In foreground center-left, zero-PPE Raju's feet fly out from under him off the rolling 25cm steel pipe as his body pitches violently backward toward the concrete floor, arms flailing upward in shock. Simultaneously on screen-right behind the resting fallen steel bloom, the disrupted 3m+ steel pipe stack breaks loose and heavy dark 25cm hollow steel pipes cascade and pour down the slope straight toward his falling body. Heavy realistic weight and dust, zero sparks, 35mm film grain.
 
-### SH24 (`28V`) — Overhead Top-Down: Steel Pipes Rain Across Raju (`Start + End` · 3s)
+### SH24 (`28V`) — Overhead Top-Down: Steel Pipes Crash Across Raju (`Start + End` · 3s)
 - **Inputs:** `assets/keyframes/SH24_start.png` → `assets/keyframes/SH24_end.png`
 - **Motion Prompt:**
-  > Locked-off 24mm 90-degree directly overhead top-down static rig in brutal real time. Across the soot-streaked concrete floor, an avalanche of heavy dark 25cm cylindrical steel pipes rolls and crashes rapidly in from screen-right directly across sprawled Raju, striking and pinning his legs, lower torso, and arm beneath heavy clattering steel pipes in sharp bursts of golden-amber floor dust. Raju's bare head and upper chest jerk sideways grimacing in agony, trapped under the immense weight. Grounded realistic cinema depiction without gratuitous gore, 35mm film grain.
+  > Locked-off 24mm 90-degree directly overhead top-down static rig in brutal real time. Across the soot-streaked concrete floor, an avalanche of heavy dark 25cm cylindrical steel pipes rolls and crashes rapidly in from screen-right directly across sprawled zero-PPE Raju, pinning his upper/left forearm and hand, crushing across his lower/right leg, and striking against his bare unprotected head in sharp bursts of golden-amber floor dust while his free lower right arm clutches his chest and his face grimaces tightly in agonizing pain. Grounded realistic Indian cinema depiction without gratuitous gore, zero sparks, 35mm film grain.
 
 ### SH25 (`28W`) — Floor-Level Profile: Rolling Pipe Strikes Raju's Bare Head (`Start + End` · 3s)
 - **Inputs:** `assets/keyframes/SH25_start.png` → `assets/keyframes/SH25_end.png`
 - **Motion Prompt:**
-  > Locked-off 50mm floor-level static ground-plate shot in real time. Trapped on the concrete floor on screen-left, Raju screams in pain and looks sharply right in sudden dread as a single heavy dark 25cm hollow cylindrical steel pipe rolls rapidly along the dusty concrete floor from screen-right straight into frame and strikes squarely against his bare unprotected head with a sharp puff of golden-amber floor dust; Raju's eyes immediately slam shut and his head drops limp against the concrete losing consciousness. Restrained, grounded Indian cinema realism without graphic gore, 35mm film grain.
+  > Locked-off 50mm floor-level static ground-plate shot in real time. Trapped strictly **flat on his back** on the concrete floor on screen-left (chest and chin facing upward, ear resting low on the concrete — body stays pinned flat on his back without turning over), Raju screams in pain and dread as a single heavy dark 25cm hollow cylindrical steel pipe rolls sideways rapidly along the dusty concrete floor from screen-right and strikes squarely against his bare unprotected head in a sharp burst of golden-amber floor dust; Raju's eyes immediately slam shut and his jaw goes slack losing consciousness. Restrained, grounded Indian cinema realism without graphic gore, zero sparks, 35mm film grain.
 
 ### SH26 (`28X`) — Locked-Off Overhead Top-Down: Total Silence & Settling Dust (`Start + End` · 4s)
 - **Inputs:** `assets/keyframes/SH26_start.png` → `assets/keyframes/SH26_end.png`
 - **Motion Prompt:**
-  > Strictly locked-off 24mm 90-degree overhead top-down static camera, **zero camera movement, zero movement in Raju or the heavy steel pipes**. Total eerie stillness across four quiet seconds: only the dense cloud of golden-amber backlit industrial dust drifts slowly downward and gently settles over the scattered heavy steel pipes and motionless, unconscious Raju lying on the concrete floor, holding the devastating final image cleanly for a sharp Smash Cut. Somber, haunting 35mm Indian cinema realism.
+  > Strictly locked-off 24mm 90-degree overhead top-down static camera, **zero camera movement, zero movement in unconscious Raju (eyes shut, free right arm limp on floor, left arm & right leg pinned) or any of the heavy steel pipes**. Total eerie stillness across four quiet seconds: only the dense cloud of golden-amber backlit industrial dust drifts slowly downward and settles completely onto the gritty concrete floor, revealing the stark, heartbreaking final image cleanly for a sharp Smash Cut to Scene 29 (Hospital Ward). Somber, haunting 35mm Indian cinema realism.
 
 ---
 
 ## Stage 4 → Stage 5 Handoff Checklist
-- [ ] User reviews & approves `prompts/motion.md`
-- [ ] Generate I2V clips for **Ready Now** shots (`SH01.mp4` – `SH23.mp4`) and place in `preViz/assets/clips/`
-- [ ] Finish remaining Stage 3 keyframes (`SH24_start.png` – `SH26_end.png`, 6 frames) via Flash-app Prompt Cards / Python VFX pipeline / built-in image quota after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**
-- [ ] Generate remaining I2V clips (`SH24.mp4` – `SH26.mp4`) into `preViz/assets/clips/`
+- [x] Complete all Stage 3 keyframes (`SH01_start.png` – `SH26_end.png`, **`36 / 36` Approved & Locked!**)
+- [ ] User reviews & approves `prompts/motion.md` (Stage 4 sign-off)
+- [ ] Generate I2V video clips for all 26 shots (`SH01.mp4` – `SH26.mp4`) using Veo / Kling / Runway / Luma and place in `preViz/assets/clips/` *(or build an instant **Keyframe Storyboard Animatic v0** right now with FFmpeg + scratch SFX!)*
 - [ ] Proceed to **Stage 5** — scratch SFX audio + FFmpeg assembly (`output/animatic_v1.mp4` & `output/animatic_v1_crew_burnin.mp4`)

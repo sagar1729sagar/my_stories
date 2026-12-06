@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-12-03  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 IN PROGRESS (`30 / 36` Approved — `SH01_start.png` through `SH23_start.png` Locked; only `6` Beat 4 frames remaining: `SH24`–`SH26` Start/End pairs, ONE-BY-ONE review mode)**; **Stage 4 (`prompts/motion.md`) DRAFTED & Awaiting Review (`SH01`–`SH23` Ready Now)**.  
-**Immediate Next Action on Resume:** Continue Stage 3 **ONE BY ONE** in **Beat 4** with **`SH24_start.png`** (`31 / 36` — `28V`: 24mm 90° overhead top-down shot of zero-PPE Raju sprawled flat on his back on the concrete floor as heavy 25cm hollow steel pipes roll and crash in from screen-right) via Flash-app Prompt Card / cleanup (or built-in `generate_image` after **Sat Dec 5, 2026 ~9:31 AM PST / ~11:01 PM IST**). *(Also review & approve `preViz/prompts/motion.md` whenever ready.)*
+**Last Updated:** 2026-12-06  
+**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 COMPLETE (`36 / 36` Storyboard Keyframes Approved & Locked — `SH01_start.png` through `SH26_end.png`)**; **Stage 4 (`prompts/motion.md` — ALL `26 / 26` shots Ready Now!) DRAFTED & Awaiting User Review**; **Stage 5 (Animatic Assembly) Ready to Start**.  
+**Immediate Next Action on Resume:** Review & approve [`preViz/prompts/motion.md`](file:///home/antigravity/sagar1729sagar/my_stories/safety_short_film_telugu/preViz/prompts/motion.md) (Stage 4), then choose between: (A) assembling an instant **Keyframe Storyboard Animatic (`output/animatic_storyboard_v0.mp4` + crew burn-in + scratch SFX)** via FFmpeg right now, and/or (B) generating I2V video clips (`assets/clips/SH01.mp4`–`SH26.mp4`) using Veo / Kling / Runway / Luma and stitching the final full-motion **`output/animatic_v1.mp4`** in Stage 5!
 
 ---
 
@@ -79,9 +79,11 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | **`SH21_start.png`** — Unsteady eye-level subjective Blinded Raju POV through tear-blur & golden-amber dust haze showing visibly disoriented/jackknifed steel pipes, the fallen 3D steel bloom resting from the top of the disrupted stack down onto the floor (`SH19_end` continuity), and two loose rolling floor pipes ahead (`1376×768` PNG via `tools/vfx_sh21_blinded_pov.py`) | `preViz/assets/keyframes/SH21_start.png` | ☑ **Approved & Locked (`28 / 36`)** |
 | **Stage 3** | **`SH22_start.png`** — 85mm floor-level profile ECU of Raju's bare dusty right foot in worn dark-brown Indian leather chappal stepping onto & slipping off a loose rolling 25cm hollow steel pipe (`1376×768` PNG, bottom-right watermark removed) | `preViz/assets/keyframes/SH22_start.png` | ☑ **Approved & Locked (`29 / 36`)** |
 | **Stage 3** | **`SH23_start.png`** — Exact `LOC_02` wide master axis continuation of `SH19_end.png`: zero-PPE Raju mid-slip backward off loose rolling 25cm pipe as disrupted right pipe stack cascades down toward him, fallen steel bloom resting on right, full-PPE Hero Rigger safe on far screen-left (`1376×768` PNG, uncropped, bottom-right watermark pixel-restored) | `preViz/assets/keyframes/SH23_start.png` | ☑ **Approved & Locked (`30 / 36`)** |
-| **Stage 3** | Python VFX & cleanup utilities (Pillow-only watermark removal, 16:9 plate alignment, 3D perspective VFX compositing for `SH16`–`SH19`, `SH21`) | `preViz/tools/clean_keyframe.py`, `vfx_sh16_foreground_bloom.py`, `vfx_sh17_second_sling.py`, `vfx_sh18_bloom_impact.py`, `vfx_sh19_bloom_crash.py`, `vfx_sh21_blinded_pov.py` | ☑ **Done** |
-| **Stage 3** | **Remaining Beat 4 Keyframes (`SH24_start`–`SH26_end`)** — `6` frames remaining (**one-by-one mode**), starting with **`SH24_start.png`** | `preViz/assets/keyframes/SH24_start.png` … `SH26_end.png` | ☐ **Next Up (`SH24_start`)** |
-| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26`, `SH01`–`SH23` ready for I2V now!) | `preViz/prompts/motion.md` | ⏳ **Drafted (Awaiting Review)** |
+| **Stage 3** | **`SH24_start.png` & `SH24_end.png`** — Locked 90° overhead top-down pair: zero-PPE Raju sprawled over loose pipe → heavy 25cm steel pipes crashing across & pinning his **left forearm/hand**, crushing his **right leg**, and striking his **bare head** (restrained forehead bruise/scrape) matching Scene 29 hospital injuries (`1376×768` PNGs via `tools/vfx_sh24_end_impacts.py`) | `preViz/assets/keyframes/SH24_start.png`, `SH24_end.png` | ☑ **Approved & Locked (`32 / 36`)** |
+| **Stage 3** | **`SH25_start.png` & `SH25_end.png`** — Locked 50mm floor-level profile CU: trapped Raju strictly **flat on his back** screaming in dread → sideways-rolling 25cm hollow steel pipe slamming into his bare head in a golden-amber dust burst knocking him unconscious, with bokeh continuity of disoriented stack & resting bloom behind (`1376×768` PNGs) | `preViz/assets/keyframes/SH25_start.png`, `SH25_end.png` | ☑ **Approved & Locked (`34 / 36`)** |
+| **Stage 3** | **`SH26_start.png` & `SH26_end.png`** — Strictly pixel-locked 90° overhead 4-second final hold: motionless unconscious Raju (eyes shut, free right arm limp on floor, left arm & right leg pinned, head pipe beside bare bruised head) as thick suspended golden-amber dust settles completely onto the floor before Smash Cut to Scene 29 (`1376×768` PNGs via `tools/vfx_sh26_settling_dust.py`) | `preViz/assets/keyframes/SH26_start.png`, `SH26_end.png` | ☑ **Approved & Locked (`36 / 36` · STAGE 3 COMPLETE!)** |
+| **Stage 3** | Python VFX & cleanup utilities (Pillow-only watermark removal, 16:9 plate alignment, 3D perspective & impact VFX compositing for `SH16`–`SH19`, `SH21`, `SH24`, `SH26`) | `preViz/tools/clean_keyframe.py`, `vfx_sh16_foreground_bloom.py`, `vfx_sh17_second_sling.py`, `vfx_sh18_bloom_impact.py`, `vfx_sh19_bloom_crash.py`, `vfx_sh21_blinded_pov.py`, `vfx_sh24_end_impacts.py`, `vfx_sh26_settling_dust.py` | ☑ **Done** |
+| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26` — **ALL `26 / 26` shots Ready Now!**) | `preViz/prompts/motion.md` | ⏳ **Ready for Review & Approval** |
 
 ---
 
@@ -112,21 +114,21 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 2. ☑ **Beat 1 (`SH01_start.png`–`SH09_start.png`):** All 9 opening keyframes approved & locked (`1376×768` PNGs).
 3. ☑ **Beat 2 (`SH10_start.png`–`SH16_start.png`):** All 11 keyframes approved & locked (`1376×768` PNGs).
 4. ☑ **Beat 3 (`SH17_start.png`–`SH20_start.png`):** All 7 Beat 3 keyframes approved & locked (`27 / 36`).
-5. ⏳ **Beat 4 (`SH21_start.png`–`SH26_end.png`):** `SH21_start`, `SH22_start`, and `SH23_start` approved & locked (**`30 / 36` complete**). **Only `6` keyframes remaining (`SH24`–`SH26` Start/End pairs) ONE BY ONE**, starting with **`SH24_start.png`** (`31 / 36`).
+5. ☑ **Beat 4 (`SH21_start.png`–`SH26_end.png`):** All 9 Beat 4 keyframes approved & locked (**`36 / 36` — STAGE 3 100% COMPLETE!**).
 
 ---
 
-### C. Stage 4 — Image-to-Video (I2V) Motion Prompts (`prompts/motion.md` → `assets/clips/`) ← **READY FOR REVIEW NOW**
-1. ☑ Draft `prompts/motion.md` with concise, physically grounded 2–4s motion prompts for all 26 shots (`SH01`–`SH26`), flagging **Start-only** vs **Start + End Frame interpolation**, 120fps slow-mo beats (`SH11`, `SH12`), and real-time handheld snap-back (`SH14`).
-2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, `SH01`–`SH23` can be rendered immediately into `assets/clips/SH01.mp4` … `SH23.mp4` while finishing keyframes `SH24_start`–`SH26_end`.
+### C. Stage 4 — Image-to-Video (I2V) Motion Prompts (`prompts/motion.md` → `assets/clips/`) ← **NEXT UP FOR REVIEW & APPROVAL**
+1. ☑ Draft & sync `prompts/motion.md` with concise, physically grounded 2–4s motion prompts for all 26 shots (`SH01`–`SH26`), flagging **Start-only (16 shots)** vs **Start + End Frame interpolation (10 shots)**, 120fps slow-mo beats (`SH11`, `SH12`), real-time handheld snap-back (`SH14`), exact medical injury continuity (`SH24`), flat-on-back posture lock (`SH25`), and dead-still settling dust (`SH26`).
+2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, ALL 26 shots (`SH01.mp4`–`SH26.mp4`) are ready to render via Veo / Kling / Runway / Luma into `preViz/assets/clips/`.
 
 ---
 
 ### D. Stage 5 — Scratch Audio & Animatic Assembly (`assets/audio/` → `output/animatic_v1.mp4`)
-1. Prepare scratch SFX / sound-design timeline (`assets/audio/`): industrial bay drone → crane hum → sharp metallic **SNAP** (`SH10`) → muffled slow-mo dread (`SH11`–`SH12`) → shove/tackle thud (`SH14`/`SH16`) → 2nd **SNAP** (`SH17`) → pipe stack crash & displaced pipes (`SH18`) → deafening **THUD** (`SH19`) → clattering pipes & cry (`SH24`–`SH25`) → **total silence** (`SH26` hold before Smash Cut to Scene 29 Hospital Ward).
-2. Use **FFmpeg** to normalize resolution (`1920×1080`, 24fps), trim clips to exact rhythm (~72s), mix scratch audio, and export:
+1. **Optional Fast Preview (Available Immediately!):** Build a **Storyboard Animatic (`output/animatic_storyboard_v0.mp4` + `output/animatic_storyboard_v0_crew_burnin.mp4`)** right now using FFmpeg from our 36 locked keyframes (gentle Ken Burns pans/crossfades across paired Start→End shots + synthesized scratch industrial SFX & timing holds) so the director can watch the full ~72-second rhythm & pacing BEFORE spending I2V video credits!
+2. **Full Motion Animatic (`output/animatic_v1.mp4`):** Once the 26 I2V video clips (`assets/clips/SH01.mp4`–`SH26.mp4`) are placed in `preViz/assets/clips/`, use FFmpeg to normalize resolution (`1920×1080`, 24fps), trim to exact rhythm (~72s), mix scratch SFX/ambient audio (`assets/audio/`), and export:
    - `output/animatic_v1.mp4` (clean watchable cut)
-   - `output/animatic_v1_crew_burnin.mp4` (optional on-set reference with burned-in `SH## / 28#`, lens/rig, and `LIVE-ACTION / COMPOSITE / CGI` tags)
+   - `output/animatic_v1_crew_burnin.mp4` (on-set crew reference with burned-in `SH## / 28#`, lens/rig, and `LIVE-ACTION / COMPOSITE / CGI` tags)
 
 ---
 
@@ -134,4 +136,4 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 
 Start a fresh conversation connected to `sagar1729sagar/my_stories` and paste this:
 
-> Read `safety_short_film_telugu/preViz/PROGRESS_AND_RESUME_GUIDE.md`, `safety_short_film_telugu/preViz/pre_viz_director_agent_instructions.md`, `safety_short_film_telugu/preViz/prompts/keyframes.md`, and `safety_short_film_telugu/preViz/prompts/motion.md`. All 8 Stage 2 visual anchors and `SH01_start.png`–`SH23_start.png` (`30 / 36` keyframes — Beats 1–3 complete, Beat 4 through `SH23_start` locked) are approved & locked. Continue Stage 3 **ONE BY ONE** starting with **`SH24_start.png`** (`31 / 36` — `28V`: 24mm 90° overhead top-down shot of zero-PPE Raju sprawled flat on his back on the concrete floor as heavy 25cm hollow steel pipes roll and crash in from screen-right). Tell me what it is for first, and wait for my approval before locking and moving to `SH24_end.png`.
+> Read `safety_short_film_telugu/preViz/PROGRESS_AND_RESUME_GUIDE.md`, `safety_short_film_telugu/preViz/pre_viz_director_agent_instructions.md`, and `safety_short_film_telugu/preViz/prompts/motion.md`. Stages 1–3 are 100% COMPLETE (all 8 Stage 2 anchors and all 36/36 Stage 3 storyboard keyframes `SH01_start.png`–`SH26_end.png` are approved & locked). Let's proceed with Stage 4 (`prompts/motion.md` review & I2V clip generation) and Stage 5 (scratch SFX + FFmpeg animatic assembly into `output/animatic_v1.mp4`).

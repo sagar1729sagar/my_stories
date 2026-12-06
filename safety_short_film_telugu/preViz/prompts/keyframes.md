@@ -68,12 +68,12 @@
 | 28 | `SH21_start.png` | `SH21` (`28S`) | Live-Action | `CGI_03`, `SH12_start`, `SH10_end` *(Python VFX)* | ☑ Approved |
 | 29 | `SH22_start.png` | `SH22` (`28T`) | Live-Action | `SH08_start`, `CGI_03`, `CHAR_01` *(cleaned to 1376×768)* | ☑ Approved |
 | 30 | `SH23_start.png` | `SH23` (`28U`) | Composite | `SH19_end`, `CHAR_01`, `CGI_03` *(uncropped, watermark removed to 1376×768)* | ☑ Approved |
-| 31 | `SH24_start.png` | `SH24` (`28V`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
-| 32 | `SH24_end.png` | `SH24` (`28V`) | Composite | `SH24_start`, `CHAR_01`, `CGI_03` | ☐ Pending |
-| 33 | `SH25_start.png` | `SH25` (`28W`) | Composite | `CHAR_01`, `CGI_03`, `LOC_02` | ☐ Pending |
-| 34 | `SH25_end.png` | `SH25` (`28W`) | Composite | `SH25_start`, `CHAR_01`, `CGI_03` | ☐ Pending |
-| 35 | `SH26_start.png` | `SH26` (`28X`) | Live-Action | `SH24_end`, `CHAR_01`, `CGI_03` | ☐ Pending |
-| 36 | `SH26_end.png` | `SH26` (`28X`) | Live-Action | `SH26_start`, `CHAR_01` | ☐ Pending |
+| 31 | `SH24_start.png` | `SH24` (`28V`) | Composite | `CHAR_01`, `CGI_03`, `SH23_start` | ☑ Approved |
+| 32 | `SH24_end.png` | `SH24` (`28V`) | Composite | `SH24_start`, `CHAR_01`, `CGI_03` *(+ Python VFX `vfx_sh24_end_impacts.py`)* | ☑ Approved |
+| 33 | `SH25_start.png` | `SH25` (`28W`) | Composite | `CHAR_01`, `SH24_end`, `CGI_03` *(+ bokeh disoriented stack)* | ☑ Approved |
+| 34 | `SH25_end.png` | `SH25` (`28W`) | Composite | `SH25_start`, `SH24_end` *(flat-on-back posture lock)* | ☑ Approved |
+| 35 | `SH26_start.png` | `SH26` (`28X`) | Live-Action | `SH24_end`, `SH25_end` *(+ Python VFX `vfx_sh26_settling_dust.py`)* | ☑ Approved |
+| 36 | `SH26_end.png` | `SH26` (`28X`) | Live-Action | `SH26_start` *(locked dust-cleared stillness)* | ☑ Approved |
 
 ---
 
