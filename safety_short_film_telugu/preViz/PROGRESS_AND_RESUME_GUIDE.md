@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
-**Last Updated:** 2026-12-06  
-**Current Status:** **Stage 2 COMPLETE (`8 / 8` Anchors Locked)**; **Stage 3 COMPLETE (`36 / 36` Storyboard Keyframes Approved & Locked — `SH01_start.png` through `SH26_end.png`)**; **Stage 4 (`prompts/motion.md` — ALL `26 / 26` shots Ready Now!) DRAFTED & Awaiting User Review**; **Stage 5 (Animatic Assembly) Ready to Start**.  
-**Immediate Next Action on Resume:** Review & approve [`preViz/prompts/motion.md`](file:///home/antigravity/sagar1729sagar/my_stories/safety_short_film_telugu/preViz/prompts/motion.md) (Stage 4), then choose between: (A) assembling an instant **Keyframe Storyboard Animatic (`output/animatic_storyboard_v0.mp4` + crew burn-in + scratch SFX)** via FFmpeg right now, and/or (B) generating I2V video clips (`assets/clips/SH01.mp4`–`SH26.mp4`) using Veo / Kling / Runway / Luma and stitching the final full-motion **`output/animatic_v1.mp4`** in Stage 5!
+**Last Updated:** 2026-12-07  
+**Current Status:** **Stages 0–3 COMPLETE** (`8 / 8` Anchors Locked, `36 / 36` Storyboard Keyframes Locked); **Stage 5 (`v0` Storyboard Animatic)** Built & Ready to Watch; **Stage 4 (I2V Clip Generation via Google Flow `Gemini Omni`) IN PROGRESS — `2 / 26` Clips Generated & Approved (`SH01.mp4`, `SH05.mp4`)**!  
+**Immediate Next Action on Resume:** Generate the remaining **7 Beat 1 clips (`SH02`, `SH03`, `SH04`, `SH06`, `SH07`, `SH08`, `SH09`)** in **Google Flow (`Gemini Omni`)** using [`preViz/prompts/google_flow_cards.md`](file:///D:/my_stories/safety_short_film_telugu/preViz/prompts/google_flow_cards.md) and save them into `preViz/assets/clips/` (`SH02.mp4` … `SH09.mp4`). Then inspect Beat 1, build the batch **Gemini watermark cleaner (`preViz/tools/clean_clip.py`)** preserving native AAC audio, and stitch a **Beat 1 hybrid preview** before generating Beats 2–4 (`SH10`–`SH26`).
 
 ---
 
@@ -83,7 +83,9 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 | **Stage 3** | **`SH25_start.png` & `SH25_end.png`** — Locked 50mm floor-level profile CU: trapped Raju strictly **flat on his back** screaming in dread → sideways-rolling 25cm hollow steel pipe slamming into his bare head in a golden-amber dust burst knocking him unconscious, with bokeh continuity of disoriented stack & resting bloom behind (`1376×768` PNGs) | `preViz/assets/keyframes/SH25_start.png`, `SH25_end.png` | ☑ **Approved & Locked (`34 / 36`)** |
 | **Stage 3** | **`SH26_start.png` & `SH26_end.png`** — Strictly pixel-locked 90° overhead 4-second final hold: motionless unconscious Raju (eyes shut, free right arm limp on floor, left arm & right leg pinned, head pipe beside bare bruised head) as thick suspended golden-amber dust settles completely onto the floor before Smash Cut to Scene 29 (`1376×768` PNGs via `tools/vfx_sh26_settling_dust.py`) | `preViz/assets/keyframes/SH26_start.png`, `SH26_end.png` | ☑ **Approved & Locked (`36 / 36` · STAGE 3 COMPLETE!)** |
 | **Stage 3** | Python VFX & cleanup utilities (Pillow-only watermark removal, 16:9 plate alignment, 3D perspective & impact VFX compositing for `SH16`–`SH19`, `SH21`, `SH24`, `SH26`) | `preViz/tools/clean_keyframe.py`, `vfx_sh16_foreground_bloom.py`, `vfx_sh17_second_sling.py`, `vfx_sh18_bloom_impact.py`, `vfx_sh19_bloom_crash.py`, `vfx_sh21_blinded_pov.py`, `vfx_sh24_end_impacts.py`, `vfx_sh26_settling_dust.py` | ☑ **Done** |
-| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26` — **ALL `26 / 26` shots Ready Now!**) | `preViz/prompts/motion.md` | ⏳ **Ready for Review & Approval** |
+| **Stage 4** | Master I2V Motion Prompts (`SH01`–`SH26` — ALL `26 / 26` shots) | `preViz/prompts/motion.md` | ☑ **Approved & Active** |
+| **Stage 4** | Google Flow (`Gemini Omni`) Copy-Paste Production Guide (`SH01`–`SH26` + Omni settings & conversational fix cheat sheet) | `preViz/prompts/google_flow_cards.md` | ☑ **Updated for Gemini Omni** |
+| **Stage 4** | **I2V Test Clips (`SH01.mp4`, `SH05.mp4`)** — Native `1920×1080`, `24fps`, `4.96s`, with native AAC audio (generated via Google Flow `Gemini Omni`; fixed `73×70 px` bottom-right sparkle watermark verified cleanly removable in Python) | `preViz/assets/clips/SH01.mp4`, `SH05.mp4` | ☑ **Approved (`2 / 26` Clips Done)** |
 | **Stage 5 (v0)** | **Keyframe Storyboard Animatic (`v0`, `1920×1080`, `24fps`, `72.8s`) + Timed Scratch Industrial SFX** (clean director cut + on-set crew burn-in cut + reusable FFmpeg builder script) | `preViz/output/animatic_storyboard_v0.mp4`, `animatic_storyboard_v0_crew_burnin.mp4`, `assets/audio/scene28_scratch_sfx.wav`, `tools/build_storyboard_animatic.py` | ☑ **Done (Ready to Watch)** |
 
 ---
@@ -119,15 +121,21 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 
 ---
 
-### C. Stage 4 — Image-to-Video (I2V) Motion Prompts (`prompts/motion.md` → `assets/clips/`) ← **NEXT UP FOR REVIEW & APPROVAL**
-1. ☑ Draft & sync `prompts/motion.md` with concise, physically grounded 2–4s motion prompts for all 26 shots (`SH01`–`SH26`), flagging **Start-only (16 shots)** vs **Start + End Frame interpolation (10 shots)**, 120fps slow-mo beats (`SH11`, `SH12`), real-time handheld snap-back (`SH14`), exact medical injury continuity (`SH24`), flat-on-back posture lock (`SH25`), and dead-still settling dust (`SH26`).
-2. ⏳ **User review & approval of `prompts/motion.md`** — once approved, ALL 26 shots (`SH01.mp4`–`SH26.mp4`) are ready to render via Veo / Kling / Runway / Luma into `preViz/assets/clips/`.
+### C. Stage 4 — Image-to-Video (I2V) Clip Generation (`prompts/google_flow_cards.md` → `assets/clips/`) ← **IN PROGRESS (`2 / 26` CLIPS APPROVED)**
+1. ☑ Drafted & synced `prompts/motion.md` and `prompts/google_flow_cards.md` (updated for **Google Flow `Gemini Omni`**, which replaced Veo in Flow).
+2. ☑ **2-Shot Starter Test Approved (`SH01.mp4` + `SH05.mp4`):**
+   - `SH01.mp4` (`1920×1080`, `24fps`, `4.96s`, AAC audio): Rock-steady high gantry shot, smooth crane traverse, single Hero Rigger signaling — **Approved**.
+   - `SH05.mp4` (`1920×1080`, `24fps`, `4.96s`, AAC audio): Smooth Steadicam forward follow, Raju walking naturally in bare head + worn brown leather chappals, high bloom overhead, single Hero Rigger on right — **Approved**.
+   - **Programmatic Watermark Removal Verified:** Gemini Omni places a fixed `73×70 px` semi-transparent sparkle (`~29%` white alpha) at `x=1703..1776, y=866..936` on every `1920×1080` clip. Tested & verified clean removal via Python (`OpenCV` + `numpy`): tone-matched clean keyframe patch for static-camera shots (`21/26`) and symmetrized inverse alpha-blending + thin rim inpaint for moving-camera shots (`SH02`, `SH04`, `SH05`, `SH14`, `SH21`). Deferred to a single batch pass (`preViz/tools/clean_clip.py`) with `imageio-ffmpeg` / `ffmpeg` to preserve native AAC audio without double-encoding.
+3. ⏳ **Remaining Beat 1 Clips (`7` shots — All Start-Frame ONLY):** Generate `SH02.mp4`, `SH03.mp4`, `SH04.mp4`, `SH06.mp4`, `SH07.mp4`, `SH08.mp4`, `SH09.mp4` in Google Flow (`Gemini Omni`) and save into `preViz/assets/clips/`.
+4. ⏳ **Beats 2–4 Clips (`17` shots — includes all `10` Start + End Frame pairs):** Generate `SH10.mp4`–`SH26.mp4` after verifying the Beat 1 hybrid preview.
 
 ---
 
-### D. Stage 5 — Scratch Audio & Animatic Assembly (`assets/audio/` → `output/animatic_v1.mp4`)
-1. **Optional Fast Preview (Available Immediately!):** Build a **Storyboard Animatic (`output/animatic_storyboard_v0.mp4` + `output/animatic_storyboard_v0_crew_burnin.mp4`)** right now using FFmpeg from our 36 locked keyframes (gentle Ken Burns pans/crossfades across paired Start→End shots + synthesized scratch industrial SFX & timing holds) so the director can watch the full ~72-second rhythm & pacing BEFORE spending I2V video credits!
-2. **Full Motion Animatic (`output/animatic_v1.mp4`):** Once the 26 I2V video clips (`assets/clips/SH01.mp4`–`SH26.mp4`) are placed in `preViz/assets/clips/`, use FFmpeg to normalize resolution (`1920×1080`, 24fps), trim to exact rhythm (~72s), mix scratch SFX/ambient audio (`assets/audio/`), and export:
+### D. Stage 5 — Watermark Cleanup, Audio Mix & Animatic Assembly (`assets/clips/` → `output/animatic_v1.mp4`)
+1. ☑ **Storyboard Animatic (`v0`):** Already built (`output/animatic_storyboard_v0.mp4` + `output/animatic_storyboard_v0_crew_burnin.mp4`, `72.8s`).
+2. ⏳ **Batch Watermark Cleanup + Beat 1 Hybrid Preview:** Once Beat 1 (`SH01`–`SH09`) is complete, install `imageio-ffmpeg` (since `ffmpeg` is not currently on Windows PATH), build `preViz/tools/clean_clip.py` to remove the bottom-right Gemini sparkle while preserving native AAC audio, and stitch a Beat 1 live-motion + Beats 2–4 storyboard hybrid preview to verify look & pacing.
+3. ⏳ **Full Motion Animatic (`output/animatic_v1.mp4`):** Once all 26 clips (`SH01.mp4`–`SH26.mp4`) are approved & cleaned, trim/speed-ramp to exact rhythm (`~72s`), normalize (`1920×1080`, `24fps`), blend native Omni SFX + scratch industrial SFX (`assets/audio/`), and export:
    - `output/animatic_v1.mp4` (clean watchable cut)
    - `output/animatic_v1_crew_burnin.mp4` (on-set crew reference with burned-in `SH## / 28#`, lens/rig, and `LIVE-ACTION / COMPOSITE / CGI` tags)
 
@@ -135,6 +143,6 @@ We are creating a **pre-visualization (pre-viz) animatic blueprint** for **Scene
 
 ## 5. How to Resume in a Fresh Conversation (Copy-Paste Prompt)
 
-Start a fresh conversation connected to `sagar1729sagar/my_stories` and paste this:
+Start a fresh conversation in `D:\my_stories\safety_short_film_telugu` and paste this:
 
-> Read `safety_short_film_telugu/preViz/PROGRESS_AND_RESUME_GUIDE.md`, `safety_short_film_telugu/preViz/pre_viz_director_agent_instructions.md`, and `safety_short_film_telugu/preViz/prompts/motion.md`. Stages 1–3 are 100% COMPLETE (all 8 Stage 2 anchors and all 36/36 Stage 3 storyboard keyframes `SH01_start.png`–`SH26_end.png` are approved & locked). Let's proceed with Stage 4 (`prompts/motion.md` review & I2V clip generation) and Stage 5 (scratch SFX + FFmpeg animatic assembly into `output/animatic_v1.mp4`).
+> Read `preViz/PROGRESS_AND_RESUME_GUIDE.md` and `preViz/prompts/google_flow_cards.md`. Stages 0–3 are 100% complete (`8/8` anchors, `36/36` keyframes) and `v0` storyboard animatic is built. We are in Stage 4 generating I2V clips in Google Flow (`Gemini Omni`): `SH01.mp4` and `SH05.mp4` are already generated and approved in `preViz/assets/clips/`. Let's review any new Beat 1 clips (`SH02`–`SH04`, `SH06`–`SH09`), build the programmatic bottom-right Gemini watermark cleaner (`preViz/tools/clean_clip.py`, preserving native AAC audio), and assemble our live Beat 1 hybrid preview on the way to `output/animatic_v1.mp4`.

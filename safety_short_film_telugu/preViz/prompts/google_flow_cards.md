@@ -1,26 +1,34 @@
-# Google Flow (`Veo 3.1`) Production Guide — Scene 28 (`SH01`–`SH26`)
+# Google Flow (`Gemini Omni`) Production Guide — Scene 28 (`SH01`–`SH26`)
 
-Use your **Google AI Pro** monthly Flow credits to generate all 26 clips (`SH01.mp4`–`SH26.mp4`) directly from our 36 locked keyframes.
+Use **Google Flow (`Gemini Omni`)** to generate all 26 clips (`SH01.mp4`–`SH26.mp4`) directly from our 36 locked keyframes.
 
 ---
 
 ## Step-by-Step Setup in Google Flow (Do Once Per Session)
 
-1. **Pull Latest Keyframes Locally:** Run `git pull` on your PC so all 36 locked PNGs are in:  
+1. **Keyframes Ready Locally:** All 36 locked PNGs are already in:  
    `D:\my_stories\safety_short_film_telugu\preViz\assets\keyframes\`
 2. **Open Google Flow:** Go to [labs.google/fx/tools/flow](https://labs.google/fx/tools/flow) and create a project named **`SAFETY_Scene28`**.
-3. **Switch to Video Frames Mode:** In the bottom prompt box, switch from image mode to **`Video` → `Frames`**.
-4. **Recommended Settings:**
+3. **Switch to Video Frames Mode:** In the bottom prompt box, click the model/mode selector and switch to **`Video` → `Frames`**.
+4. **Recommended Settings (`Gemini Omni`):**
    - **Aspect Ratio:** `16:9` (Landscape)
-   - **Model:** Start with **`Veo 3.1 Fast`** (saves Pro credits while giving great quality). Only re-roll with **`Veo 3.1 Quality`** on 2–3 complex hero shots (`SH11`, `SH14`, `SH18`, `SH24`, `SH25`) if needed.
-   - **Outputs per run:** `1` (or `2` only on tricky action beats so you don't burn credits fast).
-   - **Length:** Default (`8s` or shortest available) — **do not worry about length!** In Stage 5 I will trim & speed-ramp every clip in FFmpeg to our exact `2s`–`4s` rhythm.
+   - **Model:** Start with **`Omni Flash`** *(or the fastest/standard Omni video variant available — saves credits while keeping strong realism)*. Only upgrade to a higher-tier Omni quality option on complex hero shots (`SH11`, `SH14`, `SH18`, `SH24`, `SH25`) if needed.
+   - **Duration / Length:** If Omni allows picking clip duration, choose the **shortest length that covers the shot's trim target** (e.g., **`4s`–`5s`** for Beat 1, **`3s`–`4s`** for tight `Start + End` shots). Shorter lengths save credits and keep `Start → End` interpolation much tighter. If duration is fixed, don't worry — I will trim and speed-ramp every clip in Stage 5 to our exact `2s`–`4s` rhythm.
+   - **Outputs per run:** `1` *(keeps credit burn low)*.
+   - **Native Audio:** Every prompt below includes an **`Audio:`** line tailored for Omni's synchronized native audio (no music, no dialogue).
 5. **Upload & Save Naming Rule:**
-   - For **`Start-Only` (16 shots):** Drag ONLY `SH##_start.png` into **`+ Add start frame`** (leave end frame empty).
+   - For **`Start-Only` (16 shots):** Drag ONLY `SH##_start.png` into **`+ Add start frame`** *(leave End Frame empty)*.
    - For **`Start + End` (10 shots):** Drag `SH##_start.png` into **`+ Add start frame`** AND `SH##_end.png` into **`+ Add end frame`**.
    - Download the best take and save it strictly as **`SH01.mp4` … `SH26.mp4`** inside:  
      `D:\my_stories\safety_short_film_telugu\preViz\assets\clips\`
-   - **Best Rhythm:** Do **Beat 1 (`SH01`–`SH09`) first**, commit/push (or upload), and I'll swap them into our animatic so we check the live look before doing Beats 2–4!
+6. **Smart Testing Rhythm:**
+   - Run a **2-shot test (`SH01` + `SH05`)** first to verify Omni's motion style & credit burn, then finish **Beat 1 (`SH01`–`SH09`)** and tell me so I can stitch a hybrid preview before you spend credits on Beats 2–4.
+7. **Omni Conversational Fix Tip (Save Credits!):**
+   - If a clip is 90% right except one small glitch, use Flow's **conversational edit** instead of starting from scratch:
+     - *Helmet/boots glitch:* `"Keep everything identical, but remove any helmet/goggles from Raju and ensure he wears bare-footed brown Indian leather chappals."`
+     - *Extra workers glitch:* `"Keep the exact motion, but remove all extra background workers so only the single full-PPE rigger on the right walkway edge remains."`
+     - *Sparks glitch (`SH10`/`SH17`/`SH18`):* `"Remove all bright white/gold sparks and fire; replace them with dark reddish-brown rust dust only."`
+     - *Camera drift glitch:* `"Keep the camera strictly locked-off on a static tripod with zero floating camera drift."`
 
 ---
 
@@ -199,5 +207,5 @@ Strictly locked-off 24mm 90-degree overhead top-down static camera, zero camera 
 
 ## Once Your Clips Are Ready (Stage 5 Handoff)
 
-1. Save clips into `D:\my_stories\safety_short_film_telugu\preViz\assets\clips\` as `SH01.mp4` … `SH26.mp4` (you can do **Beat 1 (`SH01`–`SH09`) first** to verify!).
-2. Commit & push them to GitHub (or upload them here) and tell me **"clips are ready"** — I will build the Stage 5 FFmpeg assembly script to trim/speed-ramp every clip to exact rhythm, normalize to `1920×1080` `24fps`, blend/mix the sound design, and export your final **`animatic_v1.mp4`** & **`animatic_v1_crew_burnin.mp4`**!
+1. Save clips locally into `D:\my_stories\safety_short_film_telugu\preViz\assets\clips\` as `SH01.mp4` … `SH26.mp4` (start with **Test `SH01` + `SH05`** or **Beat 1 `SH01`–`SH09`** first!).
+2. Tell me **"clips are ready"** right here — I will trim/speed-ramp every clip to exact rhythm, normalize to `1920×1080` `24fps`, blend/mix the sound design, and export your **`animatic_v1.mp4`** & **`animatic_v1_crew_burnin.mp4`**!
