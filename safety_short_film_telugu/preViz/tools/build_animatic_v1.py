@@ -19,6 +19,7 @@ Examples:
 """
 
 import argparse
+import math
 import os
 import shutil
 import subprocess
@@ -27,6 +28,7 @@ import wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import cv2
 import numpy as np
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -46,7 +48,7 @@ SR = 48000
 #   shot_id, script_ref, beat, orig_dur_s, is_pair, layering, rig_label, action_note, move_style, xfade_cfg
 SHOTS = [
     ("SH01", "28A", "BEAT 1", 4.0, False, "LIVE-ACTION", "24mm EWS High Gantry | Static",
-     "Establish hazy sodium-vapor bloom yard; cranes left, walkway center, pipe stacks right", "slow_zoom_in", None),
+     "Establish hazy bloom yard; crane lifts steel bloom while full-PPE Rigger signals from right", "slow_zoom_in", None),
     ("SH02", "28B", "BEAT 1", 4.0, False, "LIVE-ACTION", "100mm WS Profile | Slow Pan L->R",
      "Overhead EOT cranes lift 6m steel blooms off flatbed truck toward yard", "pan_lr", None),
     ("SH03", "28C", "BEAT 1", 3.0, False, "LIVE-ACTION", "50mm MS | Static Tripod",
@@ -102,18 +104,54 @@ SHOTS = [
      "Dead silence: golden-amber dust settles over motionless unconscious Raju -> SMASH CUT Sc.29", "static", (0.45, 3.00)),
 ]
 
+# Shots excluded from the final cut (updated SH01 now covers yard establish + crane lift + Rigger signal)
+EXCLUDED_SHOTS: set[str] = {"SH02", "SH03"}
+
 # Director-approved trim windows for live-motion clips: shot_id -> (trim_start_s, trim_dur_s)
+# Final-cut rule: skip the 1st second (start at 1.0s) on standard ~5s clips;
+# 3.875s (~3.9s, exact 93f @ 24fps) for wides/actions, 3.0s (72f) for tight inserts;
+# pre-trimmed clips (< 4.0s, e.g. SH01 at 3.04s) start at 0.0s and play full 3.0s.
 LIVE_TRIMS: dict[str, tuple[float, float]] = {
-    "SH01": (0.0, 4.0),
-    "SH02": (0.0, 3.8),  # Cuts while Hero Rigger's hand is still raised
-    "SH03": (0.5, 3.0),  # Captures cleanest circling hoist hand signal
-    "SH04": (0.0, 3.0),  # Keeps dual-slung bloom & crane hook in frame throughout
-    "SH05": (0.0, 4.0),
-    "SH06": (0.5, 2.0),  # Clean walking bob; avoids faint late clink
-    "SH07": (0.3, 2.0),  # Centers calm natural blink in the 2s insert
-    "SH08": (0.5, 2.0),  # Crisp bare-footed chappal stride
-    "SH09": (0.5, 3.0),  # Bloom glides smoothly L->R directly over bare head
+    "SH01": (0.0, 3.0),    # Pre-trimmed 3.04s clip: wide establishing + crane lift + Hero Rigger signal
+    "SH04": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): dual-slung bloom & crane hook
+    "SH05": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): Raju walks casually down walkway
+    "SH06": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): bare head — no safety helmet
+    "SH07": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): updated unprotected eyes — no goggles
+    "SH08": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): worn brown leather chappals
+    "SH09": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): bloom glides over bare-headed Raju
 }
+
+
+def probe_video_duration_s(clip_path: Path) -> float:
+    """Return exact video stream duration in seconds via OpenCV frame count & FPS."""
+    cap = cv2.VideoCapture(str(clip_path))
+    if not cap.isOpened():
+        return 4.958
+    try:
+        fps = cap.get(cv2.CAP_PROP_FPS) or float(FPS)
+        n_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        return (n_frames / fps) if n_frames > 0 else 4.958
+    finally:
+        cap.release()
+
+
+def resolve_live_trim(live_path: Path, shot: tuple) -> tuple[float, float]:
+    """Resolve frame-exact (trim_start_s, dur_s) obeying the final-cut 2nd-second trim rule."""
+    sid, _, _, orig_dur_s = shot[0], shot[1], shot[2], shot[3]
+    clip_dur = probe_video_duration_s(live_path)
+    if sid in LIVE_TRIMS:
+        trim_start, target_dur = LIVE_TRIMS[sid]
+    elif clip_dur >= 4.0:
+        trim_start = 1.0
+        target_dur = 3.875 if orig_dur_s >= 3.0 else 3.0
+    else:
+        trim_start = 0.0
+        target_dur = min(clip_dur, 3.875 if orig_dur_s >= 3.0 else 3.0)
+
+    avail = max(0.25, clip_dur - trim_start)
+    clamped = min(target_dur, avail)
+    n_frames = max(1, int(math.floor(clamped * FPS + 1e-6)))
+    return trim_start, n_frames / FPS
 
 
 def get_ffmpeg_exe() -> str:
@@ -246,17 +284,18 @@ def render_live_video_segment(
         f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
         f"crop={W}:{H},fps={FPS}{hud},format=yuv420p"
     )
+    n_frames = int(round(dur * FPS))
     cmd = [
         ffmpeg_exe,
         "-y",
         "-loglevel",
         "error",
         "-ss",
-        f"{trim_start:.3f}",
+        f"{trim_start:.6f}",
         "-i",
         str(live_path),
-        "-t",
-        f"{dur:.3f}",
+        "-frames:v",
+        str(n_frames),
         "-an",
         "-vf",
         vf,
@@ -553,7 +592,12 @@ def main() -> None:
     parser.add_argument(
         "--beat1-only",
         action="store_true",
-        help="Assemble only Beat 1 (SH01-SH09) instead of the full 26-shot timeline.",
+        help="Assemble only active Beat 1 shots instead of the full timeline.",
+    )
+    parser.add_argument(
+        "--include-excluded",
+        action="store_true",
+        help="Include shots normally excluded from the final cut (SH02, SH03).",
     )
     args = parser.parse_args()
 
@@ -562,7 +606,8 @@ def main() -> None:
     clip_dir = CLIPS_RAW_DIR if args.use_raw else CLIPS_CLEAN_DIR
     scratch_pcm = load_scratch_wav()
 
-    shots_to_run = SHOTS[:9] if args.beat1_only else SHOTS
+    active_shots = [s for s in SHOTS if args.include_excluded or s[0] not in EXCLUDED_SHOTS]
+    shots_to_run = [s for s in active_shots if s[2] == "BEAT 1"] if args.beat1_only else active_shots
 
     # Compute original storyboard offsets (for exact scratch SFX slicing) & new live timeline offsets
     orig_offsets: dict[str, tuple[float, float]] = {}
@@ -580,15 +625,16 @@ def main() -> None:
         is_live = live_p.exists()
         if is_live:
             live_count += 1
-            trim_start, dur = LIVE_TRIMS.get(sid, (0.0, s[3]))
+            trim_start, dur = resolve_live_trim(live_p, s)
         else:
             trim_start, dur = 0.0, s[3]
         plan.append((s, is_live, live_p, trim_start, dur, t_new))
         t_new += dur
 
+    excl_note = "" if args.include_excluded else f" (excluding {', '.join(sorted(EXCLUDED_SHOTS))})"
     print(
-        f"Building `{args.name}`: {live_count}/{len(plan)} LIVE clips from `{clip_dir.name}/`, "
-        f"{len(plan) - live_count} storyboard fallbacks, total runtime = {t_new:.1f}s (+0.8s tail)"
+        f"Building `{args.name}`{excl_note}: {live_count}/{len(plan)} LIVE clips from `{clip_dir.name}/`, "
+        f"{len(plan) - live_count} storyboard fallbacks, total runtime = {t_new:.2f}s (+0.8s tail)"
     )
 
     out_clean = OUT_DIR / f"{args.name}.mp4"
@@ -607,7 +653,7 @@ def main() -> None:
                     ffmpeg_exe, live_p, shot, trim_start, dur, tmp_dir, True, t0, font_bold, font_mono
                 )
                 aud = extract_live_audio_pcm(ffmpeg_exe, live_p, trim_start, dur, tmp_dir, shot[0])
-                tag = "LIVE"
+                tag = f"LIVE {trim_start:.2f}s->{trim_start + dur:.2f}s"
             else:
                 c_clean = render_storyboard_video_segment(
                     ffmpeg_exe, shot, dur, tmp_dir, False, t0, font_bold, font_mono
@@ -626,7 +672,7 @@ def main() -> None:
                     fn = min(int(0.03 * SR), len(aud) // 4)
                     aud[:fn] *= np.linspace(0.0, 1.0, fn, dtype=np.float32)[:, None]
                 tag = "BOARD"
-            print(f"[{idx:02d}/{len(plan):02d}] {shot[0]} ({shot[1]}, {dur:.1f}s) [{tag}]")
+            print(f"[{idx:02d}/{len(plan):02d}] {shot[0]} ({shot[1]}, {dur:.3f}s) [{tag}]")
             return c_clean, c_crew, aud
 
         with ThreadPoolExecutor(max_workers=4) as ex:

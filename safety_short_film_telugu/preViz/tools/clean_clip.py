@@ -162,7 +162,6 @@ def clean_video_clip(
         "copy",
         "-movflags",
         "+faststart",
-        "-shortest",
         str(tmp_out),
     ]
 
