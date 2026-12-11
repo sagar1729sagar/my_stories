@@ -109,25 +109,39 @@ SHOTS = [
 # - SH22: director-excluded from final cut
 EXCLUDED_SHOTS: set[str] = {"SH02", "SH03", "SH22"}
 
+# Shots enforced as 100% pure dead silence in the final audio mix (no amplified room hiss)
+SILENT_SHOTS: set[str] = {"SH26"}
+
 # Director-approved trim windows for live-motion clips: shot_id -> (trim_start_s, trim_dur_s)
-# Final-cut rule: skip the 1st second (start at 1.0s) on standard ~5s clips;
-# 3.875s (~3.9s, exact 93f @ 24fps) for wides/actions, 3.0s (72f) for tight inserts;
-# pre-trimmed clips (< 4.0s, e.g. SH01 at 3.04s) start at 0.0s and play full 3.0s.
+# All 23 active final-cut shots (SH01, SH04-SH21, SH23-SH26) locked and frame-verified.
 LIVE_TRIMS: dict[str, tuple[float, float]] = {
+    # Beat 1 (7 active shots)
     "SH01": (0.0, 3.0),    # Pre-trimmed 3.04s clip: wide establishing + crane lift + Hero Rigger signal
     "SH04": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): dual-slung bloom & crane hook
     "SH05": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): Raju walks casually down walkway
     "SH06": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): bare head — no safety helmet
-    "SH07": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): updated unprotected eyes — no goggles
+    "SH07": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): unprotected eyes — no goggles
     "SH08": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): worn brown leather chappals
     "SH09": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): bloom glides over bare-headed Raju
-    # Beat 2 (SH10-SH15 live; SH16 pending)
+    # Beat 2 (7 active shots)
     "SH10": (0.0, 2.0),    # Pre-trimmed 2.00s macro snap: peel -> whip-SNAP + rust dust (zero sparks)
     "SH11": (1.0, 3.875),  # 4.96s slow-mo clip from 2nd second: full pendulum drop + 30 deg yaw + Rigger crouch
     "SH12": (0.0, 3.0),    # Full 3.00s Start->End slow-mo Raju POV bloom plunge
     "SH13": (0.0, 1.875),  # Cut-on-action right as Hero Rigger lunges off screen-left (trims empty tail)
     "SH14": (0.0, 3.0),    # Full 3.00s Start->End real-time rescue tackle + overhead bloom sweep
     "SH15": (0.0, 3.0),    # Full 3.00s real-time hair's-breadth near-miss pass + Raju reaction
+    "SH16": (0.0, 2.5),    # 3.00s floor skid beside crouched Rigger as 3D bloom clears right (tight cut into SH17)
+    # Beat 3 (4 active shots)
+    "SH17": (0.5, 3.0),    # 4.00s Start->End 60-deg hook 2nd sling snap: strain -> whip-SNAP + rust dust burst
+    "SH18": (0.0, 3.5),    # 4.00s Start->End 90-deg bloom drop smashing right pipe stack & displacing heavy 25cm pipes
+    "SH19": (0.0, 2.0),    # Full 2.00s Start->End seismic concrete THUD + dust wall while PPE Rigger escapes far left
+    "SH20": (0.0, 2.5),    # 3.00s dust blast into Raju's unprotected eyes -> raises dusty hand wiping face
+    # Beat 4 (5 active shots; SH22 excluded)
+    "SH21": (0.0, 3.25),   # 5.00s tear-blurred blinded POV staggering toward disoriented pipe stack & fallen bloom
+    "SH23": (0.0, 2.75),   # 3.00s Raju slipping backward off rolling pipe as right pipe stack cascades; Rigger safe left
+    "SH24": (0.0, 3.0),    # Full 3.00s Start->End overhead pipe avalanche pinning left arm, right leg & striking bare head
+    "SH25": (0.0, 3.0),    # Full 3.00s Start->End flat-on-back floor CU: rolling 25cm pipe strikes bare head -> knockout
+    "SH26": (0.0, 4.5),    # 5.00s Start->End locked overhead TOTAL SILENCE: dust settles over unconscious Raju -> Smash Cut
 }
 
 
@@ -173,14 +187,21 @@ def get_ffmpeg_exe() -> str:
 
 
 def find_fonts() -> tuple[str, str]:
-    """Return FFmpeg-escaped (bold_font, mono_font) paths across Windows or Linux."""
-    win_bold = Path("C:/Windows/Fonts/arialbd.ttf")
-    win_mono = Path("C:/Windows/Fonts/consolab.ttf")
-    lin_bold = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
-    lin_mono = Path("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf")
-
-    bold = win_bold if win_bold.exists() else lin_bold
-    mono = win_mono if win_mono.exists() else lin_mono
+    """Return FFmpeg-escaped (bold_font, mono_font) paths across Windows, macOS, or Linux."""
+    bold_candidates = [
+        Path("C:/Windows/Fonts/arialbd.ttf"),
+        Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
+        Path("/Library/Fonts/Arial Bold.ttf"),
+        Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
+    ]
+    mono_candidates = [
+        Path("C:/Windows/Fonts/consolab.ttf"),
+        Path("/System/Library/Fonts/Supplemental/Courier New Bold.ttf"),
+        Path("/Library/Fonts/Courier New Bold.ttf"),
+        Path("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"),
+    ]
+    bold = next((p for p in bold_candidates if p.exists()), bold_candidates[-1])
+    mono = next((p for p in mono_candidates if p.exists()), mono_candidates[-1])
 
     def esc_font(p: Path) -> str:
         s = str(p).replace("\\", "/")
@@ -456,6 +477,8 @@ def extract_live_audio_pcm(
 ) -> np.ndarray:
     """Extract trimmed native clip audio as float32 stereo array of exact length int(round(dur*SR))."""
     n_target = int(round(dur * SR))
+    if sid in SILENT_SHOTS:
+        return np.zeros((n_target, 2), dtype=np.float32)
     wav_path = tmp_dir / f"{sid}_audio.wav"
     cmd = [
         ffmpeg_exe,
@@ -586,17 +609,24 @@ def assemble_video_and_audio(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build Scene 28 Hybrid / Full Motion Animatic.")
+    import sys
+
+    parser = argparse.ArgumentParser(description="Build Scene 28 Full Motion / Hybrid Animatic.")
     parser.add_argument(
         "--name",
         type=str,
-        default="animatic_beat1_hybrid_preview",
-        help="Output base filename inside preViz/output/ (default: animatic_beat1_hybrid_preview).",
+        default="animatic_v1",
+        help="Output base filename inside preViz/output/ (default: animatic_v1).",
     )
     parser.add_argument(
         "--use-raw",
         action="store_true",
         help="Read live clips from assets/clips/ instead of assets/clips_clean/.",
+    )
+    parser.add_argument(
+        "--clean-only",
+        action="store_true",
+        help="Export only the clean cut (`<name>.mp4`) and skip the crew burn-in render.",
     )
     parser.add_argument(
         "--beat1-only",
@@ -613,12 +643,23 @@ def main() -> None:
     ffmpeg_exe = get_ffmpeg_exe()
     font_bold, font_mono = find_fonts()
     clip_dir = CLIPS_RAW_DIR if args.use_raw else CLIPS_CLEAN_DIR
-    scratch_pcm = load_scratch_wav()
 
     active_shots = [s for s in SHOTS if args.include_excluded or s[0] not in EXCLUDED_SHOTS]
     shots_to_run = [s for s in active_shots if s[2] == "BEAT 1"] if args.beat1_only else active_shots
 
-    # Compute original storyboard offsets (for exact scratch SFX slicing) & new live timeline offsets
+    # Auto-clean any active shot present in assets/clips/ but missing from assets/clips_clean/
+    if not args.use_raw:
+        missing_clean = [
+            s[0]
+            for s in shots_to_run
+            if not (CLIPS_CLEAN_DIR / f"{s[0]}.mp4").exists() and (CLIPS_RAW_DIR / f"{s[0]}.mp4").exists()
+        ]
+        if missing_clean:
+            clean_script = SCRIPT_DIR / "clean_clip.py"
+            print(f"[AUTO-CLEAN] Cleaning {len(missing_clean)} missing clips into clips_clean/: {' '.join(missing_clean)}")
+            subprocess.run([sys.executable, str(clean_script), "--shots", *missing_clean], check=True)
+
+    # Compute original storyboard offsets (for scratch SFX fallback if any clip is absent) & new live timeline offsets
     orig_offsets: dict[str, tuple[float, float]] = {}
     t_orig = 0.0
     for s in SHOTS:
@@ -640,6 +681,9 @@ def main() -> None:
         plan.append((s, is_live, live_p, trim_start, dur, t_new))
         t_new += dur
 
+    # Load scratch WAV only if at least one storyboard fallback is needed
+    scratch_pcm = load_scratch_wav() if live_count < len(plan) else None
+
     excl_note = "" if args.include_excluded else f" (excluding {', '.join(sorted(EXCLUDED_SHOTS))})"
     print(
         f"Building `{args.name}`{excl_note}: {live_count}/{len(plan)} LIVE clips from `{clip_dir.name}/`, "
@@ -658,17 +702,27 @@ def main() -> None:
                 c_clean = render_live_video_segment(
                     ffmpeg_exe, live_p, shot, trim_start, dur, tmp_dir, False, t0, font_bold, font_mono
                 )
-                c_crew = render_live_video_segment(
-                    ffmpeg_exe, live_p, shot, trim_start, dur, tmp_dir, True, t0, font_bold, font_mono
+                c_crew = (
+                    None
+                    if args.clean_only
+                    else render_live_video_segment(
+                        ffmpeg_exe, live_p, shot, trim_start, dur, tmp_dir, True, t0, font_bold, font_mono
+                    )
                 )
                 aud = extract_live_audio_pcm(ffmpeg_exe, live_p, trim_start, dur, tmp_dir, shot[0])
-                tag = f"LIVE {trim_start:.2f}s->{trim_start + dur:.2f}s"
+                sil = " | SILENT" if shot[0] in SILENT_SHOTS else ""
+                tag = f"LIVE {trim_start:.2f}s->{trim_start + dur:.2f}s{sil}"
             else:
+                assert scratch_pcm is not None
                 c_clean = render_storyboard_video_segment(
                     ffmpeg_exe, shot, dur, tmp_dir, False, t0, font_bold, font_mono
                 )
-                c_crew = render_storyboard_video_segment(
-                    ffmpeg_exe, shot, dur, tmp_dir, True, t0, font_bold, font_mono
+                c_crew = (
+                    None
+                    if args.clean_only
+                    else render_storyboard_video_segment(
+                        ffmpeg_exe, shot, dur, tmp_dir, True, t0, font_bold, font_mono
+                    )
                 )
                 orig_t0, _ = orig_offsets[shot[0]]
                 i0 = int(round(orig_t0 * SR))
@@ -676,7 +730,6 @@ def main() -> None:
                 aud = scratch_pcm[i0 : i0 + n_s].copy()
                 if len(aud) < n_s:
                     aud = np.vstack([aud, np.zeros((n_s - len(aud), 2), dtype=np.float32)])
-                # Gentle 20ms edge fade on first storyboard shot right after live section
                 if idx > 1 and plan[idx - 2][1]:
                     fn = min(int(0.03 * SR), len(aud) // 4)
                     aud[:fn] *= np.linspace(0.0, 1.0, fn, dtype=np.float32)[:, None]
@@ -688,8 +741,8 @@ def main() -> None:
             results = list(ex.map(_render_one, enumerate(plan, start=1)))
 
         clean_clips = [r[0] for r in results]
-        crew_clips = [r[1] for r in results]
-        # Append 0.8s silent tail audio
+        crew_clips = [r[1] for r in results if r[1] is not None]
+        # Append 0.8s silent Smash-Cut black tail audio
         tail_aud = np.zeros((int(round(0.8 * SR)), 2), dtype=np.float32)
         master_pcm = np.vstack([r[2] for r in results] + [tail_aud])
         master_int16 = np.clip(master_pcm * 32767.0, -32767, 32767).astype(np.int16)
@@ -702,7 +755,8 @@ def main() -> None:
             wf.writeframes(master_int16.tobytes())
 
         assemble_video_and_audio(ffmpeg_exe, clean_clips, master_wav, out_clean, tmp_dir, "clean")
-        assemble_video_and_audio(ffmpeg_exe, crew_clips, master_wav, out_crew, tmp_dir, "crew")
+        if not args.clean_only:
+            assemble_video_and_audio(ffmpeg_exe, crew_clips, master_wav, out_crew, tmp_dir, "crew")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # SAFETY (Scene 28) — Pre-Viz Progress & Resume Guide
 
 **Last Updated:** 2026-12-11  
-**Current Status:** **Stages 0–3 COMPLETE** (`8 / 8` Anchors Locked, `36 / 36` Storyboard Keyframes Locked); **Stage 4 RAW I2V CLIP GENERATION 100% COMPLETE (`23 / 23` Active Final-Cut Clips Generated in `preViz/assets/clips/`: `SH01`, `SH04`–`SH21`, `SH23`–`SH26`; `SH02`, `SH03`, `SH22` excluded from final cut)**; **Watermark Cleanup `13 / 23` Done (`SH01`, `SH04`–`SH15` cleaned in `assets/clips_clean/`; `10` clips `SH16`–`SH21`, `SH23`–`SH26` awaiting QA + watermark cleanup)**; intermediate hybrid preview MP4s removed from git/disk to keep repo lean until full `animatic_v1.mp4` is assembled!  
-**Immediate Next Action on Resume:** QA the 10 newly generated raw clips (`SH16`–`SH21`, `SH23`–`SH26`) in `preViz/assets/clips/`, run `python preViz/tools/clean_clip.py --shots SH16 SH17 SH18 SH19 SH20 SH21 SH23 SH24 SH25 SH26`, review/tune `LIVE_TRIMS` in `preViz/tools/build_animatic_v1.py` (enforcing total silence on `SH26`), and build the **full motion animatic (`python preViz/tools/build_animatic_v1.py --name animatic_v1`)** → `output/animatic_v1.mp4` & `output/animatic_v1_crew_burnin.mp4`!
+**Current Status:** **ALL 5 STAGES COMPLETE!** (`8 / 8` Anchors Locked, `36 / 36` Storyboard Keyframes Locked, `23 / 23` Active Live I2V Clips Cleaned & Frame-Trimmed, and Full-Motion **`output/animatic_v1.mp4`** + **`output/animatic_v1_crew_burnin.mp4`** verified at `71.2s`, `1920×1080`, `24fps` with `SH26` enforced dead silence).  
+**Rebuild on Any Device (Windows / macOS / Linux):** Large final MP4s (`~75 MB`) are gitignored via `preViz/output/.gitignore`. On any device after `git pull`, simply run **`python preViz/tools/build_animatic_v1.py`** (automatically cleans any missing clips from `assets/clips/` into `assets/clips_clean/` and assembles both `preViz/output/animatic_v1.mp4` & `preViz/output/animatic_v1_crew_burnin.mp4`; add `--clean-only` for just the clean cut).
 
 ---
 

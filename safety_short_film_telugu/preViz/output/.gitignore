@@ -1,0 +1,4 @@
+# Keep large assembled full-motion animatic renders out of GitHub.
+# Re-generate on any device with: python preViz/tools/build_animatic_v1.py
+animatic_v1*.mp4
+animatic_*preview*.mp4
