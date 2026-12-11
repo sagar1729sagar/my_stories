@@ -119,6 +119,13 @@ LIVE_TRIMS: dict[str, tuple[float, float]] = {
     "SH07": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): updated unprotected eyes — no goggles
     "SH08": (1.0, 3.0),    # Tight PPE insert (3.0s from 2nd second): worn brown leather chappals
     "SH09": (1.0, 3.875),  # Wide/action (~3.9s from 2nd second): bloom glides over bare-headed Raju
+    # Beat 2 (SH10-SH15 live; SH16 pending)
+    "SH10": (0.0, 2.0),    # Pre-trimmed 2.00s macro snap: peel -> whip-SNAP + rust dust (zero sparks)
+    "SH11": (1.0, 3.875),  # 4.96s slow-mo clip from 2nd second: full pendulum drop + 30 deg yaw + Rigger crouch
+    "SH12": (0.0, 3.0),    # Full 3.00s Start->End slow-mo Raju POV bloom plunge
+    "SH13": (0.0, 1.875),  # Cut-on-action right as Hero Rigger lunges off screen-left (trims empty tail)
+    "SH14": (0.0, 3.0),    # Full 3.00s Start->End real-time rescue tackle + overhead bloom sweep
+    "SH15": (0.0, 3.0),    # Full 3.00s real-time hair's-breadth near-miss pass + Raju reaction
 }
 
 
