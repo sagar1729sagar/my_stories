@@ -104,8 +104,10 @@ SHOTS = [
      "Dead silence: golden-amber dust settles over motionless unconscious Raju -> SMASH CUT Sc.29", "static", (0.45, 3.00)),
 ]
 
-# Shots excluded from the final cut (updated SH01 now covers yard establish + crane lift + Rigger signal)
-EXCLUDED_SHOTS: set[str] = {"SH02", "SH03"}
+# Shots excluded from the final cut:
+# - SH02, SH03: updated SH01 already covers yard establish + crane lift + Rigger signal
+# - SH22: director-excluded from final cut
+EXCLUDED_SHOTS: set[str] = {"SH02", "SH03", "SH22"}
 
 # Director-approved trim windows for live-motion clips: shot_id -> (trim_start_s, trim_dur_s)
 # Final-cut rule: skip the 1st second (start at 1.0s) on standard ~5s clips;
@@ -604,7 +606,7 @@ def main() -> None:
     parser.add_argument(
         "--include-excluded",
         action="store_true",
-        help="Include shots normally excluded from the final cut (SH02, SH03).",
+        help="Include shots normally excluded from the final cut (SH02, SH03, SH22).",
     )
     args = parser.parse_args()
 

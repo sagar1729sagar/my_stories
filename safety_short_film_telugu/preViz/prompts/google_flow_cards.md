@@ -194,13 +194,13 @@ Locked-off 24mm 90-degree directly overhead top-down static rig in brutal real t
 ### `SH25` (`28W`) — Save as `SH25.mp4` *(Trim target: 3s · **START + END**)*
 - **Start Frame:** `SH25_start.png` | **End Frame:** `SH25_end.png`
 ```text
-Locked-off 50mm floor-level static ground-plate shot in real time. Trapped strictly flat on his back on the concrete floor on screen-left (chest and chin facing upward, ear resting low on the concrete — body stays pinned flat on his back without turning over), zero-PPE Raju screams in pain and dread as a single heavy dark 25cm hollow cylindrical steel pipe rolls sideways rapidly along the dusty concrete floor from screen-right and strikes squarely against his bare unprotected head in a sharp burst of golden-amber floor dust; Raju's eyes immediately slam shut and his jaw goes slack losing consciousness. Restrained, grounded Indian cinema realism without graphic gore, zero sparks, 35mm film grain. Audio: rapid heavy hollow steel pipe rolling across concrete ending in a sharp dull impact thud that cuts abruptly into near-silence, no music.
+Locked-off 50mm floor-level static tripod shot in real time for a workplace safety film. The man in the dusty blue shirt remains lying flat on his back on the concrete floor on screen-left without turning over, while the large weathered hollow cylindrical steel pipe rolls steadily sideways from screen-right to screen-left across the dusty floor, coming to a stop in a rising puff of golden-amber dust as the man closes his eyes and becomes completely still. Grounded 35mm industrial cinema realism, warm sodium-vapor lighting, soft bokeh background, zero sparks. Audio: heavy hollow metal pipe rolling across concrete floor, ending in a low muffled thud followed by quiet stillness, no music.
 ```
 
 ### `SH26` (`28X`) — Save as `SH26.mp4` *(Trim target: 4s · **START + END · TOTAL SILENCE**)*
 - **Start Frame:** `SH26_start.png` | **End Frame:** `SH26_end.png`
 ```text
-Strictly locked-off 24mm 90-degree overhead top-down static camera, zero camera movement, zero movement in motionless unconscious Raju (eyes shut, free right arm limp on floor, left arm and right leg pinned, bare bruised head) or any of the heavy steel pipes. Total eerie stillness across the entire clip: only the dense cloud of golden-amber backlit industrial dust drifts slowly downward and settles completely onto the gritty concrete floor, revealing the stark devastating final image cleanly for a sharp Smash Cut. Somber, haunting 35mm Indian cinema realism. Audio: total eerie dead silence, no sound effects, no music.
+Strictly locked-off 24mm 90-degree overhead top-down static tripod shot in real time for a workplace safety film. Zero camera movement; the entire warehouse floor scene remains completely still from start frame to end frame while the suspended golden-amber backlit industrial dust drifts slowly downward and settles gently onto the concrete floor, clearing the hazy air softly by the end of the shot. Somber 35mm cinema realism, warm overhead sodium-vapor lighting. Audio: total quiet stillness, no sound effects, no music.
 ```
 
 ---
